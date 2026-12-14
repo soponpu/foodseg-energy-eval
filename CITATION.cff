@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this code or the energy-density table, please cite the article below."
+title: "Code and data for the article Food Image Segmentation Metrics Track Dietary Energy Error Weakly When Estimator Error Dominates"
+type: software
+license:
+  - MIT
+  - Apache-2.0
+  - CC-BY-4.0
+  - CC-BY-NC-4.0
+  - CC-BY-NC-SA-4.0
+version: "1.0"
+repository-code: "https://github.com/soponpu/foodseg-energy-eval"
+authors:
+  - family-names: Phumeechanya
+    given-names: Sopon
+    affiliation: "Department of Electrical Engineering, Faculty of Engineering and Industrial Technology, Silpakorn University, Nakhon Pathom 73000, Thailand"
+    email: phumeechanya_s@su.ac.th
+    orcid: "https://orcid.org/0000-0002-0217-9513"
+  - family-names: Sermwuthisarn
+    given-names: Parichat
+    affiliation: "Department of Electrical Engineering, Faculty of Engineering and Industrial Technology, Silpakorn University, Nakhon Pathom 73000, Thailand"
+    email: sermwuthisarn_p@su.ac.th
+    orcid: "https://orcid.org/0009-0007-6287-6744"
+keywords:
+  - food image segmentation
+  - dietary assessment
+  - evaluation metrics
+  - FoodSeg103
+preferred-citation:
+  type: article
+  title: "Food Image Segmentation Metrics Track Dietary Energy Error Weakly When Estimator Error Dominates"
+  authors:
+    - family-names: Phumeechanya
+      given-names: Sopon
+      orcid: "https://orcid.org/0000-0002-0217-9513"
+    - family-names: Sermwuthisarn
+      given-names: Parichat
+      orcid: "https://orcid.org/0009-0007-6287-6744"
+  journal: "IEEE Access"
+  status: submitted
+  year: 2026

@@ -1,0 +1,48 @@
+==============================================================================================================
+REPORT — 74_boundary_aggregation_CPU
+==============================================================================================================
+generated : 2026-11-13T07:53:11
+config    : {'crop': 512, 'biou_frac': 0.02, 'bf_theta': 3, 'wiou_tau': 1, 'n_boot': 1000, 'seed': 42, 'n_proc': 2, 'families': {'ours': ('preds', False), 'released': ('preds_zoo', True)}}
+table     : energy_density_table_sr28.csv
+
+STATUS
+  ours: OK · 8 models · 2135 images
+  released: OK · 11 models · 2135 images
+  ours analysis: OK
+  released analysis: OK
+
+inversion_and_coverage
+--------------------------------------------------------------------------------------------------------------
+    family                                                     measure  inversion  coverage           minus fwIoU        minus EWAE k=5
+      ours                                                        mIoU    42.7283   21.3622    +7.21 [6.46, 7.95] +16.63 [15.60, 17.65]
+      ours                                  mIoU, ground-truth classes    37.0207   20.7358    +1.50 [1.11, 1.87]  +10.92 [9.94, 11.87]
+      ours                                                       fwIoU    35.5169   26.2588                   NaN   +9.42 [8.43, 10.38]
+      ours                                                    EWAE k=5    26.0990   29.9482 -9.42 [-10.38, -8.43]                   NaN
+      ours            Wasserstein Dice, energy cost, background cost 1    31.5892   33.6858  -3.93 [-4.54, -3.29]    +5.49 [4.47, 6.48]
+      ours    Wasserstein Dice, energy cost, background cost = density    25.5236   37.5956 -9.99 [-10.64, -9.32]   -0.58 [-1.55, 0.41]
+      ours Wasserstein Dice, five-band cost, background cost = density    32.8120   27.5386  -2.70 [-3.41, -1.97]    +6.71 [6.06, 7.36]
+      ours                           Boundary IoU 2%, union of classes    42.5510   21.0964    +7.03 [6.32, 7.73] +16.45 [15.47, 17.39]
+      ours                       Boundary IoU 2%, ground-truth classes    38.5965   19.7924    +3.08 [2.59, 3.56] +12.50 [11.48, 13.48]
+      ours                         Boundary IoU 2%, frequency-weighted    37.8655   25.2178    +2.35 [1.91, 2.79] +11.77 [10.77, 12.75]
+      ours                           boundary F1 3px, union of classes    42.4356   20.7702    +6.92 [6.21, 7.62] +16.34 [15.30, 17.31]
+      ours                       boundary F1 3px, ground-truth classes    39.4062   19.3321    +3.89 [3.34, 4.44] +13.31 [12.30, 14.28]
+      ours                         boundary F1 3px, frequency-weighted    38.5798   24.9444    +3.06 [2.54, 3.57] +12.48 [11.48, 13.47]
+      ours                                  wIoU 1px, union of classes    43.5246   20.2515    +8.01 [7.28, 8.76] +17.43 [16.41, 18.41]
+      ours                              wIoU 1px, ground-truth classes    38.7912   18.5646    +3.27 [2.69, 3.86] +12.69 [11.68, 13.69]
+      ours                                wIoU 1px, frequency-weighted    38.0736   24.1020    +2.56 [2.05, 3.10] +11.97 [10.99, 12.95]
+  released                                                        mIoU    40.2887   21.4585    +6.36 [5.81, 6.92] +15.59 [14.63, 16.50]
+  released                                  mIoU, ground-truth classes    35.3017   21.0126    +1.37 [1.06, 1.67]  +10.60 [9.66, 11.46]
+  released                                                       fwIoU    33.9306   27.6319                   NaN   +9.23 [8.28, 10.10]
+  released                                                    EWAE k=5    24.7026   30.9457 -9.23 [-10.10, -8.28]                   NaN
+  released            Wasserstein Dice, energy cost, background cost 1    29.4017   35.5952  -4.53 [-5.06, -3.98]    +4.70 [3.78, 5.56]
+  released    Wasserstein Dice, energy cost, background cost = density    24.1754   40.1367 -9.76 [-10.32, -9.22]   -0.53 [-1.39, 0.33]
+  released Wasserstein Dice, five-band cost, background cost = density    31.3562   28.4437  -2.57 [-3.23, -1.93]    +6.65 [6.06, 7.26]
+  released                           Boundary IoU 2%, union of classes    40.7835   20.9143    +6.85 [6.27, 7.43] +16.08 [15.13, 17.01]
+  released                       Boundary IoU 2%, ground-truth classes    37.2101   20.3298    +3.28 [2.89, 3.70] +12.51 [11.60, 13.42]
+  released                         Boundary IoU 2%, frequency-weighted    36.0153   26.4783    +2.08 [1.76, 2.42] +11.31 [10.40, 12.22]
+  released                           boundary F1 3px, union of classes    41.0798   20.7728    +7.15 [6.57, 7.73] +16.38 [15.47, 17.29]
+  released                       boundary F1 3px, ground-truth classes    38.1989   19.9104    +4.27 [3.83, 4.73] +13.50 [12.62, 14.42]
+  released                         boundary F1 3px, frequency-weighted    37.0526   26.4651    +3.12 [2.73, 3.55] +12.35 [11.44, 13.29]
+  released                                  wIoU 1px, union of classes    41.4818   20.5865    +7.55 [6.94, 8.16] +16.78 [15.81, 17.72]
+  released                              wIoU 1px, ground-truth classes    38.3896   19.3418    +4.46 [4.00, 4.95] +13.69 [12.75, 14.62]
+  released                                wIoU 1px, frequency-weighted    37.2459   26.1575    +3.32 [2.83, 3.80] +12.54 [11.62, 13.46]

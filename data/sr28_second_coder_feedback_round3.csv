@@ -1,0 +1,6 @@
+class_id,class_name,chosen_ndb,chosen_description,issue_type,issue
+1,candy,25003,"Snacks, candy rolls, yogurt-covered, fruit flavored with high vitamin C",generic,not the most generic candy entry; rule 3
+63,wonton dumplings,6242,"CAMPBELL'S CHUNKY Microwavable Bowls, Chicken and Dumplings Soup, ready-to-serve",generic,a brand where a generic entry exists; rule 3
+90,snow peas,11311,"Peas, green, canned, drained solids, rinsed in tap water",food,"shelled peas, not edible-podded peas"
+92,bean sprouts,11030,"Beans, kidney, mature seeds, sprouted, cooked, boiled, drained, without salt",food,check which bean the sprouts commonly eaten on a plate come from
+99,enoki mushroom,11243,"Mushrooms, portabella, grilled",food,a different mushroom from enoki; rule: same food

@@ -1,0 +1,205 @@
+==============================================================================================================
+REPORT — 22_target_and_band_robustness_CPU
+==============================================================================================================
+generated : 2026-11-05T19:53:55
+env       : {"timestamp": "2026-11-05T19:53:55", "python": "3.13.16", "numpy": "2.5.3", "pandas": "3.0.5"}
+
+0. STATUS
+--------------------------------------------------------------------------------------------------------------
+  cache    old8: old8_crop 8 models 2135 images · zoo11: zoo11_cropfull 11 models 2135 images
+  gate     PASS
+  T1       OK · 6 rows
+  T2       OK
+  T3       OK
+  T4       OK
+  T5       OK
+  T6       OK · 200 rows
+  T7       OK
+  T8       OK
+  T9       OK
+
+1. GATE
+--------------------------------------------------------------------------------------------------------------
+               check     got  reference    diff   ok
+      inversion mIoU  0.4273     0.4273 -0.0000 True
+     inversion fwIoU  0.3552     0.3552 -0.0000 True
+  inversion NWAE k=5  0.2610     0.2610 -0.0000 True
+         cap@10 mIoU 21.3622    21.3600  0.0022 True
+     cap@10 NWAE k=5 29.9482    29.9500 -0.0018 True
+
+2. T1 — BOUNDARY MEASURES AT CONVENTIONAL SETTINGS
+--------------------------------------------------------------------------------------------------------------
+  family measure  param    inv  inv_lo  inv_hi  comparisons   cap10
+    old8    BIoU   0.02 0.4255  0.4179  0.4315        59780 21.0964
+    old8      BF   3.00 0.4244  0.4170  0.4309        59780 20.7702
+    old8    wIoU   1.00 0.4352  0.4271  0.4419        59780 20.2515
+   zoo11    BIoU   0.02 0.4078  0.4006  0.4143       117425 20.9143
+   zoo11      BF   3.00 0.4108  0.4036  0.4169       117425 20.7728
+   zoo11    wIoU   1.00 0.4148  0.4079  0.4209       117425 20.5865
+
+3. T2 — RELATIVE ENERGY ERROR TARGET
+--------------------------------------------------------------------------------------------------------------
+  family               protocol        measure    inv   cap10
+    old8                   crop           mIoU 0.4273 19.7420
+    old8                   crop          fwIoU 0.3552 23.1386
+    old8                   crop       NWAE k=3 0.2677 34.7129
+    old8                   crop       NWAE k=5 0.2610 25.5512
+    old8                   crop   NWAE_rel k=3 0.2677 44.0159
+    old8                   crop   NWAE_rel k=5 0.2610 40.8387
+    old8                   crop           BIoU 0.4255 19.1959
+    old8                   crop             BF 0.4244 19.0192
+    old8                   crop           wIoU 0.4352 19.1744
+   zoo11                   crop           mIoU 0.4029 20.3884
+   zoo11                   crop          fwIoU 0.3393 26.2296
+   zoo11                   crop       NWAE k=3 0.2618 38.4806
+   zoo11                   crop       NWAE k=5 0.2470 29.4053
+   zoo11                   crop   NWAE_rel k=3 0.2618 48.1590
+   zoo11                   crop   NWAE_rel k=5 0.2470 44.5166
+   zoo11                   crop           BIoU 0.4078 19.0189
+   zoo11                   crop             BF 0.4108 18.8532
+   zoo11                   crop           wIoU 0.4148 20.2337
+   zoo11                   full           mIoU 0.4059 20.4439
+   zoo11                   full          fwIoU 0.3415 23.7891
+   zoo11                   full     AbsAreaErr 0.3443 19.8254
+   zoo11                   full       NWAE k=5 0.2478 26.1164
+   zoo11                   full   NWAE_rel k=5 0.2478 44.0684
+   zoo11                   full AbsAreaErr_rel 0.3443 32.9224
+   zoo11 full (absolute target)           mIoU 0.4059 20.3818
+   zoo11 full (absolute target)          fwIoU 0.3415 23.1375
+   zoo11 full (absolute target)     AbsAreaErr 0.3443 43.3957
+   zoo11 full (absolute target)       NWAE k=5 0.2478 43.3956
+
+4. T3 — BAND REPRESENTATIVE WITHOUT DENSITY VALUES
+--------------------------------------------------------------------------------------------------------------
+  family   k        representative    inv   cap10
+    old8   3 median density (main) 0.2677 32.9022
+    old8   3       band index 1..k 0.2996 31.4654
+    old8   3   band geometric mean 0.2673 32.8545
+    old8   5 median density (main) 0.2610 29.9482
+    old8   5       band index 1..k 0.2714 33.2585
+    old8   5   band geometric mean 0.2659 29.2598
+    old8  10 median density (main) 0.1323 42.6031
+    old8  10       band index 1..k 0.2313 36.5336
+    old8  10   band geometric mean 0.1356 42.6005
+    old8 103            ranks of d 0.2154 36.2106
+   zoo11   3 median density (main) 0.2618 34.6804
+   zoo11   3       band index 1..k 0.2930 33.2285
+   zoo11   3   band geometric mean 0.2623 34.7130
+   zoo11   5 median density (main) 0.2470 30.9457
+   zoo11   5       band index 1..k 0.2611 34.2770
+   zoo11   5   band geometric mean 0.2515 30.5056
+   zoo11  10 median density (main) 0.1272 44.7779
+   zoo11  10       band index 1..k 0.2197 38.6064
+   zoo11  10   band geometric mean 0.1312 44.6522
+   zoo11 103            ranks of d 0.2001 37.8163
+
+5. T4 — PER-IMAGE mIoU DEFINITION
+--------------------------------------------------------------------------------------------------------------
+  family                             measure    inv   cap10  mean per-image value
+    old8 mIoU (classes in GT or pred — main) 0.4273 21.3622                0.3428
+    old8           mIoU (classes in GT only) 0.3702 20.7358                0.6071
+    old8                               fwIoU 0.3552 26.2588                0.6890
+    old8                            NWAE k=5 0.2610 29.9482          4841594.5573
+   zoo11 mIoU (classes in GT or pred — main) 0.4029 21.4585                0.4161
+   zoo11           mIoU (classes in GT only) 0.3530 21.0126                0.6630
+   zoo11                               fwIoU 0.3393 27.6319                0.7309
+   zoo11                            NWAE k=5 0.2470 30.9457          4409393.6973
+
+6. T5 — DATASET-LEVEL PAIRWISE AGREEMENT, released models (zoo11)
+--------------------------------------------------------------------------------------------------------------
+   measure  pairs  disagreeing  spearman
+      mIoU     55            5    0.9273
+     fwIoU     55            3    0.9636
+  NWAE k=3     55            4    0.9545
+  NWAE k=5     55            4    0.9364
+   measure                                                                                                                                                                                                              pairs_list
+      mIoU zoo_CCNet_R50>zoo_FPN_R50_ReLeM; zoo_SETR_MLA_ViT_B_ReLeM>zoo_SETR_Naive_ViT_B_ReLeM; zoo_SETR_MLA_ViT_B_ReLeM>zoo_Swin_S_UperNet; zoo_SETR_Naive_ViT_B_ReLeM>zoo_Swin_S_UperNet; zoo_Swin_B_UperNet>zoo_Swin_S_UperNet
+     fwIoU                                                                                       zoo_CCNet_R50>zoo_FPN_R50_ReLeM; zoo_SETR_MLA_ViT_B_ReLeM>zoo_SETR_Naive_ViT_B_ReLeM; zoo_SETR_MLA_ViT_B_ReLeM>zoo_Swin_S_UperNet
+  NWAE k=3                                        zoo_CCNet_R50>zoo_FPN_R50_ReLeM; zoo_SETR_MLA_ViT_B_ReLeM>zoo_SETR_Naive_ViT_B_ReLeM; zoo_SETR_MLA_ViT_B_ReLeM>zoo_Swin_S_UperNet; zoo_SETR_Naive_ViT_B_ReLeM>zoo_Swin_S_UperNet
+  NWAE k=5                            zoo_SETR_MLA_ViT_B>zoo_SETR_MLA_ViT_B_ReLeM; zoo_SETR_MLA_ViT_B_ReLeM>zoo_SETR_Naive_ViT_B_ReLeM; zoo_SETR_MLA_ViT_B_ReLeM>zoo_Swin_S_UperNet; zoo_SETR_Naive_ViT_B_ReLeM>zoo_Swin_S_UperNet
+                                pair  measure  dataset_value_a  dataset_value_b   true_err_a   true_err_b  p_orders_as_truth
+  zoo_CCNet_R50 vs zoo_FPN_R50_ReLeM     mIoU           0.3577           0.2976 4135728.4637 3990538.7152              0.045
+  zoo_CCNet_R50 vs zoo_FPN_R50_ReLeM    fwIoU           0.6370           0.6096 4135728.4637 3990538.7152              0.045
+  zoo_CCNet_R50 vs zoo_FPN_R50_ReLeM NWAE k=3     3274638.8546     3303091.0597 4135728.4637 3990538.7152              0.404
+  zoo_CCNet_R50 vs zoo_FPN_R50_ReLeM NWAE k=5     4927007.8047     4913896.1789 4135728.4637 3990538.7152              0.573
+
+7. T6 — PER-CLASS BULK FACTOR (mean over draws)
+--------------------------------------------------------------------------------------------------------------
+                pairs_reordered  classes_moved_band_k5  inv mIoU  cap mIoU  inv fwIoU  cap fwIoU  inv NWAE k=3  cap NWAE k=3  inv NWAE k=5  cap NWAE k=5
+  family sigma                                                                                                                                          
+  old8   0.3             0.0794                  25.68    0.4234   19.1739     0.3387    26.3318        0.3300       25.9494        0.2787       29.2141
+         0.6             0.1494                  45.88    0.4199   18.5761     0.3332    26.7281        0.3687       22.2856        0.3143       27.9707
+  zoo11  0.3             0.0794                  25.68    0.4009   19.4738     0.3232    28.0108        0.3189       27.0705        0.2657       30.7090
+         0.6             0.1494                  45.88    0.3972   18.9078     0.3184    28.4673        0.3548       23.1641        0.2995       29.5288
+
+8. T7 — VOCABULARY EXCLUSIONS
+--------------------------------------------------------------------------------------------------------------
+  family                            vocabulary  measure    inv   cap10
+    old8                       full vocabulary     mIoU 0.4273 21.3622
+    old8                       full vocabulary    fwIoU 0.3552 26.2588
+    old8                       full vocabulary NWAE k=3 0.2677 32.9022
+    old8                       full vocabulary NWAE k=5 0.2610 29.9482
+    old8                       minus beverages     mIoU 0.4268 21.4879
+    old8                       minus beverages    fwIoU 0.3566 26.5164
+    old8                       minus beverages NWAE k=3 0.2602 33.4917
+    old8                       minus beverages NWAE k=5 0.2581 30.5681
+    old8 minus beverages and other ingredients     mIoU 0.4268 21.4563
+    old8 minus beverages and other ingredients    fwIoU 0.3568 26.7497
+    old8 minus beverages and other ingredients NWAE k=3 0.2584 33.7842
+    old8 minus beverages and other ingredients NWAE k=5 0.2576 30.8756
+   zoo11                       full vocabulary     mIoU 0.4029 21.4585
+   zoo11                       full vocabulary    fwIoU 0.3393 27.6319
+   zoo11                       full vocabulary NWAE k=3 0.2618 34.6804
+   zoo11                       full vocabulary NWAE k=5 0.2470 30.9457
+   zoo11                       minus beverages     mIoU 0.4015 21.6052
+   zoo11                       minus beverages    fwIoU 0.3406 27.7981
+   zoo11                       minus beverages NWAE k=3 0.2548 35.1923
+   zoo11                       minus beverages NWAE k=5 0.2430 31.4075
+   zoo11 minus beverages and other ingredients     mIoU 0.4016 21.5848
+   zoo11 minus beverages and other ingredients    fwIoU 0.3408 28.0082
+   zoo11 minus beverages and other ingredients NWAE k=3 0.2526 35.8153
+   zoo11 minus beverages and other ingredients NWAE k=5 0.2403 31.7976
+
+9. T8 — AREA vs DENSITY ACROSS CLASSES
+--------------------------------------------------------------------------------------------------------------
+  spearman(log mean region area, log density): 0.310
+  spearman(image frequency, log density): -0.018
+  spearman(total GT pixels, log density): 0.050
+
+10. T9 — TIE-AWARE INVERSION
+--------------------------------------------------------------------------------------------------------------
+  family  measure  inv_ties_dropped  inv_ties_half  diff  tied_pairs  tied_share
+    old8     mIoU            0.4273         0.4273   0.0           0         0.0
+    old8    fwIoU            0.3552         0.3552   0.0           0         0.0
+    old8 NWAE k=3            0.2677         0.2677   0.0           1         0.0
+    old8 NWAE k=5            0.2610         0.2610   0.0           0         0.0
+    old8     BIoU            0.4255         0.4255   0.0           0         0.0
+    old8       BF            0.4244         0.4244   0.0           0         0.0
+    old8     wIoU            0.4352         0.4352   0.0           0         0.0
+   zoo11     mIoU            0.4029         0.4029   0.0           0         0.0
+   zoo11    fwIoU            0.3393         0.3393   0.0           0         0.0
+   zoo11 NWAE k=3            0.2618         0.2618   0.0           2         0.0
+   zoo11 NWAE k=5            0.2470         0.2470   0.0           0         0.0
+   zoo11     BIoU            0.4078         0.4078   0.0           0         0.0
+   zoo11       BF            0.4108         0.4108   0.0           0         0.0
+   zoo11     wIoU            0.4148         0.4148   0.0           0         0.0
+
+11. VERDICT (criteria written before the results; the released models, zoo11, are primary)
+--------------------------------------------------------------------------------------------------------------
+  [RELATIVE: HOLDS] crop · inv k5 0.2470 / fwIoU 0.3393 / mIoU 0.4029 · cap k5 29.41 / fwIoU 26.23 / mIoU 20.39
+      full-res relative: cap k5 26.12 · AbsAreaErr 19.83 · mIoU 20.44
+  [ORDINAL: SUFFICIENT] k=5 band index inv 0.2611 cap 34.28 · median density 0.2470 / 30.95 · fwIoU 0.3393
+      k=3: median density (main) 0.2618 · band index 1..k 0.2930 · band geometric mean 0.2623
+      k=5: median density (main) 0.2470 · band index 1..k 0.2611 · band geometric mean 0.2515
+      k=10: median density (main) 0.1272 · band index 1..k 0.2197 · band geometric mean 0.1312
+  [MIOU-DEF: MATTERS] GT-only inv 0.3530 cap 21.01 · main definition 0.4029
+  [CLASS-BIAS: HOLDS] sigma 0.3 · k5 < mIoU in 50/50 · k5 < fwIoU in 50/50 · pairs reordered 0.079 · classes moved band 25.7
+      sigma 0.6 · k5 < mIoU in 50/50 · k5 < fwIoU in 38/50 · pairs reordered 0.149 · classes moved band 45.9
+  [BEVERAGE: ROBUST] k5 inv 0.2470 -> 0.2403 · cap 30.95 -> 31.80
+  [TIES: NEGLIGIBLE] max |half − dropped| 0.0000 · max tied share 0.0000
+  [DATASET PAIRS zoo11] mIoU 5/55 · fwIoU 3/55 · NWAE k=3 4/55 · NWAE k=5 4/55
+
+12. NOTES
+--------------------------------------------------------------------------------------------------------------
+  [RANKS] inversion with the ranks of d (unbanded): 0.2154
+  [BANDS] np.array_split quantile banding differs from the table's band_k5 column on 3 classes; k=3 and k=5 below use the table's band columns, only k=10 uses array_split

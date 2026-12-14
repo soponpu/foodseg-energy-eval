@@ -1,0 +1,120 @@
+==============================================================================================================
+REPORT — 73_measure_variants_and_closeness_CPU
+==============================================================================================================
+generated : 2026-11-06T09:31:10
+config    : {'table': 'energy_density_table_sr28.csv', 'n_boot': 5000, 'n_big': 10000, 'n_cross_boot': 1000, 'draws': 30, 'n_joint': 300, 'seed': 42, 'budget': 0.1}
+
+STATUS
+  W: OK
+  T: OK
+  E: OK
+  F: OK
+
+KEY
+  C N5k run 2 dataset mIoU of the networks (categories): 40.2, 46.1, 68.5, 71.4, 57.2, 17.3, 68.6, 68.8
+  C N5k new folds dataset mIoU of the networks (categories): 38.1, 43.7, 69.5, 71.8, 56.9, 16.7, 68.4, 67.9
+  C NV dataset mIoU of the networks (categories): 62.2, 46.9, 85.5, 89.0, 75.3, 9.9, 84.4, 87.5
+  D heterogeneity, lead of dish per-gram EWAE over fwIoU, N5k run 2 minus NV: 2.97 - 0.90 = 2.07; SE 1.06; z 1.95; two-sided p 0.051; percentile interval of the difference [-0.03, 4.13]
+  D heterogeneity, N5k new folds minus NV: 2.35 - 0.90 = 1.44; SE 1.06; z 1.36; p 0.174
+  D heterogeneity, run 1 (normal approximation from its recorded interval) minus NV: z 1.85; p 0.065
+  D run 1 p-value from its recorded interval (normal approximation): SE 0.740; z 3.78; p 0.00015
+  E hidden energy (whole-dish total minus annotated), kcal: median 0.0, IQR [0.0, 38.2], mean 26.3; % of dish median 0.0; dishes 970
+  E dishes with more than 5% unmasked energy: 416 (42.9%); their hidden energy median 48.4 kcal (IQR 27.4-77.5), 21.3% of the dish
+  E share of dishes the perfect-mask estimate underestimates: annotated target 49.4%; whole-dish target 64.5%
+  E mean dish energy (annotated, whole dish): 203.5, 229.8 kcal
+  E perfect-mask error on the annotated target: mean bias -9.4 kcal (+9.4%), median |b| 18.7%; within 10% 28.2%, within 20% 52.8%
+
+A_measures_on_W
+--------------------------------------------------------------------------------------------------------------
+            set                                        measure  inversion               lead over fwIoU lead over EWAE k=5, dish per-gram
+      N5k run 2                                           mIoU    45.2449 -0.98 [-1.87, -0.11] p=0.0320     -3.95 [-5.66, -2.27] p=0.0010
+      N5k run 2                     mIoU, ground-truth classes    44.1289  +0.14 [-0.21, 0.48] p=0.4758     -2.84 [-4.39, -1.24] p=0.0030
+      N5k run 2                                          fwIoU    44.2652                           NaN     -2.97 [-4.49, -1.44] p=0.0010
+      N5k run 2                            fwIoU, food classes    44.4461  -0.18 [-0.48, 0.13] p=0.2439     -3.15 [-4.71, -1.57] p=0.0010
+      N5k run 2           energy-weighted fwIoU, dish per-gram    44.1307  +0.13 [-0.28, 0.51] p=0.5097     -2.84 [-4.36, -1.28] p=0.0010
+      N5k run 2 energy-weighted fwIoU, dish per-gram five-band    44.1270  +0.14 [-0.26, 0.54] p=0.4818     -2.83 [-4.34, -1.29] p=0.0010
+      N5k run 2                    energy-weighted fwIoU, SR28    44.1456  +0.12 [-0.30, 0.54] p=0.5767     -2.85 [-4.39, -1.31] p=0.0010
+      N5k run 2          energy-weighted fwIoU, SR28 five-band    44.1827  +0.08 [-0.34, 0.49] p=0.6777     -2.89 [-4.42, -1.34] p=0.0010
+      N5k run 2                        EWAE k=5, dish per-gram    41.2937   +2.97 [1.44, 4.49] p=0.0010                               NaN
+      N5k run 2                                 EWAE k=5, SR28    41.9568   +2.31 [0.72, 3.82] p=0.0040      -0.66 [-1.45, 0.10] p=0.0950
+  N5k new folds                                           mIoU    45.6290 -1.31 [-2.24, -0.42] p=0.0090     -3.66 [-5.42, -2.05] p=0.0010
+  N5k new folds                     mIoU, ground-truth classes    44.3696  -0.05 [-0.40, 0.31] p=0.7736     -2.40 [-3.94, -0.83] p=0.0020
+  N5k new folds                                          fwIoU    44.3180                           NaN     -2.35 [-3.90, -0.80] p=0.0030
+  N5k new folds                            fwIoU, food classes    44.5271  -0.21 [-0.55, 0.15] p=0.2209     -2.56 [-4.06, -1.06] p=0.0010
+  N5k new folds           energy-weighted fwIoU, dish per-gram    44.4564  -0.14 [-0.55, 0.29] p=0.5217     -2.48 [-3.98, -0.98] p=0.0010
+  N5k new folds energy-weighted fwIoU, dish per-gram five-band    44.4304  -0.11 [-0.53, 0.31] p=0.5967     -2.46 [-3.95, -0.96] p=0.0010
+  N5k new folds                    energy-weighted fwIoU, SR28    44.5532  -0.24 [-0.65, 0.20] p=0.3088     -2.58 [-4.09, -1.08] p=0.0010
+  N5k new folds          energy-weighted fwIoU, SR28 five-band    44.5234  -0.21 [-0.62, 0.23] p=0.3808     -2.55 [-4.06, -1.04] p=0.0010
+  N5k new folds                        EWAE k=5, dish per-gram    41.9721   +2.35 [0.80, 3.90] p=0.0030                               NaN
+  N5k new folds                                 EWAE k=5, SR28    42.4199   +1.90 [0.34, 3.43] p=0.0120      -0.45 [-1.31, 0.41] p=0.2769
+             NV                                           mIoU    45.1045  -0.16 [-1.04, 0.64] p=0.7136      -1.07 [-2.81, 0.63] p=0.2019
+             NV                     mIoU, ground-truth classes    45.3079  -0.37 [-0.76, 0.01] p=0.0610      -1.27 [-2.80, 0.21] p=0.0860
+             NV                                          fwIoU    44.9410                           NaN      -0.90 [-2.38, 0.49] p=0.2029
+             NV                            fwIoU, food classes    44.9772  -0.04 [-0.36, 0.30] p=0.7756      -0.94 [-2.48, 0.54] p=0.2079
+             NV           energy-weighted fwIoU, dish per-gram    45.1367  -0.20 [-0.59, 0.19] p=0.3378      -1.10 [-2.64, 0.32] p=0.1439
+             NV energy-weighted fwIoU, dish per-gram five-band    45.0525  -0.11 [-0.48, 0.25] p=0.5637      -1.01 [-2.56, 0.41] p=0.1809
+             NV                    energy-weighted fwIoU, SR28    45.0392  -0.10 [-0.47, 0.29] p=0.5807      -1.00 [-2.56, 0.45] p=0.1879
+             NV          energy-weighted fwIoU, SR28 five-band    44.9949  -0.05 [-0.41, 0.31] p=0.7426      -0.96 [-2.51, 0.49] p=0.2069
+             NV                        EWAE k=5, dish per-gram    44.0393  +0.90 [-0.49, 2.38] p=0.2029                               NaN
+             NV                                 EWAE k=5, SR28    44.3742  +0.57 [-0.90, 2.04] p=0.5107      -0.33 [-1.55, 0.82] p=0.5467
+
+C_closeness
+--------------------------------------------------------------------------------------------------------------
+            set                                        stratum                 measure  comparisons    EWAE   fwIoU    lead      lo      hi      p  n_network_pairs
+      N5k run 2       closest third of |delta per-image fwIoU| EWAE k=5, dish per-gram         9045 47.2130 49.9502  2.7372 -0.0764  5.3245 0.0550              NaN
+      N5k run 2       closest third of |delta per-image fwIoU|          EWAE k=5, SR28         9045 47.0361 49.9502  2.9142  0.1266  5.6097 0.0390              NaN
+      N5k run 2                                   middle third EWAE k=5, dish per-gram         9052 43.3385 48.0557  4.7172  2.8736  6.6246 0.0010              NaN
+      N5k run 2                                   middle third          EWAE k=5, SR28         9052 44.0897 48.0557  3.9660  1.9969  5.9007 0.0010              NaN
+      N5k run 2                                 farthest third EWAE k=5, dish per-gram         9053 33.3370 34.7951  1.4581 -0.2792  3.3159 0.1009              NaN
+      N5k run 2                                 farthest third          EWAE k=5, SR28         9053 34.7509 34.7951  0.0442 -1.6865  1.8515 0.9505              NaN
+      N5k run 2  network pairs within 5 points of dataset mIoU EWAE k=5, dish per-gram         5818 45.6327 48.9343  3.3016  0.8577  5.7495 0.0090              6.0
+      N5k run 2  network pairs within 5 points of dataset mIoU          EWAE k=5, SR28         5818 46.2689 48.9343  2.6654  0.1700  5.1568 0.0340              6.0
+      N5k run 2 network pairs within 10 points of dataset mIoU EWAE k=5, dish per-gram         6785 44.9506 48.3272  3.3766  1.0754  5.6413 0.0030              NaN
+      N5k run 2 network pairs within 10 points of dataset mIoU          EWAE k=5, SR28         6785 45.7467 48.3272  2.5805  0.2404  4.8852 0.0260              NaN
+  N5k new folds       closest third of |delta per-image fwIoU| EWAE k=5, dish per-gram         9050 46.6615 49.4144  2.7529 -0.0717  5.6259 0.0570              NaN
+  N5k new folds       closest third of |delta per-image fwIoU|          EWAE k=5, SR28         9050 46.9600 49.4144  2.4544 -0.3462  5.3582 0.1000              NaN
+  N5k new folds                                   middle third EWAE k=5, dish per-gram         9053 43.9178 48.2271  4.3093  2.2391  6.4763 0.0010              NaN
+  N5k new folds                                   middle third          EWAE k=5, SR28         9053 44.1670 48.2271  4.0601  1.9833  6.1249 0.0010              NaN
+  N5k new folds                                 farthest third EWAE k=5, dish per-gram         9053 35.3403 35.3143 -0.0260 -1.6270  1.6606 0.9825              NaN
+  N5k new folds                                 farthest third          EWAE k=5, SR28         9053 36.1357 35.3143 -0.8214 -2.5472  0.9378 0.3828              NaN
+  N5k new folds  network pairs within 5 points of dataset mIoU EWAE k=5, dish per-gram         5819 46.3389 48.8744  2.5354  0.0344  5.0804 0.0460              6.0
+  N5k new folds  network pairs within 5 points of dataset mIoU          EWAE k=5, SR28         5819 46.3733 48.8744  2.5011  0.1059  4.9860 0.0430              6.0
+  N5k new folds network pairs within 10 points of dataset mIoU EWAE k=5, dish per-gram         6789 45.2858 48.4755  3.1897  0.9081  5.5640 0.0120              NaN
+  N5k new folds network pairs within 10 points of dataset mIoU          EWAE k=5, SR28         6789 45.5657 48.4755  2.9098  0.6724  5.2293 0.0120              NaN
+             NV       closest third of |delta per-image fwIoU| EWAE k=5, dish per-gram         7541 46.6914 50.6829  3.9915  1.3981  6.5358 0.0040              NaN
+             NV       closest third of |delta per-image fwIoU|          EWAE k=5, SR28         7541 46.4906 50.6829  4.1923  1.7163  6.7576 0.0020              NaN
+             NV                                   middle third EWAE k=5, dish per-gram         7541 45.0471 45.5112  0.4641 -1.7121  2.8978 0.6717              NaN
+             NV                                   middle third          EWAE k=5, SR28         7541 45.6969 45.5112 -0.1857 -2.4934  2.3132 0.8726              NaN
+             NV                                 farthest third EWAE k=5, dish per-gram         7541 40.3793 38.6288 -1.7504 -3.4140 -0.1199 0.0420              NaN
+             NV                                 farthest third          EWAE k=5, SR28         7541 40.9362 38.6288 -2.3074 -4.2274 -0.4836 0.0140              NaN
+             NV  network pairs within 5 points of dataset mIoU EWAE k=5, dish per-gram         4847 46.1729 50.5055  4.3326  1.8159  6.9661 0.0030              6.0
+             NV  network pairs within 5 points of dataset mIoU          EWAE k=5, SR28         4847 46.0268 50.5055  4.4786  1.9825  6.9612 0.0030              6.0
+             NV network pairs within 10 points of dataset mIoU EWAE k=5, dish per-gram         5655 46.5782 49.9381  3.3599  1.0697  5.6839 0.0080              NaN
+             NV network pairs within 10 points of dataset mIoU          EWAE k=5, SR28         5655 46.5770 49.9381  3.3611  1.0566  5.6295 0.0060              NaN
+
+B_energy_weighted_fwIoU_T
+--------------------------------------------------------------------------------------------------------------
+         set                          measure  inversion  coverage      lead over EWAE k=5       lead over fwIoU
+    released                            fwIoU    33.9306   27.6319   -9.23 [-10.07, -8.41]                   NaN
+    released              fwIoU, food classes    34.5026   27.1529   -9.80 [-10.66, -8.93]  -0.57 [-0.80, -0.33]
+    released            energy-weighted fwIoU    34.0624   23.9996   -9.36 [-10.25, -8.57]   -0.13 [-0.48, 0.21]
+    released energy-weighted fwIoU, five-band    34.1247   23.8695   -9.42 [-10.32, -8.64]   -0.19 [-0.53, 0.11]
+    released                         EWAE k=5    24.7026   30.9457                     NaN   +9.23 [8.41, 10.07]
+        ours                            fwIoU    35.5169   26.2588   -9.42 [-10.36, -8.41]                   NaN
+        ours              fwIoU, food classes    35.8329   24.8506   -9.73 [-10.71, -8.69]  -0.32 [-0.56, -0.05]
+        ours            energy-weighted fwIoU    35.3142   23.4158   -9.22 [-10.17, -8.24]   +0.20 [-0.18, 0.58]
+        ours energy-weighted fwIoU, five-band    35.3964   23.6384   -9.30 [-10.22, -8.29]   +0.12 [-0.27, 0.48]
+        ours                         EWAE k=5    26.0990   29.9482                     NaN   +9.42 [8.41, 10.36]
+  MyFoodRepo                            fwIoU    28.8182   28.4446 -15.12 [-15.94, -14.35]                   NaN
+  MyFoodRepo              fwIoU, food classes    30.4357   14.7133 -16.73 [-17.84, -15.78]  -1.62 [-2.30, -0.96]
+  MyFoodRepo            energy-weighted fwIoU    30.0677   12.3736 -16.37 [-17.45, -15.39]  -1.25 [-1.93, -0.57]
+  MyFoodRepo energy-weighted fwIoU, five-band    30.2133   14.7133 -16.51 [-17.61, -15.57]  -1.40 [-2.08, -0.74]
+  MyFoodRepo                         EWAE k=5    13.7011   44.1287                     NaN +15.12 [14.35, 15.94]
+
+F_coverage_ties
+--------------------------------------------------------------------------------------------------------------
+                  measure  coverage_image_order  coverage_random_ties_mean  max_abs_diff  networks_with_tie_at_cut
+                    fwIoU               22.6996                    22.6996           0.0                         0
+            net food area               17.0184                    17.0184           0.0                         0
+  EWAE k=5, dish per-gram               22.1977                    22.1977           0.0                         0
+           EWAE k=5, SR28               22.4758                    22.4758           0.0                         0

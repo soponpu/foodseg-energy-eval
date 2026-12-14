@@ -1,0 +1,499 @@
+label,category_id,name,name_readable,kcal_per_100g,is_drink,band_k2,band_k3,band_k5
+1,50,beetroot-steamed-without-addition-of-salt,"Beetroot, steamed, without addition of salt",44,False,1,1,1
+2,143,carrot-steamed-without-addition-of-salt,"Carrot, steamed, without addition of salt",35,False,1,1,1
+3,158,mushroom-average-stewed-without-addition-of-fat-without-addition-of-salt,"Mushroom, (average), stewed, without addition of fat, without addition of salt",28,False,1,1,1
+4,198,savoy-cabbage-steamed-without-addition-of-salt,"Savoy cabbage, steamed, without addition of salt",27,False,1,1,1
+5,232,zucchini-stewed-without-addition-of-fat-without-addition-of-salt,"Zucchini, stewed, without addition of fat, without addition of salt",17,False,1,1,1
+6,236,vanille-cream-cooked-custard-creme-dessert,"Vanille cream, cooked, Custard, Crème dessert",120,False,1,2,2
+7,259,shrimp-boiled,"Shrimp, boiled",99,False,1,2,2
+8,281,spinach-steamed-without-addition-of-salt,"Spinach, steamed, without addition of salt",23,False,1,1,1
+9,282,spinach-raw,"Spinach, raw",23,False,1,1,1
+10,387,green-bean-steamed-without-addition-of-salt,"Green bean, steamed, without addition of salt",35,False,1,1,1
+11,483,sweet-corn-canned,"Sweet corn, canned",81,False,1,1,2
+12,578,watermelon-fresh,"Watermelon, fresh",30,False,1,1,1
+13,629,pizza-with-ham-with-mushrooms-baked,"Pizza, with ham, with mushrooms, baked",230,False,2,2,3
+14,630,pizza-with-ham-baked,"Pizza, with ham, baked",240,False,2,2,4
+15,633,pizza-with-vegetables-baked,"Pizza, with vegetables, baked",220,False,2,2,3
+16,656,bell-pepper-red-stewed-without-addition-of-fat-without-addition-of-salt,"Bell pepper, red, stewed, without addition of fat, without addition of salt",28,False,1,1,1
+17,727,applesauce-unsweetened-canned,"Applesauce, unsweetened, canned",42,False,1,1,1
+18,732,quiche-with-cheese-baked-with-puff-pastry,"Quiche, with cheese, baked, with puff pastry",300,False,2,3,4
+19,733,quiche-with-spinach-baked-with-cake-dough,"Quiche, with spinach, baked, with cake dough",250,False,2,2,4
+20,752,risotto-with-mushrooms-cooked,"Risotto, with mushrooms, cooked",140,False,1,2,3
+21,780,potato-salad-with-mayonnaise-yogurt-dressing,"Potato salad, with mayonnaise yogurt dressing",150,False,1,2,3
+22,843,wienerli-swiss-sausage,Wienerli (Swiss sausage),270,False,2,3,4
+23,870,curds-natural-with-at-most-10-fidm,"Curds, natural, with at most 10% fidm",75,False,1,1,2
+24,922,tuna-in-oil-drained,"Tuna, in oil, drained",198,False,2,2,3
+25,929,tomato-stewed-without-addition-of-fat-without-addition-of-salt,"Tomato, stewed, without addition of fat, without addition of salt",20,False,1,1,1
+26,1004,sweet-potato,Sweet potato,86,False,1,1,2
+27,1007,country-fries,Country fries,150,False,1,2,3
+28,1009,potato-gnocchi,Potato-gnocchi,140,False,1,2,3
+29,1010,potatoes-steamed,Potatoes steamed,80,False,1,1,2
+30,1013,chips-french-fries,"Chips, french fries",312,False,2,3,4
+31,1014,rosti,Rosti,160,False,1,2,3
+32,1019,vegetable-mix-peas-and-carrots,"Vegetable mix, peas and carrots",50,False,1,1,2
+33,1020,coleslaw-chopped-without-sauce,Coleslaw (chopped without sauce),25,False,1,1,1
+34,1021,vegetables,Vegetables,30,False,1,1,1
+35,1022,mixed-vegetables,Mixed vegetables,40,False,1,1,1
+36,1024,ratatouille,Ratatouille,60,False,1,1,2
+37,1026,mixed-salad-chopped-without-sauce,Mixed salad (chopped without sauce),20,False,1,1,1
+38,1032,leaf-spinach,Leaf spinach,23,False,1,1,1
+39,1033,witloof-chicory,Witloof chicory,17,False,1,1,1
+40,1038,salad-rocket,"Salad, rocket",25,False,1,1,1
+41,1040,salad-leaf-salad-green,"Salad, leaf / salad, green",15,False,1,1,1
+42,1050,salad-lambs-ear,"Salad, lambs' ear",21,False,1,1,1
+43,1054,artichoke,Artichoke,47,False,1,1,2
+44,1055,eggplant,Eggplant,25,False,1,1,1
+45,1056,avocado,Avocado,160,False,1,2,3
+46,1058,french-beans,French beans,31,False,1,1,1
+47,1060,cucumber-pickled,"Cucumber, pickled ",12,False,1,1,1
+48,1061,cucumber,Cucumber,15,False,1,1,1
+49,1062,capers,Capers,23,False,1,1,1
+50,1065,pumpkin,Pumpkin,26,False,1,1,1
+51,1068,bell-pepper-red-raw,"Bell pepper, red, raw ",31,False,1,1,1
+52,1069,tomato-raw,"Tomato, raw ",18,False,1,1,1
+53,1070,zucchini,Zucchini,17,False,1,1,1
+54,1074,red-radish,Red radish,16,False,1,1,1
+55,1075,beetroot-raw,"Beetroot, raw",43,False,1,1,1
+56,1076,white-radish,White radish,18,False,1,1,1
+57,1078,carrot-raw,"Carrot, raw",41,False,1,1,1
+58,1082,celeriac,Celeriac,42,False,1,1,1
+59,1084,cauliflower,Cauliflower,25,False,1,1,1
+60,1085,broccoli,Broccoli,34,False,1,1,1
+61,1086,chinese-cabbage,Chinese cabbage,13,False,1,1,1
+62,1089,kolhrabi,Kolhrabi,27,False,1,1,1
+63,1090,romanesco,Romanesco,31,False,1,1,1
+64,1091,brussel-sprouts,Brussel sprouts,43,False,1,1,1
+65,1092,red-cabbage,Red cabbage,31,False,1,1,1
+66,1093,sauerkraut,Sauerkraut,19,False,1,1,1
+67,1094,white-cabbage,White cabbage,25,False,1,1,1
+68,1098,mushroom,Mushroom,22,False,1,1,1
+69,1102,mushrooms,Mushrooms,22,False,1,1,1
+70,1107,peas,Peas,81,False,1,1,2
+71,1108,corn,Corn,86,False,1,1,2
+72,1111,spring-onion-scallion,Spring onion / scallion,32,False,1,1,1
+73,1112,garlic,Garlic,149,False,1,2,3
+74,1113,leek,Leek,61,False,1,1,2
+75,1115,pearl-onions,Pearl onions,40,False,1,1,1
+76,1116,onion,Onion,40,False,1,1,1
+77,1119,fennel,Fennel,31,False,1,1,1
+78,1120,swiss-chard,Swiss chard,19,False,1,1,1
+79,1121,mungbean-sprouts,Mungbean sprouts,30,False,1,1,1
+80,1123,green-asparagus,Green asparagus,20,False,1,1,1
+81,1124,white-asparagus,White asparagus,20,False,1,1,1
+82,1125,shoots,Shoots,30,False,1,1,1
+83,1126,alfa-sprouts,Alfa sprouts,23,False,1,1,1
+84,1130,celery,Celery,16,False,1,1,1
+85,1134,bean-seeds,bean seeds,120,False,1,2,2
+86,1138,beans-kidney,"Beans, kidney",127,False,1,2,3
+87,1141,beans-white,"Beans, white",139,False,1,2,3
+88,1143,chickpeas,Chickpeas,164,False,2,2,3
+89,1144,lentils,Lentils,116,False,1,2,2
+90,1150,pineapple,Pineapple,50,False,1,1,2
+91,1151,apple,Apple,52,False,1,1,2
+92,1152,pomegranate,Pomegranate,83,False,1,1,2
+93,1153,apricots,Apricots,48,False,1,1,2
+94,1154,banana,Banana,89,False,1,1,2
+95,1156,berries,Berries,50,False,1,1,2
+96,1157,pear,Pear,57,False,1,1,2
+97,1158,blackberry,Blackberry,43,False,1,1,1
+98,1162,dates,Dates,282,False,2,3,4
+99,1163,strawberries,Strawberries,32,False,1,1,1
+100,1164,figs,Figs,74,False,1,1,2
+101,1166,fruit-salad,Fruit salad,55,False,1,1,2
+102,1167,grapefruit-pomelo,"Grapefruit, pomelo",42,False,1,1,1
+103,1169,blueberries,Blueberries,57,False,1,1,2
+104,1170,raspberries,Raspberries,52,False,1,1,2
+105,1174,kaki,Kaki,70,False,1,1,2
+106,1175,cherries,Cherries,63,False,1,1,2
+107,1176,kiwi,Kiwi,61,False,1,1,2
+108,1180,mandarine,Mandarine,53,False,1,1,2
+109,1181,mango,Mango,60,False,1,1,2
+110,1184,sugar-melon,Sugar Melon,34,False,1,1,1
+111,1186,nectarine,Nectarine,44,False,1,1,1
+112,1187,orange,Orange,47,False,1,1,2
+113,1190,peach,Peach,39,False,1,1,1
+114,1191,plums,Plums,46,False,1,1,2
+115,1198,grapes,Grapes,69,False,1,1,2
+116,1199,dried-raisins,Dried raisins,299,False,2,3,4
+117,1200,lemon,Lemon,29,False,1,1,1
+118,1201,damson-plum,Damson plum,46,False,1,1,2
+119,1203,peanut-butter,Peanut butter,588,False,2,3,5
+120,1204,chestnuts,Chestnuts,200,False,2,2,3
+121,1205,seeds,Seeds,560,False,2,3,5
+122,1206,pumpkin-seeds,Pumpkin seeds,559,False,2,3,5
+123,1207,pine-nuts,Pine nuts,673,False,2,3,5
+124,1208,sunflower-seeds,Sunflower seeds,584,False,2,3,5
+125,1209,mixed-seeds,Mixed seeds,560,False,2,3,5
+126,1210,almonds,Almonds,579,False,2,3,5
+127,1211,nuts,Nuts,607,False,2,3,5
+128,1212,walnut,Walnut,654,False,2,3,5
+129,1213,cashew-nut,Cashew nut,553,False,2,3,5
+130,1214,peanut,Peanut,567,False,2,3,5
+131,1215,hazelnut,Hazelnut,628,False,2,3,5
+132,1216,coconut,Coconut,354,False,2,3,5
+133,1218,brazil-nut,Brazil nut,659,False,2,3,5
+134,1219,pecan-nut,Pecan nut,691,False,2,3,5
+135,1220,mixed-nuts,Mixed nuts,607,False,2,3,5
+136,1221,pistachio,Pistachio,560,False,2,3,5
+137,1222,linseeds,Linseeds,534,False,2,3,5
+138,1223,sesame-seeds,Sesame seeds,573,False,2,3,5
+139,1228,green-olives,Green olives,145,False,1,2,3
+140,1229,black-olives,Black olives,115,False,1,2,2
+141,1237,milk,Milk,64,True,1,1,2
+142,1249,kefir-drink,Kefir drink,60,True,1,1,2
+143,1253,coconut-milk,Coconut milk,230,True,2,2,3
+144,1256,soya-drink-soy-milk,Soya drink (soy milk),40,True,1,1,1
+145,1257,soya-yaourt-yahourt-yogourt-ou-yoghourt,"Soya Yaourt, yahourt, yogourt ou yoghourt",60,False,1,1,2
+146,1264,cottage-cheese,Cottage cheese,98,False,1,2,2
+147,1266,curd,Curd,75,False,1,1,2
+148,1280,blue-mould-cheese,Blue mould cheese,353,False,2,3,5
+149,1282,brie,Brie,334,False,2,3,5
+150,1290,cheddar,Cheddar,403,False,2,3,5
+151,1293,emmental-cheese,Emmental cheese,380,False,2,3,5
+152,1294,feta,Feta,264,False,2,3,4
+153,1295,fondue,Fondue,230,False,2,2,3
+154,1300,fresh-cheese,Fresh cheese,200,False,2,2,3
+155,1307,gruyere,Gruyère,413,False,2,3,5
+156,1308,semi-hard-cheese,Semi-hard cheese,360,False,2,3,5
+157,1309,halloumi,Halloumi,321,False,2,3,4
+158,1310,hard-cheese,Hard cheese,400,False,2,3,5
+159,1311,cheese,Cheese,380,False,2,3,5
+160,1321,mozzarella,Mozzarella,280,False,2,3,4
+161,1323,parmesan,Parmesan,431,False,2,3,5
+162,1325,philadelphia,Philadelphia,253,False,2,2,4
+163,1327,cheese-for-raclette,Cheese for raclette,357,False,2,3,5
+164,1328,cream-cheese,Cream cheese,342,False,2,3,5
+165,1337,processed-cheese,Processed cheese,300,False,2,3,4
+166,1346,tete-de-moine,Tête de Moine,400,False,2,3,5
+167,1348,tomme,Tomme,300,False,2,3,4
+168,1352,soft-cheese,Soft cheese,320,False,2,3,4
+169,1366,mousse,Mousse,225,False,2,2,3
+170,1367,panna-cotta,Panna cotta,230,False,2,2,3
+171,1371,tiramisu,Tiramisu,283,False,2,3,4
+172,1376,cream,Cream,250,False,2,2,4
+173,1383,sour-cream,Sour cream,193,False,2,2,3
+174,1384,thickened-cream-35,Thickened cream (> 35%),340,False,2,3,5
+175,1402,dairy-ice-cream,Dairy ice cream,207,False,2,2,3
+176,1411,sorbet,Sorbet,130,False,1,2,3
+177,1422,flakes-oat,"Flakes, oat",372,False,2,3,5
+178,1453,rice-noodles-vermicelli,Rice noodles/vermicelli,109,False,1,2,2
+179,1454,bulgur,Bulgur,83,False,1,1,2
+180,1455,couscous,Couscous,112,False,1,2,2
+181,1456,ebly,Ebly,120,False,1,2,2
+182,1463,grits-polenta-maize-flour,"Grits, polenta, maize flour",85,False,1,1,2
+183,1467,quinoa,Quinoa,120,False,1,2,2
+184,1468,rice,Rice,130,False,1,2,3
+185,1469,rice-basmati,"Rice, Basmati",130,False,1,2,3
+186,1471,rice-jasmin,"Rice, Jasmin",130,False,1,2,3
+187,1478,rice-whole-grain,"Rice, whole-grain",123,False,1,2,3
+188,1479,rice-wild,"Rice, wild",101,False,1,2,2
+189,1482,spaetzle,Spaetzle,150,False,1,2,3
+190,1483,pasta,Pasta,158,False,1,2,3
+191,1487,pasta-hornli,"Pasta, Hörnli",158,False,1,2,3
+192,1488,pasta-in-butterfly-form-farfalle,"Pasta in butterfly form, farfalle",158,False,1,2,3
+193,1490,pasta-linguini-parpadelle-tagliatelle,"Pasta, linguini, parpadelle, Tagliatelle",158,False,1,2,3
+194,1492,pasta-in-conch-form,Pasta in conch form,158,False,1,2,3
+195,1494,pasta-noodles,"Pasta, noodles",158,False,1,2,3
+196,1496,pasta-penne,"Pasta, penne",158,False,1,2,3
+197,1500,pasta-ravioli-stuffing,"Pasta, ravioli, stuffing",200,False,2,2,3
+198,1505,pasta-spaghetti,"Pasta, spaghetti",158,False,1,2,3
+199,1506,pasta-twist,"Pasta, twist",158,False,1,2,3
+200,1509,pasta-tortelloni-stuffing,"Pasta, tortelloni, stuffing",220,False,2,2,3
+201,1513,pasta-wholemeal,"Pasta, wholemeal",150,False,1,2,3
+202,1517,bagel-without-filling,Bagel (without filling),257,False,2,2,4
+203,1520,bread-french-white-flour,"Bread, French (white flour)",270,False,2,3,4
+204,1522,bread,Bread,260,False,2,3,4
+205,1523,bread-5-grain,"Bread, 5-grain",250,False,2,2,4
+206,1528,bread-spelt,"Bread, spelt",250,False,2,2,4
+207,1533,bread-fruit,"Bread, fruit",280,False,2,3,4
+208,1536,bread-half-white,"Bread, half white",250,False,2,2,4
+209,1538,bread-grain,"Bread, grain",250,False,2,2,4
+210,1545,bread-nut,"Bread, nut",290,False,2,3,4
+211,1546,bread-olive,"Bread, olive",270,False,2,3,4
+212,1547,bread-pita,"Bread, pita",275,False,2,3,4
+213,1551,bread-rye,"Bread, rye",259,False,2,3,4
+214,1554,bread-whole-wheat,"Bread, whole wheat",247,False,2,2,4
+215,1556,bread-sourdough,"Bread, sourdough",260,False,2,3,4
+216,1557,bread-black,"Bread, black",230,False,2,2,3
+217,1559,bread-ticino,"Bread, Ticino",270,False,2,3,4
+218,1560,bread-toast,"Bread, toast",265,False,2,3,4
+219,1561,bread-wholemeal-toast,"Bread, wholemeal toast",250,False,2,2,4
+220,1565,bread-wholemeal,"Bread, wholemeal",247,False,2,2,4
+221,1566,bread-white,"Bread, white",265,False,2,3,4
+222,1568,brioche,Brioche,350,False,2,3,5
+223,1569,roll-of-half-white-or-white-flour-with-large-void,"Roll of half-white or white flour, with large void",270,False,2,3,4
+224,1572,hamburger-bun,Hamburger bun,280,False,2,3,4
+225,1580,roll-with-pieces-of-chocolate,Roll with pieces of chocolate,380,False,2,3,5
+226,1584,white-bread-with-butter-eggs-and-milk,"White bread with butter, eggs and milk",300,False,2,3,4
+227,1587,focaccia,Focaccia,270,False,2,3,4
+228,1588,croissant,Croissant,406,False,2,3,5
+229,1592,croissant-wholegrain,"Croissant, wholegrain",380,False,2,3,5
+230,1595,lye-pretzel-soft,Lye pretzel (soft),290,False,2,3,4
+231,1607,braided-white-loaf,Braided white loaf,300,False,2,3,4
+232,1612,crisp-bread-wasa,"Crisp bread, Wasa",330,False,2,3,4
+233,1614,breadcrumbs-unspiced,Breadcrumbs (unspiced),395,False,2,3,5
+234,1615,rice-waffels,Rice waffels,387,False,2,3,5
+235,1616,grissini,Grissini,410,False,2,3,5
+236,1620,rusk-wholemeal,"Rusk, wholemeal",400,False,2,3,5
+237,1626,corn-flakes,Corn Flakes,357,False,2,3,5
+238,1627,crunch-muesli,Crunch Müesli,430,False,2,3,5
+239,1670,muesli,Müesli,360,False,2,3,5
+240,1695,dough-puff-pastry-shortcrust-bread-pizza-dough,"Dough (puff pastry, shortcrust, bread, pizza dough)",330,False,2,3,4
+241,1696,pastry-flaky,"Pastry, flaky",550,False,2,3,5
+242,1707,meat,Meat,200,False,2,2,3
+243,1711,minced-meat,Minced meat,250,False,2,2,4
+244,1724,beef,Beef,200,False,2,2,3
+245,1725,beef-roast,"Beef, roast",190,False,2,2,3
+246,1727,beef-sirloin-steak,"Beef, sirloin steak",210,False,2,2,3
+247,1728,beef-filet,"Beef, filet",180,False,2,2,3
+248,1730,beef-minced-only-meat,"Beef, minced (only meat)",250,False,2,2,4
+249,1731,beef-cut-into-stripes-only-meat,"Beef, cut into stripes (only meat)",160,False,1,2,3
+250,1748,pork,Pork,240,False,2,2,4
+251,1749,pork-roast,"Pork, roast",230,False,2,2,3
+252,1757,pork-chop,"Pork, chop",230,False,2,2,3
+253,1760,pork-escalope,"Pork, escalope",160,False,1,2,3
+254,1765,lamb,Lamb,260,False,2,3,4
+255,1770,lamb-chop,"Lamb, chop",280,False,2,3,4
+256,1788,chicken,Chicken,220,False,2,2,3
+257,1789,chicken-breast,"Chicken, breast",165,False,2,2,3
+258,1791,chicken-wing,"Chicken, wing",260,False,2,3,4
+259,1793,chicken-cut-into-stripes-only-meat,"Chicken, cut into stripes (only meat)",150,False,1,2,3
+260,1794,chicken-leg,"Chicken, leg",210,False,2,2,3
+261,1831,frying-sausage,Frying sausage,300,False,2,3,4
+262,1835,cervelat,Cervelat,290,False,2,3,4
+263,1837,chicken-nuggets,Chicken nuggets,296,False,2,3,4
+264,1838,chorizo,Chorizo,455,False,2,3,5
+265,1845,meatloaf,Meatloaf,230,False,2,2,3
+266,1849,hamburger,Hamburger,250,False,2,2,4
+267,1853,dried-meat,Dried meat,230,False,2,2,3
+268,1856,veal-sausage,Veal sausage,280,False,2,3,4
+269,1857,processed-meat-charcuterie,"Processed meat, Charcuterie",300,False,2,3,4
+270,1879,salami,Salami,400,False,2,3,5
+271,1883,cooked-sausage,Cooked sausage,280,False,2,3,4
+272,1886,ham,Ham,145,False,1,2,3
+273,1889,ham-cooked,"Ham, cooked",120,False,1,2,2
+274,1893,ham-raw,"Ham, raw",250,False,2,2,4
+275,1895,ham-turkey,"Ham, turkey",110,False,1,2,2
+276,1908,smoked-cooked-sausage-of-pork-and-beef-meat-sausag,Smoked cooked sausage of pork and beef meat sausag,300,False,2,3,4
+277,1914,bacon,Bacon,400,False,2,3,5
+278,1915,bacon-frying,"Bacon, frying",450,False,2,3,5
+279,1916,bacon-cooking,"Bacon, cooking",350,False,2,3,5
+280,1917,bacon-raw,"Bacon, raw",400,False,2,3,5
+281,1919,meat-terrine-pate,"Meat terrine, paté",320,False,2,3,4
+282,1924,sausage,Sausage,300,False,2,3,4
+283,1942,veggie-burger,Veggie burger,200,False,2,2,3
+284,1948,tofu,Tofu,120,False,1,2,2
+285,1956,fish,Fish,130,False,1,2,3
+286,1958,cod,Cod,82,False,1,1,2
+287,1967,salmon,Salmon,208,False,2,2,3
+288,1975,anchovies,Anchovies,210,False,2,2,3
+289,1980,tuna,Tuna,130,False,1,2,3
+290,1985,shrimp-prawn-small,Shrimp / prawn (small),99,False,1,2,2
+291,1986,shrimp-prawn-large,Shrimp / prawn (large),99,False,1,2,2
+292,2002,fish-crunchies-battered,Fish crunchies (battered),250,False,2,2,4
+293,2003,fish-fingers-breaded,Fish fingers (breaded),230,False,2,2,3
+294,2022,egg,Egg,155,False,1,2,3
+295,2031,oil,Oil,884,False,2,3,5
+296,2053,butter,Butter,717,False,2,3,5
+297,2056,butter-herb,"Butter, herb",650,False,2,3,5
+298,2062,margarine,Margarine,717,False,2,3,5
+299,2073,praline,Praline,530,False,2,3,5
+300,2099,jam,Jam,250,False,2,2,4
+301,2103,honey,Honey,304,False,2,3,4
+302,2113,sugar-glazing,"Sugar, glazing",390,False,2,3,5
+303,2115,maple-syrup-concentrate,Maple syrup (Concentrate),260,False,2,3,4
+304,2131,dark-chocolate,Dark chocolate,546,False,2,3,5
+305,2132,milk-chocolate,Milk chocolate,535,False,2,3,5
+306,2133,white-chocolate,White chocolate,539,False,2,3,5
+307,2134,chocolate,Chocolate,540,False,2,3,5
+308,2135,chocolate-filled,"Chocolate, filled",480,False,2,3,5
+309,2171,cocoa-powder,Cocoa powder,300,False,2,3,4
+310,2172,hazelnut-chocolate-spread-nutella-ovomaltine-caotina,"Hazelnut-chocolate spread(Nutella, Ovomaltine, Caotina)",539,False,2,3,5
+311,2184,m-m-s,M&M's,492,False,2,3,5
+312,2194,chocolate-egg-small,"Chocolate egg, small",520,False,2,3,5
+313,2203,sweets-candies,Sweets / candies,390,False,2,3,5
+314,2211,gummi-bears-fruit-jellies-jelly-babies-with-fruit-essence,"Gummi bears, fruit jellies, Jelly babies with fruit essence",343,False,2,3,5
+315,2237,apple-pie,Apple pie,237,False,2,2,4
+316,2254,brownie,Brownie,466,False,2,3,5
+317,2259,cake-oblong,Cake (oblong),400,False,2,3,5
+318,2262,lemon-cake,Lemon Cake,380,False,2,3,5
+319,2269,crepe-plain,"Crêpe, plain",200,False,2,2,3
+320,2278,fruit-tart,Fruit tart,250,False,2,2,4
+321,2300,cake-marble,"Cake, marble",400,False,2,3,5
+322,2303,cake-chocolate,"Cake, chocolate",371,False,2,3,5
+323,2312,muffin,Muffin,380,False,2,3,5
+324,2320,omelette-plain,"Omelette, plain",154,False,1,2,3
+325,2333,carrot-cake,Carrot cake,400,False,2,3,5
+326,2340,black-forest-tart,Black Forest Tart,280,False,2,3,4
+327,2350,tart,Tart,300,False,2,3,4
+328,2355,waffle,Waffle,290,False,2,3,4
+329,2362,croissant-with-chocolate-filling,Croissant with chocolate filling,420,False,2,3,5
+330,2376,cookies,Cookies,480,False,2,3,5
+331,2388,biscuits,Biscuits,450,False,2,3,5
+332,2395,macaroon,Macaroon,400,False,2,3,5
+333,2400,meringue,Meringue,390,False,2,3,5
+334,2408,biscuit-with-butter,Biscuit with Butter,480,False,2,3,5
+335,2413,chocolate-cookies,Chocolate cookies,490,False,2,3,5
+336,2446,juice-apple,"Juice, apple",46,True,1,1,2
+337,2452,juice-multifruit,"Juice, multifruit",50,True,1,1,2
+338,2454,juice-orange,"Juice, orange",45,True,1,1,2
+339,2461,smoothie,Smoothie,60,True,1,1,2
+340,2467,coca-cola,Coca Cola,42,True,1,1,1
+341,2468,coca-cola-zero,Coca Cola Zero,0,True,1,1,1
+342,2470,ice-tea,Ice tea,28,True,1,1,1
+343,2495,syrup-diluted-ready-to-drink,"Syrup (diluted, ready to drink)",30,True,1,1,1
+344,2498,tea,Tea,1,True,1,1,1
+345,2501,cappuccino,Cappuccino,40,True,1,1,1
+346,2504,espresso-with-caffeine,"Espresso, with caffeine",2,True,1,1,1
+347,2512,coffee-with-caffeine,"Coffee, with caffeine",2,True,1,1,1
+348,2513,coffee-decaffeinated,"Coffee, decaffeinated",2,True,1,1,1
+349,2518,latte-macchiato-with-caffeine,"Latte macchiato, with caffeine",50,True,1,1,2
+350,2521,white-coffee-with-caffeine,"White coffee, with caffeine",25,True,1,1,1
+351,2524,ristretto-with-caffeine,"Ristretto, with caffeine",2,True,1,1,1
+352,2530,tea-green,"Tea, green",1,True,1,1,1
+353,2534,tea-black,"Tea, black",1,True,1,1,1
+354,2543,tea-verveine,"Tea, verveine",1,True,1,1,1
+355,2546,tea-fruit,"Tea, fruit",1,True,1,1,1
+356,2548,tea-spice,"Tea, spice",1,True,1,1,1
+357,2553,tea-ginger,"Tea, ginger",1,True,1,1,1
+358,2555,herbal-tea,Herbal tea,1,True,1,1,1
+359,2562,tea-peppermint,"Tea, peppermint",1,True,1,1,1
+360,2563,tea-rooibos,"Tea, rooibos",1,True,1,1,1
+361,2577,ice-cubes,Ice cubes,0,True,1,1,1
+362,2578,water,Water,0,True,1,1,1
+363,2580,water-mineral,"Water, mineral",0,True,1,1,1
+364,2585,aperitif-with-alcohol-aperol-spritz,"Aperitif, with alcohol, apérol, Spritz",100,True,1,2,2
+365,2588,cocktail,Cocktail,150,True,1,2,3
+366,2605,champagne,Champagne,76,True,1,1,2
+367,2607,prosecco,Prosecco,75,True,1,1,2
+368,2610,sekt,Sekt,80,True,1,1,2
+369,2616,wine-rose,"Wine, rosé",71,True,1,1,2
+370,2618,wine-red,"Wine, red",85,True,1,1,2
+371,2620,wine-white,"Wine, white",82,True,1,1,2
+372,2634,beer,Beer,43,True,1,1,1
+373,2636,light-beer,Light beer,29,True,1,1,1
+374,2711,sauce-savoury,Sauce (savoury),100,False,1,2,2
+375,2714,sauce-roast,"Sauce, roast",60,False,1,1,2
+376,2716,sauce-carbonara,"Sauce, carbonara",200,False,2,2,3
+377,2718,sauce-cocktail,"Sauce, cocktail",400,False,2,3,5
+378,2719,sauce-curry,"Sauce, curry",120,False,1,2,2
+379,2728,sauce-pesto,"Sauce, pesto",450,False,2,3,5
+380,2729,sauce-mushroom,"Sauce, mushroom",100,False,1,2,2
+381,2730,sauce-cream,"Sauce, cream",160,False,1,2,3
+382,2731,sauce-sweet-sour,"Sauce, sweet & sour",150,False,1,2,3
+383,2734,ketchup,Ketchup,112,False,1,2,2
+384,2736,bolognaise-sauce,Bolognaise sauce,130,False,1,2,3
+385,2738,tomato-sauce,Tomato sauce,50,False,1,1,2
+386,2740,dips,Dips,250,False,2,2,4
+387,2741,salad-dressing,Salad dressing,300,False,2,3,4
+388,2742,balsamic-salad-dressing,Balsamic salad dressing,250,False,2,2,4
+389,2743,french-salad-dressing,French salad dressing,400,False,2,3,5
+390,2744,italian-salad-dressing,Italian salad dressing,250,False,2,2,4
+391,2747,oil-vinegar-salad-dressing,Oil & vinegar salad dressing,450,False,2,3,5
+392,2749,guacamole,Guacamole,160,False,1,2,3
+393,2750,mayonnaise,Mayonnaise,680,False,2,3,5
+394,2751,tartar-sauce,Tartar sauce,500,False,2,3,5
+395,2752,tzatziki,Tzatziki,100,False,1,2,2
+396,2760,basil,Basil,23,False,1,1,1
+397,2767,coriander,Coriander,23,False,1,1,1
+398,2768,bouquet-garni,Bouquet garni,40,False,1,1,1
+399,2773,parsley,Parsley,36,False,1,1,1
+400,2778,chives,Chives,30,False,1,1,1
+401,2791,cenovis-yeast-spread,"Cenovis, yeast spread",230,False,2,2,3
+402,2807,sauce-soya,"Sauce, soya",53,False,1,1,2
+403,2810,mustard,Mustard,66,False,1,1,2
+404,2811,mustard-dijon,"Mustard, Dijon",140,False,1,2,3
+405,2815,balsamic-vinegar,Balsamic vinegar,88,False,1,1,2
+406,2836,soup-vegetable,"Soup, vegetable",35,False,1,1,1
+407,2837,soup-cream-of-vegetables,"Soup, cream of vegetables",70,False,1,1,2
+408,2840,soup-potato,"Soup, potato",70,False,1,1,2
+409,2841,soup-pumpkin,"Soup, pumpkin",50,False,1,1,2
+410,2846,soup-miso,"Soup, Miso",30,False,1,1,1
+411,2852,soup-tomato,"Soup, tomato",40,False,1,1,1
+412,2855,bouillon,Bouillon,5,False,1,1,1
+413,2859,bouillon-vegetable,"Bouillon, vegetable",5,False,1,1,1
+414,2873,falafel-balls,Falafel (balls),333,False,2,3,4
+415,2895,savoury-puff-pastry,Savoury puff pastry,400,False,2,3,5
+416,2896,savoury-puff-pastry-stick,Savoury puff pastry stick,480,False,2,3,5
+417,2898,corn-crisps,Corn crisps,500,False,2,3,5
+418,2899,crackers,Crackers,450,False,2,3,5
+419,2900,croutons,Croutons,410,False,2,3,5
+420,2905,crisps,Crisps,536,False,2,3,5
+421,2906,popcorn-salted,Popcorn salted,400,False,2,3,5
+422,2913,croque-monsieur,Croque monsieur,270,False,2,3,4
+423,2918,spring-roll-fried,Spring roll (fried),250,False,2,2,4
+424,2920,ham-croissant,Ham croissant,330,False,2,3,4
+425,2923,salt-cake-vegetables-filled,"Salt cake (vegetables, filled)",250,False,2,2,4
+426,2930,hamburger-bread-meat-ketchup,"Hamburger (Bread, meat, ketchup)",250,False,2,2,4
+427,2932,cordon-bleu-from-pork-schnitzel-fried,"Cordon bleu, from pork schnitzel, fried",280,False,2,3,4
+428,2934,lasagne-meat-prepared,"Lasagne, meat, prepared",150,False,1,2,3
+429,2935,mashed-potatoes-prepared-with-full-fat-milk-with-butter,"Mashed potatoes, prepared, with full fat milk, with butter",110,False,1,2,2
+430,2939,pizza-margherita-baked,"Pizza, Margherita, baked",250,False,2,2,4
+431,2941,sandwich-ham-cheese-and-butter,"Sandwich (ham, cheese and butter)",300,False,2,3,4
+432,2944,sushi,Sushi,150,False,1,2,3
+433,2947,kebab-in-pita-bread,Kebab in pita bread,220,False,2,2,3
+434,2949,pancakes,Pancakes,227,False,2,2,3
+435,2952,hummus,Hummus,166,False,2,2,3
+436,2954,greek-salad,Greek salad,100,False,1,2,2
+437,2959,dumplings,Dumplings,200,False,2,2,3
+438,2960,apricot-dried,"Apricot, dried",241,False,2,2,4
+439,2961,chocolate-mousse,Chocolate mousse,300,False,2,3,4
+440,2962,cheesecake,Cheesecake,321,False,2,3,4
+441,2964,caprese-salad-tomato-mozzarella,Caprese salad (Tomato Mozzarella),150,False,1,2,3
+442,2966,chili-con-carne-prepared,"Chili con carne, prepared",110,False,1,2,2
+443,2967,taboule-prepared-with-couscous,"Taboulé, prepared, with couscous",150,False,1,2,3
+444,2968,perch-fillets-lake,Perch fillets (lake),91,False,1,1,2
+445,2970,risotto-without-cheese-cooked,"Risotto, without cheese, cooked",130,False,1,2,3
+446,2973,salmon-smoked,"Salmon, smoked",117,False,1,2,2
+447,2990,pie-apricot-baked-with-cake-dough,"Pie, apricot, baked, with cake dough",230,False,2,2,3
+448,2991,eggplant-caviar,Eggplant caviar,100,False,1,2,2
+449,2994,apple-crumble,Apple crumble,230,False,2,2,3
+450,3042,egg-scrambled-prepared,"Egg, scrambled, prepared",150,False,1,2,3
+451,3046,oat-milk,Oat milk,45,True,1,1,2
+452,3055,lemon-pie,Lemon pie,300,False,2,3,4
+453,3080,glucose-drink-50g,Glucose drink 50g,65,True,1,1,2
+454,3082,goat-average-raw,"Goat, (average), raw",109,False,1,2,2
+455,3085,pie-rhubarb-baked-with-cake-dough,"Pie, rhubarb, baked, with cake dough",220,False,2,2,3
+456,3100,chicken-curry-cream-coconut-milk-curry-spices-paste,Chicken curry (cream/coconut milk. curry spices/paste)),150,False,1,2,3
+457,3101,pie-plum-baked-with-cake-dough,"Pie, plum, baked, with cake dough",220,False,2,2,3
+458,3115,potatoes-au-gratin-dauphinois-prepared,"Potatoes au gratin, dauphinois, prepared",140,False,1,2,3
+459,3181,buckwheat-grain-peeled,"Buckwheat, grain peeled",92,False,1,1,2
+460,3220,birchermuesli-prepared-no-sugar-added,"Birchermüesli, prepared, no sugar added",120,False,1,2,2
+461,3221,fajita-bread-only,Fajita (bread only),300,False,2,3,4
+462,3228,mango-dried,Mango dried,319,False,2,3,4
+463,3230,lentils-green-du-puy-du-berry,"Lentils green (du Puy, du Berry)",116,False,1,2,2
+464,3248,naan-indien-bread,Naan (indien bread),290,False,2,3,4
+465,3249,butter-spread-puree-almond,"Butter, spread, puree almond",614,False,2,3,5
+466,3258,chocolate-milk-chocolate-drink,"Chocolate milk, chocolate drink",80,True,1,1,2
+467,3262,water-with-lemon-juice,Water with lemon juice,2,True,1,1,1
+468,3293,sun-dried-tomatoe,Sun-dried tomatoe,258,False,2,2,4
+469,3306,gluten-free-bread,Gluten-free bread,250,False,2,2,4
+470,3308,fruit-coulis,Fruit coulis,100,False,1,2,2
+471,3332,greek-yaourt-yahourt-yogourt-ou-yoghourt,"Greek Yaourt, yahourt, yogourt ou yoghourt",120,False,1,2,2
+472,3337,cake-salted,"Cake, salted",300,False,2,3,4
+473,3358,soup-of-lentils-dahl-dhal,"Soup of lentils, Dahl (Dhal)",120,False,1,2,2
+474,3392,fig-dried,"Fig, dried",249,False,2,2,4
+475,3399,turnover-with-meat-small-meat-pie-empanadas,"Turnover with meat (small meat pie, empanadas)",300,False,2,3,4
+476,3415,lasagne-vegetable-prepared,"Lasagne, vegetable, prepared",120,False,1,2,2
+477,3416,sauce-sweet-salted-asian,"Sauce, sweet-salted (asian)",200,False,2,2,3
+478,3417,french-pizza-from-alsace-baked,"French pizza from Alsace, baked",260,False,2,3,4
+479,3474,fruit-compotes,Fruit compotes,80,False,1,1,2
+480,3532,vegetable-au-gratin-baked,"Vegetable au gratin, baked",100,False,1,2,2
+481,3615,porridge-prepared-with-partially-skimmed-milk,"Porridge, prepared, with partially skimmed milk",80,False,1,1,2
+482,3630,curry-vegetarian,"Curry, vegetarian",100,False,1,2,2
+483,3739,bread-meat-substitute-lettuce-sauce,"(bread, meat substitute, lettuce, sauce)",220,False,2,2,3
+484,4335,tartar-meat,Tartar (meat),150,False,1,2,3
+485,4338,chia-grains,Chia grains,486,False,2,3,5
+486,5247,faux-mage-cashew-vegan-chers,"Faux-mage Cashew, vegan chers",300,False,2,3,4
+487,5618,milk-chocolate-with-hazelnuts,Milk Chocolate with hazelnuts,550,False,2,3,5
+488,5641,yaourt-yahourt-yogourt-ou-yoghourt-natural,"Yaourt, yahourt, yogourt ou yoghourt, natural",61,False,1,1,2
+489,5689,paprika-chips,Paprika chips,530,False,2,3,5
+490,5748,banana-cake,Banana cake,330,False,2,3,4
+491,5792,cream-spinach,Cream spinach,70,False,1,1,2
+492,5812,cantonese-fried-rice,Cantonese fried rice,160,False,1,2,3
+493,6404,goat-cheese-soft,Goat cheese (soft),270,False,2,3,4
+494,7504,buckwheat-pancake,Buckwheat pancake,200,False,2,2,3
+495,8025,meat-balls,Meat balls,230,False,2,2,3
+496,8730,high-protein-pasta-made-of-lentils-peas,"High protein pasta (made of lentils, peas, ...)",150,False,1,2,3
+497,9594,mix-of-dried-fruits-and-nuts,Mix of dried fruits and nuts,450,False,2,3,5
+498,10626,baked-potato,Baked potato,93,False,1,2,2

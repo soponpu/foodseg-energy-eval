@@ -1,0 +1,167 @@
+==============================================================================================================
+REPORT — 72_tolerance_and_estimator_error_CPU
+==============================================================================================================
+generated : 2026-11-05T20:17:24
+config    : {'table': 'energy_density_table_sr28.csv', 'n_boot': 5000, 'n_big': 10000, 'n_cross_boot': 1000, 'draws': 30, 'n_joint': 300, 'seed': 42, 'budget': 0.1}
+
+STATUS
+  A: OK
+  B: OK
+  C: OK
+  D: OK
+  E: OK
+  F: OK
+
+KEY
+  D leads of five-band dish per-gram EWAE over fwIoU by run: run 2 2.97, run 3 2.49, run 4 (seed 43) 2.44; SD over runs 2-4 0.29 (run 1: 2.8)
+  E the 39 cooked classes of the oil analysis: 24 egg; 46 steak; 47 pork; 48 chicken duck; 49 sausage; 50 fried meat; 51 lamb; 53 crab; 54 fish; 55 shellfish; 56 shrimp; 63 wonton dumplings; 64 pasta; 65 noodles; 66 rice; 68 tofu; 69 eggplant; 70 potato; 72 cauliflower; 76 spring onion; 77 rape; 79 okra; 81 pumpkin; 84 carrot; 85 asparagus; 86 bamboo shoots; 87 broccoli; 90 snow peas; 91 cabbage; 92 bean sprouts; 93 onion; 94 pepper; 95 green beans; 96 French beans; 97 king oyster mushroom; 98 shiitake; 99 enoki mushroom; 100 oyster mushroom; 101 white button mushroom
+  E uncertain classes whose alternatives move any class across a five-band cut: 8 of 12: egg tart, chicken duck, sauce, shellfish, soup, rape, salad, other ingredients
+  E worst-case matching of the 12 uncertain classes (measure only), released, T: lead 9.23 as released, 4.50 worst case
+  E worst-case matching of the 12 uncertain classes (measure only), Nutrition5k run 2, W: lead 2.31 as released, 2.15 worst case
+  F NutritionVerse-Real item energy vs 9F+4C+4P: items 1184; median ratio 1.000; 90% within 7.8%; correlation 0.9992
+  F spread of log energy per gram across categories: NutritionVerse-Real SD 0.76 (34 categories); Nutrition5k SD 0.99 (39)
+
+A_tolerance
+--------------------------------------------------------------------------------------------------------------
+            set target     tolerance                 ranking  reference  pairs    EWAE  ref_rate    lead       lo      hi
+      N5k run 2      W        0 kcal EWAE k=5, dish per-gram      fwIoU  27150 41.2937   44.2652  2.9715   1.4099  4.5246
+      N5k run 2      W        0 kcal          EWAE k=5, SR28      fwIoU  27150 41.9568   44.2652  2.3084   0.6979  3.8446
+      N5k run 2      W        5 kcal EWAE k=5, dish per-gram      fwIoU  13048 36.5880   38.4580  1.8700   0.0741  3.6616
+      N5k run 2      W        5 kcal          EWAE k=5, SR28      fwIoU  13048 37.5920   38.4580  0.8660  -0.9880  2.7015
+      N5k run 2      W       10 kcal EWAE k=5, dish per-gram      fwIoU   9729 34.0117   35.8516  1.8399  -0.1876  3.8798
+      N5k run 2      W       10 kcal          EWAE k=5, SR28      fwIoU   9729 35.0087   35.8516  0.8428  -1.2115  2.9183
+      N5k run 2      W       25 kcal EWAE k=5, dish per-gram      fwIoU   5755 28.6186   30.7211  2.1025  -0.3182  4.6850
+      N5k run 2      W       25 kcal          EWAE k=5, SR28      fwIoU   5755 30.3562   30.7211  0.3649  -2.0749  2.7865
+      N5k run 2      W       50 kcal EWAE k=5, dish per-gram      fwIoU   3238 22.3595   25.8184  3.4589   0.6358  6.5087
+      N5k run 2      W       50 kcal          EWAE k=5, SR28      fwIoU   3238 24.9228   25.8184  0.8956  -1.7789  3.6717
+      N5k run 2      W   5 % of dish EWAE k=5, dish per-gram      fwIoU  11221 33.1165   37.5100  4.3935   2.5252  6.2649
+      N5k run 2      W   5 % of dish          EWAE k=5, SR28      fwIoU  11221 33.7760   37.5100  3.7341   1.7989  5.5836
+      N5k run 2      W  10 % of dish EWAE k=5, dish per-gram      fwIoU   7511 28.8510   33.2712  4.4202   2.1524  6.6950
+      N5k run 2      W  10 % of dish          EWAE k=5, SR28      fwIoU   7511 29.6365   33.2712  3.6347   1.4149  5.7508
+      N5k run 2      W  20 % of dish EWAE k=5, dish per-gram      fwIoU   4588 23.6922   27.9207  4.2284   1.5952  6.9278
+      N5k run 2      W  20 % of dish          EWAE k=5, SR28      fwIoU   4588 24.1935   27.9207  3.7271   1.2383  6.1855
+  N5k new folds      W        0 kcal EWAE k=5, dish per-gram      fwIoU  27156 41.9721   44.3180  2.3459   0.7310  3.9574
+  N5k new folds      W        0 kcal          EWAE k=5, SR28      fwIoU  27156 42.4199   44.3180  1.8981   0.3393  3.5555
+  N5k new folds      W        5 kcal EWAE k=5, dish per-gram      fwIoU  12860 38.1834   39.0824  0.8991  -0.8689  2.7298
+  N5k new folds      W        5 kcal          EWAE k=5, SR28      fwIoU  12860 38.7977   39.0824  0.2847  -1.5256  2.2299
+  N5k new folds      W       10 kcal EWAE k=5, dish per-gram      fwIoU   9533 35.5959   37.1761  1.5802  -0.4358  3.5930
+  N5k new folds      W       10 kcal          EWAE k=5, SR28      fwIoU   9533 36.5506   37.1761  0.6256  -1.3587  2.7414
+  N5k new folds      W       25 kcal EWAE k=5, dish per-gram      fwIoU   5742 31.4928   34.0300  2.5372   0.2563  5.0609
+  N5k new folds      W       25 kcal          EWAE k=5, SR28      fwIoU   5742 33.2695   34.0300  0.7605  -1.6705  3.2599
+  N5k new folds      W       50 kcal EWAE k=5, dish per-gram      fwIoU   3143 25.5251   29.2714  3.7463   0.9755  6.4844
+  N5k new folds      W       50 kcal          EWAE k=5, SR28      fwIoU   3143 27.5939   29.2714  1.6775  -1.0745  4.3872
+  N5k new folds      W   5 % of dish EWAE k=5, dish per-gram      fwIoU  11021 34.5735   38.5264  3.9529   2.1693  5.7207
+  N5k new folds      W   5 % of dish          EWAE k=5, SR28      fwIoU  11021 35.3176   38.5264  3.2088   1.3868  5.1698
+  N5k new folds      W  10 % of dish EWAE k=5, dish per-gram      fwIoU   7375 30.2007   34.7119  4.5112   2.4024  6.6092
+  N5k new folds      W  10 % of dish          EWAE k=5, SR28      fwIoU   7375 31.5704   34.7119  3.1415   1.0388  5.4111
+  N5k new folds      W  20 % of dish EWAE k=5, dish per-gram      fwIoU   4375 24.7142   29.8286  5.1144   2.6288  7.5622
+  N5k new folds      W  20 % of dish          EWAE k=5, SR28      fwIoU   4375 25.8345   29.8286  3.9941   1.6657  6.4078
+             NV      W        0 kcal EWAE k=5, dish per-gram      fwIoU  22623 44.0393   44.9410  0.9017  -0.4253  2.3181
+             NV      W        0 kcal          EWAE k=5, SR28      fwIoU  22623 44.3742   44.9410  0.5668  -0.7945  2.0521
+             NV      W        5 kcal EWAE k=5, dish per-gram      fwIoU  18430 42.9083   43.5377  0.6294  -0.7857  2.1609
+             NV      W        5 kcal          EWAE k=5, SR28      fwIoU  18430 43.4858   43.5377  0.0519  -1.4084  1.6379
+             NV      W       10 kcal EWAE k=5, dish per-gram      fwIoU  16070 42.3958   42.7194  0.3236  -1.1933  1.8882
+             NV      W       10 kcal          EWAE k=5, SR28      fwIoU  16070 43.2110   42.7194 -0.4916  -2.0362  1.1403
+             NV      W       25 kcal EWAE k=5, dish per-gram      fwIoU  12320 40.9984   41.3231  0.3247  -1.3058  2.0692
+             NV      W       25 kcal          EWAE k=5, SR28      fwIoU  12320 42.2646   41.3231 -0.9416  -2.5351  0.7040
+             NV      W       50 kcal EWAE k=5, dish per-gram      fwIoU   9469 40.0570   39.3072 -0.7498  -2.4376  1.0971
+             NV      W       50 kcal          EWAE k=5, SR28      fwIoU   9469 41.3032   39.3072 -1.9960  -3.7367 -0.1675
+             NV      W   5 % of dish EWAE k=5, dish per-gram      fwIoU  11334 41.0535   41.6975  0.6441  -1.1418  2.4758
+             NV      W   5 % of dish          EWAE k=5, SR28      fwIoU  11334 42.2887   41.6975 -0.5911  -2.3542  1.3536
+             NV      W  10 % of dish EWAE k=5, dish per-gram      fwIoU   8526 39.2798   39.1039 -0.1759  -2.0301  1.7816
+             NV      W  10 % of dish          EWAE k=5, SR28      fwIoU   8526 40.7577   39.1039 -1.6538  -3.6594  0.4679
+             NV      W  20 % of dish EWAE k=5, dish per-gram      fwIoU   6107 37.5143   35.7786 -1.7357  -3.6637  0.3959
+             NV      W  20 % of dish          EWAE k=5, SR28      fwIoU   6107 38.8079   35.7786 -3.0293  -5.2823 -0.5875
+      N5k run 2      S        0 kcal EWAE k=5, dish per-gram      fwIoU  27148 14.1599   29.0371 14.8772  13.6208 16.1141
+      N5k run 2      S        0 kcal EWAE k=5, dish per-gram AbsAreaErr  27147 14.1599   19.5749  5.4150   4.3343  6.4934
+      N5k run 2      S        0 kcal          EWAE k=5, SR28      fwIoU  27148 13.0254   29.0371 16.0117  14.8186 17.1449
+      N5k run 2      S        0 kcal          EWAE k=5, SR28 AbsAreaErr  27147 13.0254   19.5749  6.5495   5.4735  7.5887
+      N5k run 2      S        5 kcal EWAE k=5, dish per-gram      fwIoU  12309 12.9580   18.2062  5.2482   3.5612  6.9810
+      N5k run 2      S        5 kcal EWAE k=5, dish per-gram AbsAreaErr  12309 12.9580   16.9388  3.9808   2.4169  5.6204
+      N5k run 2      S        5 kcal          EWAE k=5, SR28      fwIoU  12309 12.4218   18.2062  5.7844   4.1744  7.3651
+      N5k run 2      S        5 kcal          EWAE k=5, SR28 AbsAreaErr  12309 12.4218   16.9388  4.5170   2.9613  6.0660
+      N5k run 2      S       10 kcal EWAE k=5, dish per-gram      fwIoU   9180 12.6144   15.5773  2.9630   1.0593  4.8468
+      N5k run 2      S       10 kcal EWAE k=5, dish per-gram AbsAreaErr   9180 12.6144   15.4139  2.7996   0.8780  4.6792
+      N5k run 2      S       10 kcal          EWAE k=5, SR28      fwIoU   9180 11.8519   15.5773  3.7255   1.8330  5.5722
+      N5k run 2      S       10 kcal          EWAE k=5, SR28 AbsAreaErr   9180 11.8519   15.4139  3.5621   1.7223  5.3896
+      N5k run 2      S       25 kcal EWAE k=5, dish per-gram      fwIoU   5654 10.2582   10.6296  0.3714  -1.8601  2.6128
+      N5k run 2      S       25 kcal EWAE k=5, dish per-gram AbsAreaErr   5654 10.2582   11.0718  0.8136  -1.5007  3.1853
+      N5k run 2      S       25 kcal          EWAE k=5, SR28      fwIoU   5654  9.7453   10.6296  0.8843  -1.2438  3.0007
+      N5k run 2      S       25 kcal          EWAE k=5, SR28 AbsAreaErr   5654  9.7453   11.0718  1.3265  -0.7845  3.3443
+      N5k run 2      S       50 kcal EWAE k=5, dish per-gram      fwIoU   3338  7.9688    6.3212 -1.6477  -4.1806  0.8426
+      N5k run 2      S       50 kcal EWAE k=5, dish per-gram AbsAreaErr   3338  7.9688    6.7406 -1.2283  -3.7155  1.1577
+      N5k run 2      S       50 kcal          EWAE k=5, SR28      fwIoU   3338  6.3212    6.3212  0.0000  -2.2459  2.3555
+      N5k run 2      S       50 kcal          EWAE k=5, SR28 AbsAreaErr   3338  6.3212    6.7406  0.4194  -1.7986  2.6176
+      N5k run 2      S   5 % of dish EWAE k=5, dish per-gram      fwIoU  10367 11.6909   15.8291  4.1381   2.4036  5.9610
+      N5k run 2      S   5 % of dish EWAE k=5, dish per-gram AbsAreaErr  10367 11.6909   13.9578  2.2668   0.5542  3.9371
+      N5k run 2      S   5 % of dish          EWAE k=5, SR28      fwIoU  10367 10.4370   15.8291  5.3921   3.6731  7.2243
+      N5k run 2      S   5 % of dish          EWAE k=5, SR28 AbsAreaErr  10367 10.4370   13.9578  3.5208   1.8172  5.1688
+      N5k run 2      S  10 % of dish EWAE k=5, dish per-gram      fwIoU   7257 10.1282   13.3526  3.2245   1.1730  5.4423
+      N5k run 2      S  10 % of dish EWAE k=5, dish per-gram AbsAreaErr   7257 10.1282   12.4569  2.3288   0.3004  4.3959
+      N5k run 2      S  10 % of dish          EWAE k=5, SR28      fwIoU   7257  8.9155   13.3526  4.4371   2.3964  6.5679
+      N5k run 2      S  10 % of dish          EWAE k=5, SR28 AbsAreaErr   7257  8.9155   12.4569  3.5414   1.6219  5.5058
+      N5k run 2      S  20 % of dish EWAE k=5, dish per-gram      fwIoU   4853  8.2011   10.7356  2.5345   0.1954  5.0130
+      N5k run 2      S  20 % of dish EWAE k=5, dish per-gram AbsAreaErr   4853  8.2011    9.9114  1.7103  -0.4989  3.9273
+      N5k run 2      S  20 % of dish          EWAE k=5, SR28      fwIoU   4853  7.0884   10.7356  3.6472   1.3134  5.9613
+      N5k run 2      S  20 % of dish          EWAE k=5, SR28 AbsAreaErr   4853  7.0884    9.9114  2.8230   0.6922  4.9246
+             NV      S        0 kcal EWAE k=5, dish per-gram      fwIoU  22623 20.3510   24.2585  3.9075   2.5010  5.2811
+             NV      S        0 kcal EWAE k=5, dish per-gram AbsAreaErr  22618 20.3510   20.2759 -0.0751  -1.3357  1.1374
+             NV      S        0 kcal          EWAE k=5, SR28      fwIoU  22623 23.1664   24.2585  1.0921  -0.5084  2.7520
+             NV      S        0 kcal          EWAE k=5, SR28 AbsAreaErr  22618 23.1664   20.2759 -2.8905  -4.3154 -1.4768
+             NV      S        5 kcal EWAE k=5, dish per-gram      fwIoU  17536 17.9345   18.7557  0.8212  -0.5826  2.1624
+             NV      S        5 kcal EWAE k=5, dish per-gram AbsAreaErr  17535 17.9345   16.1848 -1.7498  -3.1353 -0.4747
+             NV      S        5 kcal          EWAE k=5, SR28      fwIoU  17536 21.1622   18.7557 -2.4065  -4.0159 -0.8498
+             NV      S        5 kcal          EWAE k=5, SR28 AbsAreaErr  17535 21.1622   16.1848 -4.9774  -6.5151 -3.4841
+             NV      S       10 kcal EWAE k=5, dish per-gram      fwIoU  15017 16.6744   15.4358 -1.2386  -2.7014  0.1616
+             NV      S       10 kcal EWAE k=5, dish per-gram AbsAreaErr  15016 16.6744   13.7653 -2.9091  -4.3304 -1.5225
+             NV      S       10 kcal          EWAE k=5, SR28      fwIoU  15017 20.0306   15.4358 -4.5948  -6.2912 -2.9650
+             NV      S       10 kcal          EWAE k=5, SR28 AbsAreaErr  15016 20.0306   13.7653 -6.2653  -7.8656 -4.7352
+             NV      S       25 kcal EWAE k=5, dish per-gram      fwIoU  11533 14.3761   10.8385 -3.5377  -4.9640 -2.1102
+             NV      S       25 kcal EWAE k=5, dish per-gram AbsAreaErr  11532 14.3761    9.9202 -4.4559  -6.0113 -3.0397
+             NV      S       25 kcal          EWAE k=5, SR28      fwIoU  11533 18.0612   10.8385 -7.2228  -8.9139 -5.6291
+             NV      S       25 kcal          EWAE k=5, SR28 AbsAreaErr  11532 18.0612    9.9202 -8.1410  -9.8371 -6.5159
+             NV      S       50 kcal EWAE k=5, dish per-gram      fwIoU   9025 12.6316    7.5346 -5.0970  -6.6194 -3.5862
+             NV      S       50 kcal EWAE k=5, dish per-gram AbsAreaErr   9025 12.6316    7.3019 -5.3296  -6.9691 -3.8481
+             NV      S       50 kcal          EWAE k=5, SR28      fwIoU   9025 16.1551    7.5346 -8.6205 -10.3416 -6.9990
+             NV      S       50 kcal          EWAE k=5, SR28 AbsAreaErr   9025 16.1551    7.3019 -8.8532 -10.6264 -7.2172
+             NV      S   5 % of dish EWAE k=5, dish per-gram      fwIoU  10501 12.1893    8.0183 -4.1710  -5.7813 -2.6399
+             NV      S   5 % of dish EWAE k=5, dish per-gram AbsAreaErr  10500 12.1893    7.7619 -4.4274  -6.1055 -2.9224
+             NV      S   5 % of dish          EWAE k=5, SR28      fwIoU  10501 16.3508    8.0183 -8.3325 -10.0388 -6.6691
+             NV      S   5 % of dish          EWAE k=5, SR28 AbsAreaErr  10500 16.3508    7.7619 -8.5889 -10.4151 -6.9261
+             NV      S  10 % of dish EWAE k=5, dish per-gram      fwIoU   8318 10.6155    5.4460 -5.1695  -6.8603 -3.5312
+             NV      S  10 % of dish EWAE k=5, dish per-gram AbsAreaErr   8318 10.6155    5.5783 -5.0373  -6.9564 -3.3854
+             NV      S  10 % of dish          EWAE k=5, SR28      fwIoU   8318 14.8233    5.4460 -9.3773 -11.2997 -7.5953
+             NV      S  10 % of dish          EWAE k=5, SR28 AbsAreaErr   8318 14.8233    5.5783 -9.2450 -11.2617 -7.4149
+             NV      S  20 % of dish EWAE k=5, dish per-gram      fwIoU   6281  9.5367    3.9643 -5.5724  -7.5971 -3.6202
+             NV      S  20 % of dish EWAE k=5, dish per-gram AbsAreaErr   6281  9.5367    4.3464 -5.1903  -7.3664 -3.2764
+             NV      S  20 % of dish          EWAE k=5, SR28      fwIoU   6281 13.3577    3.9643 -9.3934 -11.4668 -7.4992
+             NV      S  20 % of dish          EWAE k=5, SR28 AbsAreaErr   6281 13.3577    4.3464 -9.0113 -11.2239 -6.9515
+       released      T  0 % of plate          EWAE k=5, SR28      fwIoU 117425 24.7026   33.9306  9.2280   8.3516 10.1409
+       released      T  5 % of plate          EWAE k=5, SR28      fwIoU  56755 18.4160   27.1395  8.7235   7.4719 10.1070
+       released      T 10 % of plate          EWAE k=5, SR28      fwIoU  35645 15.3374   24.6823  9.3449   7.7706 11.0440
+       released      T 20 % of plate          EWAE k=5, SR28      fwIoU  17834 11.5398   21.4478  9.9080   7.7304 12.2253
+
+B_ratio
+--------------------------------------------------------------------------------------------------------------
+            set                     subset  dishes  median_b  median_s   ratio     lo      hi  median_per_dish_ratio  share_comparisons_b_dominates  share_dish_network_b_gt_s  share_dishes_b_gt_median_s
+      N5k run 2                        all     970   18.6518    3.0480  6.1194 5.5829  6.7551                 5.4213                        70.6370                    79.8067                     85.1546
+      N5k run 2 no sibling in another fold     555   20.7453    3.7486  5.5341 4.7444  6.4307                 4.8151                            NaN                    77.2297                     81.6216
+  N5k new folds                        all     970   18.6981    3.0623  6.1059 5.5269  6.7932                 5.4837                        70.1546                    79.9742                     85.4639
+  N5k new folds no sibling in another fold     543   20.4588    3.7762  5.4178 4.6722  6.2796                 4.6556                            NaN                    78.2919                     83.6096
+             NV                        all     808   35.4753    3.2518 10.9096 9.7221 12.1630                10.2039                        74.6022                    85.2877                     95.1733
+
+C_b_decomposition
+--------------------------------------------------------------------------------------------------------------
+            set  median_abs_b_pct  median_abs_portion_pct  median_abs_composition_pct  median_abs_residual_pct  share_var_portion  share_var_composition  max_abs_check
+      N5k run 2           18.6518                 17.1925                      6.9591                   2.0956             0.9886                 0.3462            0.0
+  N5k new folds           18.6981                 17.5310                      7.0337                   2.0482             0.9678                 0.3220            0.0
+             NV           35.4753                 35.9616                      0.0000                   0.0000             1.0003                 0.0001            0.0
+
+D_jackknife_t
+--------------------------------------------------------------------------------------------------------------
+            set                 ranking reference   lead  jack_se    t_lo   t_hi
+      N5k run 2 EWAE k=5, dish per-gram     fwIoU 2.9715   0.1886  2.5254 3.4176
+      N5k run 2          EWAE k=5, SR28     fwIoU 2.3084   0.3709  1.4313 3.1856
+  N5k new folds          EWAE k=5, SR28     fwIoU 1.8981   0.4397  0.8585 2.9377
+  N5k new folds  estimator's own change     fwIoU 3.7995   0.6380  2.2909 5.3081
+             NV EWAE k=5, dish per-gram     fwIoU 0.9017   0.9796 -1.4146 3.2180

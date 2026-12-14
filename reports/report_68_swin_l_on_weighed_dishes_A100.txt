@@ -1,0 +1,22 @@
+==============================================================================================================
+REPORT — 68_swin_l_on_weighed_dishes_A100
+==============================================================================================================
+generated : 2026-11-02T06:08:43
+torch     : 2.11.0+cu130
+transformers: 5.21.0
+gpu       : NVIDIA A100-SXM4-80GB
+hand_commit: 0997586b5c177fa8f2c0a61eb7f958ab18605362
+ckpt      : <FOODSEG_DATA>/results/34_foodseg_high_accuracy_A100/mask2former_swin_l_hr.pt (iteration 40000)
+config    : table=energy_density_table_sr28.csv test_short=768 scales=(0.75, 1.0, 1.25) flip=True folds=5 n_boot=10000 smoke=False
+
+0. STATUS
+--------------------------------------------------------------------------------------------------------------
+  setup     OK · 1056 dishes · 40 categories · table energy_density_table_sr28.csv · GPU NVIDIA A100-SXM4-80GB
+  data      OK · 5 folds · 75 FoodSeg103 classes mapped to a category, 28 to 'unmatched'
+  inference OK · 1056 dishes
+  analysis  ERROR FileNotFoundError: foodseg_on_n5k_counts.npz (notebook 49) not found under the data folder
+  [TABLE] energy_density_table_sr28.csv not found in the data folder; using the copy embedded in this notebook
+
+1. VERDICTS
+--------------------------------------------------------------------------------------------------------------
+  {}

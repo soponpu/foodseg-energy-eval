@@ -1,0 +1,124 @@
+==============================================================================================================
+REPORT — 56_weighed_dish_controls_e_CPU
+==============================================================================================================
+generated : 2026-11-05T20:14:32
+config    : {'table': 'energy_density_table_sr28.csv', 'n_boot': 5000, 'n_big': 10000, 'n_cross_boot': 1000, 'draws': 30, 'n_joint': 300, 'seed': 42, 'budget': 0.1}
+
+STATUS
+  AC: OK
+  AD: OK
+  AE: OK
+  AF: OK
+
+KEY
+  AC inversion of references (N5k networks / FoodSeg103 models): fwIoU: 44.3; mIoU: 45.2; fwIoU, food: 44.4 / fwIoU: 41.8; fwIoU, food: 40.0; fwIoU, unmatched ignored: 41.8; mIoU: 43.8
+  AF released: Spearman(lead, mean mIoU of pair); (lead, gap); pairs; lead range: 0.63; -0.76; 55; 4.7 to 12.6
+  AF released: mean lead, pairs with both models in the upper half of accuracy / lower half: 10.5 / 7.9
+  AF ours: Spearman(lead, mean mIoU of pair); (lead, gap); pairs; lead range: -0.02; -0.15; 28; 6.7 to 13.1
+  AF ours: mean lead, pairs with both models in the upper half of accuracy / lower half: 9.6 / 9.2
+  AF pooled: Spearman(lead, mean mIoU): 0.31 over 83 pairs; leads all positive: True
+
+AC_difference_of_leads
+--------------------------------------------------------------------------------------------------------------
+  reference_N5k_networks reference_FoodSeg103_models  dishes  lead_N5k_networks  lead_FoodSeg103_models       difference  p_boot
+                   fwIoU                 fwIoU, food     970             2.9715                  3.9083 +0.9 [-1.1, 3.0]  0.3848
+                   fwIoU                       fwIoU     970             2.9715                  5.6837  +2.7 [0.7, 4.7]  0.0104
+
+AD_kcal_sizes
+--------------------------------------------------------------------------------------------------------------
+                  set  comparisons  only_EWAE_right  only_fwIoU_right  mean_kcal_only_EWAE_right  mean_kcal_only_fwIoU_right  median_kcal_only_EWAE_right  median_kcal_only_fwIoU_right  mean_share_of_dish_only_EWAE  mean_share_of_dish_only_fwIoU  net_kcal_per_100_comparisons  weighted_inv_EWAE  weighted_inv_fwIoU    weighted_lead  ties_in_target
+          Nutrition5k        27147             4450              3644                    12.2052                     10.6149                       2.3374                        2.5379                       12.6919                         6.0217                       57.5852            27.9990             31.0050  +3.0 [0.9, 5.4]              10
+  NutritionVerse-Real        22623             2984              2780                    80.7513                     97.9989                      13.6625                       14.4444                       19.9384                        15.8888                     -139.1284            36.3096             35.5045 -0.8 [-3.8, 2.1]               1
+
+AE_twoway_more
+--------------------------------------------------------------------------------------------------------------
+                                     row    interval
+  N5k inversion, W, pairs >= 10% of dish  [0.8, 7.5]
+                         NV inversion, W [-1.4, 3.8]
+
+AF_lead_by_pair
+--------------------------------------------------------------------------------------------------------------
+    family                          a                          b  mean_mIoU  min_mIoU  gap_mIoU  inv_EWAE  inv_fwIoU    lead
+  released              zoo_CCNet_R50        zoo_CCNet_R50_ReLeM    36.3613   35.7652    1.1922   24.5902    35.7377 11.1475
+  released              zoo_CCNet_R50                zoo_FPN_R50    32.0551   28.3449    7.4203   28.3372    37.0492  8.7119
+  released              zoo_CCNet_R50          zoo_FPN_R50_ReLeM    32.7644   29.7635    6.0017   28.1499    37.1897  9.0398
+  released              zoo_CCNet_R50         zoo_SETR_MLA_ViT_B    40.8716   35.7652   10.2127   23.5597    32.0375  8.4778
+  released              zoo_CCNet_R50   zoo_SETR_MLA_ViT_B_ReLeM    39.8909   35.7652    8.2512   23.3724    33.2084  9.8361
+  released              zoo_CCNet_R50         zoo_SETR_MLA_ViT_L    40.8840   35.7652   10.2375   23.5129    30.9133  7.4005
+  released              zoo_CCNet_R50       zoo_SETR_Naive_ViT_B    38.7187   35.7652    5.9069   24.3560    34.2389  9.8829
+  released              zoo_CCNet_R50 zoo_SETR_Naive_ViT_B_ReLeM    39.8761   35.7652    8.2217   23.6066    33.3489  9.7424
+  released              zoo_CCNet_R50         zoo_Swin_B_UperNet    38.9967   35.7652    6.4629   22.8103    32.7400  9.9297
+  released              zoo_CCNet_R50         zoo_Swin_S_UperNet    38.8226   35.7652    6.1147   23.7939    35.1756 11.3817
+  released        zoo_CCNet_R50_ReLeM                zoo_FPN_R50    32.6512   28.3449    8.6125   28.3372    35.5035  7.1663
+  released        zoo_CCNet_R50_ReLeM          zoo_FPN_R50_ReLeM    33.3605   29.7635    7.1939   28.1499    36.7213  8.5714
+  released        zoo_CCNet_R50_ReLeM         zoo_SETR_MLA_ViT_B    41.4677   36.9574    9.0205   24.7307    32.8806  8.1499
+  released        zoo_CCNet_R50_ReLeM   zoo_SETR_MLA_ViT_B_ReLeM    40.4870   36.9574    7.0591   24.4028    34.1452  9.7424
+  released        zoo_CCNet_R50_ReLeM         zoo_SETR_MLA_ViT_L    41.4801   36.9574    9.0454   24.3091    34.3326 10.0234
+  released        zoo_CCNet_R50_ReLeM       zoo_SETR_Naive_ViT_B    39.3148   36.9574    4.7147   24.4496    34.9883 10.5386
+  released        zoo_CCNet_R50_ReLeM zoo_SETR_Naive_ViT_B_ReLeM    40.4722   36.9574    7.0295   23.2787    35.1756 11.8970
+  released        zoo_CCNet_R50_ReLeM         zoo_Swin_B_UperNet    39.5928   36.9574    5.2707   25.5269    35.3162  9.7892
+  released        zoo_CCNet_R50_ReLeM         zoo_Swin_S_UperNet    39.4187   36.9574    4.9225   24.0281    34.9883 10.9602
+  released                zoo_FPN_R50          zoo_FPN_R50_ReLeM    29.0542   28.3449    1.4186   30.0234    37.3302  7.3068
+  released                zoo_FPN_R50         zoo_SETR_MLA_ViT_B    37.1614   28.3449   17.6330   26.8852    31.5691  4.6838
+  released                zoo_FPN_R50   zoo_SETR_MLA_ViT_B_ReLeM    36.1807   28.3449   15.6716   27.8220    34.1452  6.3232
+  released                zoo_FPN_R50         zoo_SETR_MLA_ViT_L    37.1739   28.3449   17.6579   26.5574    32.5059  5.9485
+  released                zoo_FPN_R50       zoo_SETR_Naive_ViT_B    35.0085   28.3449   13.3272   27.2600    33.3958  6.1358
+  released                zoo_FPN_R50 zoo_SETR_Naive_ViT_B_ReLeM    36.1659   28.3449   15.6420   28.7588    36.1593  7.4005
+  released                zoo_FPN_R50         zoo_Swin_B_UperNet    35.2865   28.3449   13.8832   25.6206    34.9883  9.3677
+  released                zoo_FPN_R50         zoo_Swin_S_UperNet    35.1124   28.3449   13.5350   25.7611    33.3021  7.5410
+  released          zoo_FPN_R50_ReLeM         zoo_SETR_MLA_ViT_B    37.8707   29.7635   16.2144   28.2436    33.4895  5.2459
+  released          zoo_FPN_R50_ReLeM   zoo_SETR_MLA_ViT_B_ReLeM    36.8900   29.7635   14.2530   26.1827    33.8642  7.6815
+  released          zoo_FPN_R50_ReLeM         zoo_SETR_MLA_ViT_L    37.8832   29.7635   16.2393   27.1194    32.4122  5.2927
+  released          zoo_FPN_R50_ReLeM       zoo_SETR_Naive_ViT_B    35.7178   29.7635   11.9086   27.0726    34.1452  7.0726
+  released          zoo_FPN_R50_ReLeM zoo_SETR_Naive_ViT_B_ReLeM    36.8752   29.7635   14.2234   28.3372    36.0656  7.7283
+  released          zoo_FPN_R50_ReLeM         zoo_Swin_B_UperNet    35.9958   29.7635   12.4646   27.1663    34.0047  6.8384
+  released          zoo_FPN_R50_ReLeM         zoo_Swin_S_UperNet    35.8217   29.7635   12.1164   26.3232    34.5667  8.2436
+  released         zoo_SETR_MLA_ViT_B   zoo_SETR_MLA_ViT_B_ReLeM    44.9972   44.0165    1.9615   23.2787    33.3958 10.1171
+  released         zoo_SETR_MLA_ViT_B         zoo_SETR_MLA_ViT_L    45.9904   45.9780    0.0248   21.7799    33.0211 11.2412
+  released         zoo_SETR_MLA_ViT_B       zoo_SETR_Naive_ViT_B    43.8250   41.6721    4.3058   22.7635    32.0375  9.2740
+  released         zoo_SETR_MLA_ViT_B zoo_SETR_Naive_ViT_B_ReLeM    44.9824   43.9869    1.9910   22.3888    32.5995 10.2108
+  released         zoo_SETR_MLA_ViT_B         zoo_Swin_B_UperNet    44.1030   42.2281    3.7499   23.0913    30.9602  7.8689
+  released         zoo_SETR_MLA_ViT_B         zoo_Swin_S_UperNet    43.9290   41.8800    4.0980   23.8876    33.8642  9.9766
+  released   zoo_SETR_MLA_ViT_B_ReLeM         zoo_SETR_MLA_ViT_L    45.0096   44.0165    1.9863   22.1077    33.2084 11.1007
+  released   zoo_SETR_MLA_ViT_B_ReLeM       zoo_SETR_Naive_ViT_B    42.8443   41.6721    2.3444   22.8571    33.1616 10.3044
+  released   zoo_SETR_MLA_ViT_B_ReLeM zoo_SETR_Naive_ViT_B_ReLeM    44.0017   43.9869    0.0296   22.8571    33.4895 10.6323
+  released   zoo_SETR_MLA_ViT_B_ReLeM         zoo_Swin_B_UperNet    43.1223   42.2281    1.7884   22.2014    32.6464 10.4450
+  released   zoo_SETR_MLA_ViT_B_ReLeM         zoo_Swin_S_UperNet    42.9482   41.8800    2.1365   22.7635    33.3489 10.5855
+  released         zoo_SETR_MLA_ViT_L       zoo_SETR_Naive_ViT_B    43.8375   41.6721    4.3307   21.9204    32.0843 10.1639
+  released         zoo_SETR_MLA_ViT_L zoo_SETR_Naive_ViT_B_ReLeM    44.9949   43.9869    2.0159   21.4520    32.0375 10.5855
+  released         zoo_SETR_MLA_ViT_L         zoo_Swin_B_UperNet    44.1155   42.2281    3.7747   23.1382    34.5667 11.4286
+  released         zoo_SETR_MLA_ViT_L         zoo_Swin_S_UperNet    43.9414   41.8800    4.1228   24.2623    36.2529 11.9906
+  released       zoo_SETR_Naive_ViT_B zoo_SETR_Naive_ViT_B_ReLeM    42.8295   41.6721    2.3148   22.1546    34.4731 12.3185
+  released       zoo_SETR_Naive_ViT_B         zoo_Swin_B_UperNet    41.9501   41.6721    0.5560   20.9836    31.4754 10.4918
+  released       zoo_SETR_Naive_ViT_B         zoo_Swin_S_UperNet    41.7760   41.6721    0.2078   22.7166    33.3958 10.6792
+  released zoo_SETR_Naive_ViT_B_ReLeM         zoo_Swin_B_UperNet    43.1075   42.2281    1.7588   22.4356    32.1311  9.6956
+  released zoo_SETR_Naive_ViT_B_ReLeM         zoo_Swin_S_UperNet    42.9334   41.8800    2.1070   23.0445    33.7237 10.6792
+  released         zoo_Swin_B_UperNet         zoo_Swin_S_UperNet    42.0540   41.8800    0.3482   24.1218    36.6745 12.5527
+      ours        deeplabv3_mobilenet        deeplabv3_resnet101    30.1425   26.3175    7.6500   24.9180    34.9415 10.0234
+      ours        deeplabv3_mobilenet         deeplabv3_resnet50    29.1969   26.3175    5.7588   24.9649    37.0492 12.0843
+      ours        deeplabv3_mobilenet              fcn_resnet101    30.3129   26.3175    7.9908   27.1194    34.3794  7.2600
+      ours        deeplabv3_mobilenet               fcn_resnet50    29.1873   26.3175    5.7396   28.6651    35.4098  6.7447
+      ours        deeplabv3_mobilenet           lraspp_mobilenet    23.8323   21.3471    4.9704   27.3068    37.1897  9.8829
+      ours        deeplabv3_mobilenet               segformer_b0    26.5706   26.3175    0.5062   24.6370    37.7049 13.0679
+      ours        deeplabv3_mobilenet               segformer_b2    33.3227   26.3175   14.0102   23.6066    32.4590  8.8525
+      ours        deeplabv3_resnet101         deeplabv3_resnet50    33.0219   32.0763    1.8912   23.4660    36.2061 12.7400
+      ours        deeplabv3_resnet101              fcn_resnet101    34.1379   33.9675    0.3408   27.3536    36.9555  9.6019
+      ours        deeplabv3_resnet101               fcn_resnet50    33.0123   32.0571    1.9104   27.7283    34.8009  7.0726
+      ours        deeplabv3_resnet101           lraspp_mobilenet    27.6573   21.3471   12.6204   25.9016    34.8946  8.9930
+      ours        deeplabv3_resnet101               segformer_b0    30.3956   26.8237    7.1438   23.6066    35.6440 12.0375
+      ours        deeplabv3_resnet101               segformer_b2    37.1476   33.9675    6.3602   23.7002    35.1756 11.4754
+      ours         deeplabv3_resnet50              fcn_resnet101    33.1923   32.0763    2.2320   27.9157    35.2225  7.3068
+      ours         deeplabv3_resnet50               fcn_resnet50    32.0667   32.0571    0.0192   26.6511    35.9719  9.3208
+      ours         deeplabv3_resnet50           lraspp_mobilenet    26.7117   21.3471   10.7292   26.2295    35.7845  9.5550
+      ours         deeplabv3_resnet50               segformer_b0    29.4500   26.8237    5.2526   25.6206    36.7213 11.1007
+      ours         deeplabv3_resnet50               segformer_b2    36.2020   32.0763    8.2514   23.4660    35.0351 11.5691
+      ours              fcn_resnet101               fcn_resnet50    33.1827   32.0571    2.2512   28.3372    37.0492  8.7119
+      ours              fcn_resnet101           lraspp_mobilenet    27.8277   21.3471   12.9612   28.2436    35.9251  7.6815
+      ours              fcn_resnet101               segformer_b0    30.5660   26.8237    7.4846   27.9157    34.8478  6.9321
+      ours              fcn_resnet101               segformer_b2    37.3180   34.3083    6.0195   25.8548    34.4262  8.5714
+      ours               fcn_resnet50           lraspp_mobilenet    26.7021   21.3471   10.7100   27.5410    35.3162  7.7752
+      ours               fcn_resnet50               segformer_b0    29.4404   26.8237    5.2334   29.1335    36.5340  7.4005
+      ours               fcn_resnet50               segformer_b2    36.1924   32.0571    8.2706   26.4169    33.9110  7.4941
+      ours           lraspp_mobilenet               segformer_b0    24.0854   21.3471    5.4766   26.8852    37.6581 10.7728
+      ours           lraspp_mobilenet               segformer_b2    30.8374   21.3471   18.9807   25.0117    32.2248  7.2131
+      ours               segformer_b0               segformer_b2    33.5757   26.8237   13.5040   22.5761    35.0351 12.4590

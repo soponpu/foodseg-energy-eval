@@ -1,0 +1,22 @@
+==============================================================================================================
+REPORT — 43_heldout_and_triage_audit_CPU
+==============================================================================================================
+generated : 2026-11-05T20:05:47
+  A   OK
+  B   OK
+  density contrast: mean |d_c - plate mean density| (kcal/100 g) over the ground-truth pixels the prediction mislabels; net food area: |predicted - true food area| as % of true food area
+
+A_summary
+--------------------------------------------------------------------------------------------------------------
+    family k_chosen  inv_chosen_report  inv_k5_report_mean  inv_k5_report_min  inv_k5_report_max  inv_fwIoU_report  inv_mIoU_report  cov_k5_report  cov_fwIoU_report  cov_mIoU_report  gap_cov_min  gap_cov_max  gap_k5_fwIoU_min  gap_k5_fwIoU_max
+      ours    10:20             0.1540              0.2622             0.2511             0.2704            0.3562           0.4283        30.0538           25.9608          21.5949       2.3380       5.5256            0.0842            0.1010
+  released    10:20             0.1462              0.2472             0.2384             0.2545            0.3411           0.4040        30.9528           27.4532          21.4974       2.0182       4.8617            0.0854            0.1027
+
+B_top1pct
+--------------------------------------------------------------------------------------------------------------
+     ranking  images  energy_error_share  density_contrast_of_errors  net_food_area_share  hallucinated_classes  gt_classes  overlap_with_oracle
+    EWAE k=5      21              7.9530                     52.6109               7.3296                7.2121      3.2121              48.9177
+       fwIoU      21              4.9365                     61.9042              16.2123                8.5671      3.1342              20.3463
+        mIoU      21              3.9935                     71.4734              46.3911               12.9740      2.7316              14.2857
+      oracle      21             10.3848                     77.0787              16.8100                6.8182      2.9221             100.0000
+  all images    2135              0.9836                     77.8617               4.5346                4.5819      3.5836                  NaN

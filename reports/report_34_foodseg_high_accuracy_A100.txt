@@ -1,0 +1,13 @@
+==============================================================================================================
+REPORT — 34_foodseg_high_accuracy_A100
+==============================================================================================================
+generated : 2026-10-20T04:17:58
+env       : {'timestamp': '2026-10-20T04:17:58', 'python': '3.13.15', 'torch': '2.11.0+cu130', 'transformers': '5.20.1', 'device': 'cuda', 'gpu': 'NVIDIA A100-SXM4-80GB'}
+config    : {"data_dir": "<FOODSEG_DATA>", "hf_dataset": "EduardoPacheco/FoodSeg103", "num_classes": 104, "tag": "mask2former_swin_l_hr", "checkpoint": "facebook/mask2former-swin-large-ade-semantic", "train_short": 768, "scale_range": [0.5, 2.0], "crop_train": 768, "iters": 40000, "batch_size": 8, "lr": 0.0001, "backbone_lr_mult": 0.1, "weight_decay": 0.05, "warmup": 1500, "ckpt_every": 2000, "num_workers": 6, "amp_dtype": "bfloat16", "test_short": 768, "test_scales": [0.75, 1.0, 1.25], "test_flip": true, "window": 768, "stride": 512, "eval_crop": 512, "infer_block": 100, "n_boot": 1000, "budget": 0.1, "random_seed": 42, "smoke": false}
+  data      OK · train 4983 · validation 2135
+  model     OK
+  train     OK · 40000 iterations
+  infer     OK
+  analysis  ERROR FileNotFoundError: old8_crop.npz and zoo11_cropfull.npz must be under the data folder
+  [ACCURACY] dataset mIoU, evaluation crop, 104 classes: 52.93 · full resolution, classes present: 52.36
+VERDICT   : {}

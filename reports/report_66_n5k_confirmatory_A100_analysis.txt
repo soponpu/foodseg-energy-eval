@@ -1,0 +1,42 @@
+==============================================================================================================
+REPORT — 66_n5k_confirmatory_A100 (analysis cell)
+==============================================================================================================
+generated : 2026-10-30T05:33:33
+source    : confirm_counts.npz written by the A100 run of 2026-10-29 (fold_seed 2027, train_seed 44); the analysis cell of
+            notebook 66, unchanged, run on a CPU because the A100 run stopped in it (energy_density_table_sr28.csv missing)
+
+STATUS
+  analysis: OK · C1 (primary) MET · C2 MET · C3 MET
+  [ORACLE] perfect masks: median |Ê(G) − E| / E = 18.7% over 970 dishes
+
+PRE-SPECIFIED VERDICTS
+  {"C1 (primary): estimator's own change vs fwIoU": 'MET', 'C2: five-band SR28 EWAE vs fwIoU': 'MET', 'C3: five-band SR28 EWAE vs unweighted area error': 'MET'}
+
+rates
+--------------------------------------------------------------------------------------------------------------
+                 measure  inversion  coverage10
+                    mIoU    45.6290     16.8504
+                   fwIoU    44.3180     22.9972
+   unweighted area error    44.3290     20.4544
+          EWAE k=5, SR28    42.4199     23.4405
+   EWAE k=5, composition    41.9721     23.4654
+  estimator's own change    40.5185     25.3446
+
+criteria
+--------------------------------------------------------------------------------------------------------------
+                                         criterion   lead   lo95   hi95      p  p_holm verdict
+     C1 (primary): estimator's own change vs fwIoU 3.7995 2.0650 5.4960 0.0002  0.0006     MET
+                  C2: five-band SR28 EWAE vs fwIoU 1.8981 0.3601 3.4621 0.0136  0.0136     MET
+  C3: five-band SR28 EWAE vs unweighted area error 1.9091 0.7710 3.0931 0.0006  0.0012     MET
+
+descriptive
+--------------------------------------------------------------------------------------------------------------
+                                                  comparison   lead   lo95   hi95
+  composition k=5 vs fwIoU (notebook 30 criterion, repeated) 2.3459 0.8472 3.8454
+
+networks_resampled
+--------------------------------------------------------------------------------------------------------------
+                                         criterion  two_stage_lo95  two_stage_hi95
+     C1 (primary): estimator's own change vs fwIoU          1.3234          6.1965
+                  C2: five-band SR28 EWAE vs fwIoU         -0.1847          4.0456
+  C3: five-band SR28 EWAE vs unweighted area error         -0.1032          4.0384

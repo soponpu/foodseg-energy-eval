@@ -1,0 +1,130 @@
+==============================================================================================================
+REPORT — 65_weighed_dish_further_analyses_a_CPU
+==============================================================================================================
+generated : 2026-11-05T20:15:40
+config    : {'table': 'energy_density_table_sr28.csv', 'n_boot': 5000, 'n_big': 10000, 'n_cross_boot': 1000, 'draws': 30, 'n_joint': 300, 'seed': 42, 'budget': 0.1}
+
+STATUS
+  A: OK
+  B: OK
+  C: OK
+  D: OK
+  E: OK
+  F: OK
+  G: OK
+  E2: OK
+
+KEY
+  E Nutrition5k: within-20% share, EWAE k=5, composition minus fwIoU: +0.73 [0.12, 1.37]
+  E Nutrition5k: within-20% share, EWAE k=5, SR28 minus fwIoU: +0.53 [-0.12, 1.11]
+  E NutritionVerse-Real: within-20% share, EWAE k=5, composition minus fwIoU: -0.11 [-0.51, 0.33]
+  E NutritionVerse-Real: within-20% share, EWAE k=5, SR28 minus fwIoU: +0.20 [-0.19, 0.66]
+  G comparisons per dish (scored by both): 28.0 EWAE, 28.0 fwIoU
+  G extra correct orderings per dish (EWAE minus fwIoU): 0.83
+  G share of dishes where EWAE orders more pairs correctly / fewer: 52.4% / 42.4%
+  E2 Nutrition5k: abs error removed (mean over networks), mIoU: 3.3467
+  E2 Nutrition5k: abs error removed (mean over networks), fwIoU: 3.0204
+  E2 Nutrition5k: abs error removed (mean over networks), unweighted area error: 3.3461
+  E2 Nutrition5k: abs error removed (mean over networks), EWAE k=5, composition: 5.3214
+  E2 Nutrition5k: abs error removed (mean over networks), EWAE k=5, SR28: 5.2536
+  E2 Nutrition5k: abs error removed (mean over networks), estimator's own change: 5.3537
+  E2 Nutrition5k: abs error removed (mean over networks), oracle: 6.62
+  E2 Nutrition5k: abs error removed, EWAE k=5, composition minus fwIoU: +2.30 [0.98, 3.78] p+=0.0040
+  E2 Nutrition5k: abs error removed, EWAE k=5, SR28 minus fwIoU: +2.23 [0.91, 3.43] p+=0.0040
+  E2 Nutrition5k: abs error removed, estimator's own change minus fwIoU: +2.33 [0.98, 3.53] p+=0.0040
+  E2 NutritionVerse-Real: abs error removed (mean over networks), mIoU: 2.3812
+  E2 NutritionVerse-Real: abs error removed (mean over networks), fwIoU: 2.2214
+  E2 NutritionVerse-Real: abs error removed (mean over networks), unweighted area error: 2.9198
+  E2 NutritionVerse-Real: abs error removed (mean over networks), EWAE k=5, composition: 2.3134
+  E2 NutritionVerse-Real: abs error removed (mean over networks), EWAE k=5, SR28: 2.0876
+  E2 NutritionVerse-Real: abs error removed (mean over networks), estimator's own change: 3.4356
+  E2 NutritionVerse-Real: abs error removed (mean over networks), oracle: 5.66
+  E2 NutritionVerse-Real: abs error removed, EWAE k=5, composition minus fwIoU: +0.09 [-0.99, 1.25] p+=0.9031
+  E2 NutritionVerse-Real: abs error removed, EWAE k=5, SR28 minus fwIoU: -0.13 [-1.46, 1.03] p+=0.7672
+  E2 NutritionVerse-Real: abs error removed, estimator's own change minus fwIoU: +1.21 [-0.03, 2.26] p+=0.0619
+
+A_rates
+--------------------------------------------------------------------------------------------------------------
+                  set                measure  inversion
+          Nutrition5k  EWAE k=5, composition    41.2937
+          Nutrition5k         EWAE k=5, SR28    41.9568
+          Nutrition5k  unweighted area error    44.0491
+          Nutrition5k                  fwIoU    44.2652
+          Nutrition5k                   mIoU    45.2449
+          Nutrition5k estimator's own change    40.3050
+  NutritionVerse-Real  EWAE k=5, composition    44.0393
+  NutritionVerse-Real         EWAE k=5, SR28    44.3742
+  NutritionVerse-Real  unweighted area error    44.0578
+  NutritionVerse-Real                  fwIoU    44.9410
+  NutritionVerse-Real                   mIoU    45.1045
+  NutritionVerse-Real estimator's own change    41.8468
+
+B_two_stage
+--------------------------------------------------------------------------------------------------------------
+                  set                measure   lead  dish_lo  dish_hi  two_stage_lo  two_stage_hi  p_two_stage
+          Nutrition5k  EWAE k=5, composition 2.9715   1.4538   4.4951        1.0905        4.8522       0.0060
+          Nutrition5k         EWAE k=5, SR28 2.3084   0.7835   3.8498        0.2549        4.2247       0.0320
+          Nutrition5k  unweighted area error 0.2161  -0.8599   1.3542       -1.6682        1.9078       0.7906
+          Nutrition5k estimator's own change 3.9602   2.2662   5.7339        1.7527        6.1770       0.0030
+  NutritionVerse-Real  EWAE k=5, composition 0.9017  -0.5589   2.3100       -1.5396        3.6028       0.4858
+  NutritionVerse-Real         EWAE k=5, SR28 0.5668  -0.9259   2.0561       -2.3607        3.6071       0.7116
+  NutritionVerse-Real  unweighted area error 0.8832   0.0338   1.7195       -0.7395        2.6989       0.2739
+  NutritionVerse-Real estimator's own change 3.0942   1.4667   4.7694        0.6522        5.8705       0.0180
+
+C_noise_floor
+--------------------------------------------------------------------------------------------------------------
+   cv                measure  stable_pairs  share_stable  inversion   lead      lo      hi
+  0.1  EWAE k=5, composition         18030       66.3844    37.7456 4.4409  2.6594  6.2881
+  0.1         EWAE k=5, SR28         18030       66.3844    38.3061 3.8803  1.9997  5.8039
+  0.1  unweighted area error         18030       66.3844    41.3697 0.8167 -0.6380  2.2065
+  0.1                  fwIoU         18030       66.3844    42.1865    NaN     NaN     NaN
+  0.1 estimator's own change         18030       66.3844    35.6865 6.4999  4.2599  8.6347
+  0.2  EWAE k=5, composition         11114       40.9205    33.0001 6.3191  4.0363  8.5999
+  0.2         EWAE k=5, SR28         11114       40.9205    33.3784 5.9408  3.7218  8.2776
+  0.2  unweighted area error         11114       40.9205    37.9267 1.3925 -0.3109  3.1231
+  0.2                  fwIoU         11114       40.9205    39.3192    NaN     NaN     NaN
+  0.2 estimator's own change         11114       40.9205    29.5866 9.7326  7.1243 12.3504
+
+D_kendall
+--------------------------------------------------------------------------------------------------------------
+                  set                measure  mean_tau  diff_vs_fwIoU      lo      hi
+          Nutrition5k  EWAE k=5, composition    0.1742         0.0595  0.0288  0.0898
+          Nutrition5k         EWAE k=5, SR28    0.1609         0.0462  0.0152  0.0766
+          Nutrition5k  unweighted area error    0.1191         0.0044 -0.0181  0.0265
+          Nutrition5k                  fwIoU    0.1147         0.0000  0.0000  0.0000
+          Nutrition5k                   mIoU    0.0951        -0.0196 -0.0372 -0.0026
+          Nutrition5k estimator's own change    0.1939         0.0793  0.0435  0.1128
+  NutritionVerse-Real  EWAE k=5, composition    0.1192         0.0181 -0.0098  0.0448
+  NutritionVerse-Real         EWAE k=5, SR28    0.1125         0.0114 -0.0179  0.0428
+  NutritionVerse-Real  unweighted area error    0.1188         0.0177  0.0020  0.0348
+  NutritionVerse-Real                  fwIoU    0.1012         0.0000  0.0000  0.0000
+  NutritionVerse-Real                   mIoU    0.0979        -0.0033 -0.0199  0.0122
+  NutritionVerse-Real estimator's own change    0.1631         0.0619  0.0287  0.0952
+
+E_review_outcome
+--------------------------------------------------------------------------------------------------------------
+                  set                ranking     loa_lo    loa_hi  within10  within20  abs_error_removed_pct
+          Nutrition5k              no review  -182.0547  156.9101   26.1985   47.9124                 0.0000
+          Nutrition5k                   mIoU  -175.6213  152.6701   27.0103   49.1108                 3.4225
+          Nutrition5k                  fwIoU  -175.4922  153.2032   26.9588   48.7371                 3.0787
+          Nutrition5k  unweighted area error  -175.8519  152.2216   27.0619   49.0206                 3.3648
+          Nutrition5k  EWAE k=5, composition  -171.5933  148.4797   27.1263   49.4716                 5.8104
+          Nutrition5k         EWAE k=5, SR28  -171.6890  149.0443   26.9072   49.2655                 5.7099
+          Nutrition5k estimator's own change  -170.1090  149.4379   27.4227   49.2268                 5.9305
+          Nutrition5k oracle (weighed error)  -166.8737  144.4131   26.7397   48.9948                 7.1730
+  NutritionVerse-Real              no review -1432.2756 1674.0301   12.6392   25.5724                 0.0000
+  NutritionVerse-Real                   mIoU -1380.7736 1634.3072   12.7321   25.9282                 2.5746
+  NutritionVerse-Real                  fwIoU -1379.8870 1654.6259   12.8558   25.9437                 2.1753
+  NutritionVerse-Real  unweighted area error -1377.2947 1639.1626   12.8558   25.8509                 2.9286
+  NutritionVerse-Real  EWAE k=5, composition -1373.6768 1634.5469   12.7011   25.8354                 2.3771
+  NutritionVerse-Real         EWAE k=5, SR28 -1373.9672 1641.1637   12.9022   26.1448                 2.2278
+  NutritionVerse-Real estimator's own change -1360.9831 1642.7837   12.9641   26.0210                 3.5834
+  NutritionVerse-Real oracle (weighed error) -1324.2511 1577.2450   12.8713   26.0675                 6.3873
+
+F_nv_dish_weighted
+--------------------------------------------------------------------------------------------------------------
+                measure  dish_weighted_inversion   lead      lo     hi
+  EWAE k=5, composition                  44.1104 0.8682 -0.5048 2.2618
+         EWAE k=5, SR28                  44.3289 0.6497 -0.7422 2.0704
+  unweighted area error                  44.1620 0.8166  0.0128 1.6077
+                  fwIoU                  44.9786    NaN     NaN    NaN

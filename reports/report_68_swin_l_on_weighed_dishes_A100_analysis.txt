@@ -1,0 +1,75 @@
+==============================================================================================================
+REPORT — 68_swin_l_on_weighed_dishes_A100 (analysis cell)
+==============================================================================================================
+generated : 2026-11-02T13:37:31
+torch     : 2.14.1+cu130
+transformers: 5.19.0
+gpu       : none
+hand_commit: 0997586b5c177fa8f2c0a61eb7f958ab18605362
+ckpt      : ?
+config    : table=energy_density_table_sr28.csv test_short=768 scales=(0.75, 1.0, 1.25) flip=True folds=5 n_boot=10000 smoke=False
+
+0. STATUS
+--------------------------------------------------------------------------------------------------------------
+  setup     OK · 1056 dishes · 40 categories · table energy_density_table_sr28.csv · GPU none
+  data      OK · 5 folds · 75 FoodSeg103 classes mapped to a category, 28 to 'unmatched'
+  inference OK · 1056 dishes
+  analysis  OK · P1 (primary) MET · P2 NOT MET
+  [CACHE] Swin-L counts read from <FOODSEG_DATA>/results/68_swin_l_on_weighed_dishes_A100/swinl_on_n5k_counts.npz; the network is not run again
+  [ORACLE] perfect masks: median |Ê(G) − E| / E = 18.7% over 970 dishes
+
+1. VERDICTS
+--------------------------------------------------------------------------------------------------------------
+  {'P1 (primary): five-band SR28 EWAE vs fwIoU': 'MET', 'P2: five-band SR28 EWAE vs fwIoU over food categories': 'NOT MET'}
+
+models
+--------------------------------------------------------------------------------------------------------------
+                  model  dataset_mIoU_categories  unmatched_share  median_segmentation_change_pct
+           fcn_resnet50                     20.4            0.116                            23.3
+     deeplabv3_resnet50                     16.8            0.086                            27.9
+           segformer_b0                     15.9            0.084                            25.5
+          fcn_resnet101                     20.0            0.125                            25.4
+    deeplabv3_resnet101                     19.0            0.091                            23.7
+    deeplabv3_mobilenet                     13.0            0.045                            29.3
+       lraspp_mobilenet                     11.1            0.054                            28.9
+           segformer_b2                     21.0            0.090                            27.4
+  mask2former_swin_l_hr                     29.5            0.041                            13.9
+
+criteria
+--------------------------------------------------------------------------------------------------------------
+                                              criterion  inversion_measure  inversion_reference   lead    lo95   hi95      p  comparisons  p_holm verdict
+             P1 (primary): five-band SR28 EWAE vs fwIoU             37.703              41.8095 4.1065  2.0008 6.2131 0.0002         7758  0.0004     MET
+  P2: five-band SR28 EWAE vs fwIoU over food categories             37.703              38.8352 1.1322 -1.2765 3.4741 0.3612         7758  0.3612 NOT MET
+
+descriptive
+--------------------------------------------------------------------------------------------------------------
+               target                   pairs                         measure  inversion  lead_vs_fwIoU    lo95    hi95
+              weighed Swin-L vs each baseline                            mIoU    42.1446        -0.3351 -1.5344  0.7345
+              weighed Swin-L vs each baseline                           fwIoU    41.8095         0.0000  0.0000  0.0000
+              weighed Swin-L vs each baseline          fwIoU, food categories    38.8352         2.9743  1.4984  4.4489
+              weighed Swin-L vs each baseline           unweighted area error    39.8634         1.9461 -0.3228  3.9570
+              weighed Swin-L vs each baseline EWAE k=5, FoodSeg103 SR28 table    37.7030         4.1065  1.9847  6.1682
+              weighed            all 36 pairs                            mIoU    43.4555        -1.6472 -2.4230 -0.8709
+              weighed            all 36 pairs                           fwIoU    41.8082         0.0000  0.0000  0.0000
+              weighed            all 36 pairs          fwIoU, food categories    39.7714         2.0368  1.2537  2.7844
+              weighed            all 36 pairs           unweighted area error    40.8096         0.9986 -0.2648  2.1801
+              weighed            all 36 pairs EWAE k=5, FoodSeg103 SR28 table    36.4751         5.3331  3.9034  6.7453
+  segmentation-caused Swin-L vs each baseline                            mIoU    35.0303         0.1547 -0.9278  1.2115
+  segmentation-caused Swin-L vs each baseline                           fwIoU    35.1849         0.0000  0.0000  0.0000
+  segmentation-caused Swin-L vs each baseline          fwIoU, food categories    31.3716         3.8133  2.2453  5.3663
+  segmentation-caused Swin-L vs each baseline           unweighted area error    31.6149         3.5700  1.3146  5.5799
+  segmentation-caused Swin-L vs each baseline EWAE k=5, FoodSeg103 SR28 table    30.9229         4.2620  2.1732  6.3944
+  segmentation-caused            all 36 pairs                            mIoU    39.7714        -2.4551 -3.2113 -1.6769
+  segmentation-caused            all 36 pairs                           fwIoU    37.3163         0.0000  0.0000  0.0000
+  segmentation-caused            all 36 pairs          fwIoU, food categories    34.9587         2.3576  1.5499  3.1439
+  segmentation-caused            all 36 pairs           unweighted area error    35.2977         2.0186  0.7990  3.1836
+  segmentation-caused            all 36 pairs EWAE k=5, FoodSeg103 SR28 table    31.5590         5.7573  4.2540  7.1050
+
+coverage_swin_l
+--------------------------------------------------------------------------------------------------------------
+                          measure  coverage10_weighed
+                             mIoU             18.2915
+                            fwIoU             28.3065
+           fwIoU, food categories              5.9474
+            unweighted area error             30.0887
+  EWAE k=5, FoodSeg103 SR28 table             22.4499

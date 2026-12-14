@@ -1,0 +1,58 @@
+==============================================================================================================
+REPORT — 39_weighed_sets_calibration_CPU
+==============================================================================================================
+generated : 2026-11-05T20:04:16
+  N5k  OK · 970 dishes
+  NV   OK · 808 images of 217 dishes
+  ABC  OK
+  D    OK
+
+A_ordering_agreement
+--------------------------------------------------------------------------------------------------------------
+                  set spearman_folds  spearman_all   lo95   hi95  grams_per_pixel_p90_p10
+          Nutrition5k    0.894–0.916        0.9047 0.8686 0.9239                   3.5248
+  NutritionVerse-Real    0.605–0.666        0.6468 0.5825 0.6611                   5.0267
+
+B_measures
+--------------------------------------------------------------------------------------------------------------
+                  set                  scope                              measure  inversion  inv_fwIoU    gain    lo95    hi95  coverage  cov_fwIoU  cov_gain  cov_lo95  cov_hi95
+          Nutrition5k                    all                                 mIoU     0.4524     0.4427 -0.0098 -0.0187 -0.0011   16.9586    22.6996   -5.7410   -8.3364   -3.5359
+          Nutrition5k                    all            EWAE k=5, energy per gram     0.4129     0.4427  0.0297  0.0151  0.0440   22.1977    22.6996   -0.5019   -2.7189    1.8046
+          Nutrition5k                    all      EWAE, energy per gram, unbanded     0.4114     0.4427  0.0313  0.0161  0.0454   22.1920    22.6996   -0.5076   -2.8762    1.8685
+          Nutrition5k                    all       EWAE k=5, calibrated per pixel     0.4146     0.4427  0.0281  0.0136  0.0434   22.6510    22.6996   -0.0487   -2.5850    2.1579
+          Nutrition5k                    all EWAE, calibrated per pixel, unbanded     0.4031     0.4427  0.0396  0.0223  0.0561   23.7923    22.6996    1.0927   -1.2146    3.2166
+          Nutrition5k segmentation dominates                                 mIoU     0.3024     0.2703 -0.0321 -0.0465 -0.0180       NaN        NaN       NaN       NaN       NaN
+          Nutrition5k segmentation dominates            EWAE k=5, energy per gram     0.2133     0.2703  0.0569  0.0384  0.0753       NaN        NaN       NaN       NaN       NaN
+          Nutrition5k segmentation dominates      EWAE, energy per gram, unbanded     0.2053     0.2703  0.0650  0.0486  0.0824       NaN        NaN       NaN       NaN       NaN
+          Nutrition5k segmentation dominates       EWAE k=5, calibrated per pixel     0.1916     0.2703  0.0786  0.0611  0.0966       NaN        NaN       NaN       NaN       NaN
+          Nutrition5k segmentation dominates EWAE, calibrated per pixel, unbanded     0.1429     0.2703  0.1274  0.1101  0.1462       NaN        NaN       NaN       NaN       NaN
+  NutritionVerse-Real                    all                                 mIoU     0.4510     0.4494 -0.0016 -0.0101  0.0062   15.3231    20.2613   -4.9382   -7.4507   -2.4667
+  NutritionVerse-Real                    all            EWAE k=5, energy per gram     0.4404     0.4494  0.0090 -0.0047  0.0228   20.4582    20.2613    0.1969   -2.5796    2.4788
+  NutritionVerse-Real                    all      EWAE, energy per gram, unbanded     0.4328     0.4494  0.0166  0.0031  0.0295   20.9912    20.2613    0.7299   -2.1317    3.9587
+  NutritionVerse-Real                    all       EWAE k=5, calibrated per pixel     0.4332     0.4494  0.0162  0.0034  0.0296   21.2268    20.2613    0.9655   -1.1862    3.5541
+  NutritionVerse-Real                    all EWAE, calibrated per pixel, unbanded     0.4185     0.4494  0.0309  0.0147  0.0471   25.9555    20.2613    5.6942    2.9301    9.0333
+  NutritionVerse-Real segmentation dominates                                 mIoU     0.2760     0.2647 -0.0113 -0.0239 -0.0012       NaN        NaN       NaN       NaN       NaN
+  NutritionVerse-Real segmentation dominates            EWAE k=5, energy per gram     0.2840     0.2647 -0.0193 -0.0373 -0.0012       NaN        NaN       NaN       NaN       NaN
+  NutritionVerse-Real segmentation dominates      EWAE, energy per gram, unbanded     0.2771     0.2647 -0.0124 -0.0316  0.0063       NaN        NaN       NaN       NaN       NaN
+  NutritionVerse-Real segmentation dominates       EWAE k=5, calibrated per pixel     0.2525     0.2647  0.0122 -0.0029  0.0264       NaN        NaN       NaN       NaN       NaN
+  NutritionVerse-Real segmentation dominates EWAE, calibrated per pixel, unbanded     0.2165     0.2647  0.0482  0.0322  0.0658       NaN        NaN       NaN       NaN       NaN
+
+C_difference_between_sets
+--------------------------------------------------------------------------------------------------------------
+                                                                                    quantity  point    lo95   hi95
+  gain of five-band EWAE (energy per gram) over fwIoU, Nutrition5k minus NutritionVerse-Real 0.0207 -0.0006 0.0411
+
+D_multiplicity
+--------------------------------------------------------------------------------------------------------------
+  notebook                                  criterion  estimate  lo95  hi95      p  p_holm  in favour, survives Holm at 0.05
+        19          released: coverage at 10% vs mIoU      9.49  7.17 11.94 0.0000  0.0000                              True
+     23-24        MyFoodRepo: coverage at 10% vs mIoU     20.84 19.34 22.51 0.0000  0.0000                              True
+        30    Nutrition5k weighed: inversion vs fwIoU      3.00  1.50  4.40 0.0001  0.0003                              True
+        30     Nutrition5k weighed: coverage vs fwIoU     -0.50 -2.70  1.80 0.6632  1.0000                             False
+        32  current architectures: inversion vs fwIoU     10.50  9.50 11.60 0.0000  0.0000                              True
+        34        53-mIoU network: inversion vs fwIoU      9.50  8.30 10.60 0.0000  0.0000                              True
+        34         53-mIoU network: coverage vs fwIoU      2.00 -1.30  5.40 0.2419  0.8307                             False
+        35 MyFoodRepo Mask2Former: inversion vs fwIoU     14.70 13.60 15.70 0.0000  0.0000                              True
+        35  MyFoodRepo Mask2Former: coverage vs fwIoU     17.60 15.00 19.80 0.0000  0.0000                              True
+        37    NutritionVerse-Real: inversion vs fwIoU      0.90 -0.50  2.30 0.2077  0.8307                             False
+        37     NutritionVerse-Real: coverage vs fwIoU      0.20 -2.60  2.50 0.8778  1.0000                             False

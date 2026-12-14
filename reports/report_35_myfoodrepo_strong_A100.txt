@@ -1,0 +1,55 @@
+==============================================================================================================
+REPORT — 35_myfoodrepo_strong_A100
+==============================================================================================================
+generated : 2026-10-21T03:10:10
+env       : {"timestamp": "2026-10-21T03:10:10", "python": "3.13.15", "torch": "2.11.0+cu130", "cuda": "13.0", "device": "cuda", "gpu": "NVIDIA A100-SXM4-80GB", "cpus": 12, "out_dir": "<FOODSEG_DATA>", "local_disk_free_GB": 207.6}
+config    : {"source": "kaggle_2.0", "src_subdir": "myfoodrepo", "kaggle_dataset": "awsaf49/food-recognition-2022-dataset", "train_tar": "public_training_set_release_2.1.tar.gz", "val_tar": "public_validation_set_2.1.tar.gz", "local_root": "<FOODSEG_WORK>/mfr", "cache_short_side": 1024, "holdout_n": 2000, "n_prep_procs": 8, "crop": 512, "scale_range": [0.5, 2.0], "seed": 42, "num_workers": 8, "eval_batch": 8, "tag": "mask2former_swin_b_mfr", "checkpoint": "facebook/mask2former-swin-base-ade-semantic", "iters": 40000, "batch_size": 8, "lr": 0.0001, "backbone_lr_mult": 0.1, "weight_decay": 0.05, "warmup": 1500, "ckpt_every": 2000, "amp_dtype": "bfloat16", "n_boot": 1000, "budget": 0.1, "project_dir": "<FOODSEG_DATA>", "smoke_test": false}
+  extract   OK · kaggle: downloaded in 172s · unzipped food-recognition-2022-dataset.zip in 24s · train: 39962 images, 76491 annotations, 498 categories · val: 1000 images, 1830 annotations, 498 categories
+  cache     OK · 84s · ok 40962 · train 37962 · evaluation 3000
+  classes   OK · 498 classes · 0 with no training instance
+  gt        3000 evaluation masks (3000 written now) in <FOODSEG_DATA>/ann_dir_mfr_eval
+  train     OK · 40000 iterations
+  analysis  OK · gate WEAK · M1 PASS · M2 PASS
+VERDICT   : {'gate': 'WEAK', 'M1': 'PASS', 'M2': 'PASS'}
+
+leaderboard
+--------------------------------------------------------------------------------------------------------------
+                      model  dataset mIoU (crop)
+  0            fcn_resnet50              10.9308
+  1      deeplabv3_resnet50               7.1839
+  2            segformer_b0               5.9234
+  3           fcn_resnet101              11.7846
+  4     deeplabv3_resnet101               7.5814
+  5     deeplabv3_mobilenet               6.8346
+  6        lraspp_mobilenet               4.3485
+  7            segformer_b2              17.1097
+  8  mask2former_swin_b_mfr              16.2946
+
+inversion_pairs_with_new
+--------------------------------------------------------------------------------------------------------------
+                                 scope            measure  inversion  comparisons
+  0                         all images               mIoU     0.3344        22261
+  1                         all images  mIoU (GT classes)     0.2802        22261
+  2                         all images              fwIoU     0.2686        22261
+  3                         all images      net food area     0.2378        22261
+  4                         all images           EWAE k=5     0.1217        22261
+  5   at most one food class, the same               mIoU     0.1980         1424
+  6   at most one food class, the same  mIoU (GT classes)     0.1980         1424
+  7   at most one food class, the same              fwIoU     0.1980         1424
+  8   at most one food class, the same      net food area     0.0000         1424
+  9   at most one food class, the same           EWAE k=5     0.0000         1424
+  10                          the rest               mIoU     0.3437        20837
+  11                          the rest  mIoU (GT classes)     0.2858        20837
+  12                          the rest              fwIoU     0.2734        20837
+  13                          the rest      net food area     0.2540        20837
+  14                          the rest           EWAE k=5     0.1300        20837
+
+triage_new
+--------------------------------------------------------------------------------------------------------------
+               ranking  coverage10
+  0               mIoU     23.7508
+  1  mIoU (GT classes)     26.5550
+  2              fwIoU     32.2437
+  3      net food area     34.5864
+  4           EWAE k=5     49.8075
+  5             oracle     52.3636

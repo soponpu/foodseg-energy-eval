@@ -1,0 +1,100 @@
+==============================================================================================================
+REPORT — 58_sr28_boundary_thickness_original_table_CPU
+==============================================================================================================
+generated : 2026-11-05T20:14:45
+config    : {'table': 'energy_density_table_sr28.csv', 'n_boot': 5000, 'n_big': 10000, 'n_cross_boot': 1000, 'draws': 30, 'n_joint': 300, 'seed': 42, 'budget': 0.1}
+
+STATUS
+  BA: OK
+  BB: OK
+  BC: OK
+
+KEY
+  BA released: best boundary inversion over all settings; mIoU; best improvement over mIoU (points): 40.3; 40.3; 0.00
+  BA ours: best boundary inversion over all settings; mIoU; best improvement over mIoU (points): 42.4; 42.7; 0.29
+  BB empirical residual SD of log grams per pixel within categories: 0.655 over 2349 units
+
+BA_boundary_sweep_sr28
+--------------------------------------------------------------------------------------------------------------
+    family                                measure      setting  inversion  coverage    mIoU   fwIoU  EWAE_k5
+  released Boundary IoU, band (share of diagonal) 5.000000e-03    41.2272   20.3704 40.2887 33.9306  24.7026
+  released Boundary IoU, band (share of diagonal) 1.000000e-02    41.0040   20.6717 40.2887 33.9306  24.7026
+  released Boundary IoU, band (share of diagonal) 2.000000e-02    40.7835   20.9143 40.2887 33.9306  24.7026
+  released Boundary IoU, band (share of diagonal) 3.000000e-02    40.7009   21.1350 40.2887 33.9306  24.7026
+  released Boundary IoU, band (share of diagonal) 5.000000e-02    40.5587   21.2678 40.2887 33.9306  24.7026
+  released Boundary IoU, band (share of diagonal) 1.000000e-01    40.3824   21.4272 40.2887 33.9306  24.7026
+  released Boundary IoU, band (share of diagonal) 2.000000e-01    40.2887   21.4552 40.2887 33.9306  24.7026
+  released Boundary IoU, band (share of diagonal) 1.000000e+00    40.2887   21.4585 40.2887 33.9306  24.7026
+  released            boundary F1, tolerance (px) 1.000000e+00    41.4494   20.4195 40.2887 33.9306  24.7026
+  released            boundary F1, tolerance (px) 2.000000e+00    41.2246   20.7351 40.2887 33.9306  24.7026
+  released            boundary F1, tolerance (px) 3.000000e+00    41.0798   20.7728 40.2887 33.9306  24.7026
+  released            boundary F1, tolerance (px) 5.000000e+00    40.9171   21.2077 40.2887 33.9306  24.7026
+  released            boundary F1, tolerance (px) 8.000000e+00    40.8476   21.1996 40.2887 33.9306  24.7026
+  released            boundary F1, tolerance (px) 1.200000e+01    40.8665   21.3764 40.2887 33.9306  24.7026
+  released            boundary F1, tolerance (px) 2.000000e+01    41.0385   21.4774 40.2887 33.9306  24.7026
+  released               weighted IoU, decay (px) 1.000000e+00    41.4818   20.5865 40.2887 33.9306  24.7026
+  released               weighted IoU, decay (px) 2.000000e+00    41.1727   20.7254 40.2887 33.9306  24.7026
+  released               weighted IoU, decay (px) 5.000000e+00    40.9095   20.7618 40.2887 33.9306  24.7026
+  released               weighted IoU, decay (px) 1.000000e+01    40.7102   20.8127 40.2887 33.9306  24.7026
+  released               weighted IoU, decay (px) 2.000000e+01    40.5663   21.0231 40.2887 33.9306  24.7026
+  released               weighted IoU, decay (px) 5.000000e+01    40.4147   21.1768 40.2887 33.9306  24.7026
+  released               weighted IoU, decay (px) 1.000000e+02    40.3824   21.2474 40.2887 33.9306  24.7026
+  released               weighted IoU, decay (px) 1.000000e+09    40.2887   21.4585 40.2887 33.9306  24.7026
+      ours Boundary IoU, band (share of diagonal) 5.000000e-03    42.6782   20.6865 42.7283 35.5169  26.0990
+      ours Boundary IoU, band (share of diagonal) 1.000000e-02    42.5677   20.8438 42.7283 35.5169  26.0990
+      ours Boundary IoU, band (share of diagonal) 2.000000e-02    42.5510   21.0964 42.7283 35.5169  26.0990
+      ours Boundary IoU, band (share of diagonal) 3.000000e-02    42.5979   21.0417 42.7283 35.5169  26.0990
+      ours Boundary IoU, band (share of diagonal) 5.000000e-02    42.7032   21.0910 42.7283 35.5169  26.0990
+      ours Boundary IoU, band (share of diagonal) 1.000000e-01    42.7049   21.2090 42.7283 35.5169  26.0990
+      ours Boundary IoU, band (share of diagonal) 2.000000e-01    42.7334   21.3471 42.7283 35.5169  26.0990
+      ours Boundary IoU, band (share of diagonal) 1.000000e+00    42.7283   21.3622 42.7283 35.5169  26.0990
+      ours            boundary F1, tolerance (px) 1.000000e+00    42.9809   20.4174 42.7283 35.5169  26.0990
+      ours            boundary F1, tolerance (px) 2.000000e+00    42.6380   20.5538 42.7283 35.5169  26.0990
+      ours            boundary F1, tolerance (px) 3.000000e+00    42.4356   20.7702 42.7283 35.5169  26.0990
+      ours            boundary F1, tolerance (px) 5.000000e+00    42.5477   20.7582 42.7283 35.5169  26.0990
+      ours            boundary F1, tolerance (px) 8.000000e+00    42.7011   21.0340 42.7283 35.5169  26.0990
+      ours            boundary F1, tolerance (px) 1.200000e+01    42.9150   21.4518 42.7283 35.5169  26.0990
+      ours            boundary F1, tolerance (px) 2.000000e+01    43.1580   21.2832 42.7283 35.5169  26.0990
+      ours               weighted IoU, decay (px) 1.000000e+00    43.5246   20.2515 42.7283 35.5169  26.0990
+      ours               weighted IoU, decay (px) 2.000000e+00    43.2569   20.2730 42.7283 35.5169  26.0990
+      ours               weighted IoU, decay (px) 5.000000e+00    42.9525   20.5153 42.7283 35.5169  26.0990
+      ours               weighted IoU, decay (px) 1.000000e+01    42.8923   20.7340 42.7283 35.5169  26.0990
+      ours               weighted IoU, decay (px) 2.000000e+01    42.8873   20.8890 42.7283 35.5169  26.0990
+      ours               weighted IoU, decay (px) 5.000000e+01    42.8638   20.9170 42.7283 35.5169  26.0990
+      ours               weighted IoU, decay (px) 1.000000e+02    42.7518   21.0100 42.7283 35.5169  26.0990
+      ours               weighted IoU, decay (px) 1.000000e+09    42.7283   21.3622 42.7283 35.5169  26.0990
+
+BB_thickness_sr28
+--------------------------------------------------------------------------------------------------------------
+    family                           mode     sigma  inv_mIoU  inv_fwIoU  inv_EWAE5  cov_fwIoU  cov_EWAE5  draws_EWAE_beats_fwIoU_inv  draws_EWAE_beats_fwIoU_cov
+  released                     both terms       0.3   40.0767    32.4162    26.8576    28.2575    30.3413                          20                          19
+  released                     both terms       0.6   39.6114    31.6679    30.4607    28.6536    29.2897                          20                          13
+  released                     both terms       1.0   39.0375    31.3969    33.4641    28.9499    28.8304                           0                           8
+  released              ground truth only       0.3   46.5255    43.6888    39.0304    19.4472    21.5553                          20                          20
+  released              ground truth only       0.6   47.8995    46.1731    42.9385    16.3932    17.7277                          20                          20
+  released              ground truth only       1.0   48.5772    47.6069    45.3659    15.0766    16.0721                          20                          18
+  released ground truth only, image scale       0.6   48.5709    47.5243    45.4102    14.8748    15.7621                          20                          15
+  released   ground truth only, empirical empirical   47.2539    44.8870    41.2814    15.8754    16.8403                          20                          14
+      ours                     both terms       0.3   42.3665    33.9828    28.1223    26.3663    28.9790                          20                          20
+      ours                     both terms       0.6   41.9093    33.2168    31.8426    26.5206    27.8172                          20                          19
+      ours                     both terms       1.0   41.4024    33.0558    34.9333    26.8179    27.3986                           0                          11
+      ours              ground truth only       0.3   47.1294    43.7552    37.9895    19.4017    21.8820                          20                          20
+      ours              ground truth only       0.6   48.2463    46.0810    41.8872    16.4797    18.1343                          20                          20
+      ours              ground truth only       1.0   48.7326    47.4124    44.4489    15.2645    16.4958                          20                          18
+      ours ground truth only, image scale       0.6   48.9737    47.4885    44.5979    15.0653    16.1513                          20                          19
+      ours   ground truth only, empirical empirical   47.7570    45.0213    40.3975    16.2555    17.3868                          20                          12
+
+BC_original_vs_sr28
+--------------------------------------------------------------------------------------------------------------
+    family      measure coverage          inversion         
+                            SR28 original      SR28 original
+      ours     EWAE k=3  32.9022  30.4401   26.7703  29.6475
+      ours     EWAE k=5  29.9482  31.6824   26.0990  24.1987
+      ours EWAE_abs k=5  26.2199  26.4184   35.2743  33.8698
+      ours        fwIoU  26.2588  26.3317   35.5169  34.7441
+      ours         mIoU  21.3622  20.2446   42.7283  42.3269
+  released     EWAE k=3  34.6804  32.1698   26.1823  29.2915
+  released     EWAE k=5  30.9457  32.9285   24.7026  23.2072
+  released EWAE_abs k=5  27.4354  27.9665   33.0364  31.7754
+  released        fwIoU  27.6319  27.6811   33.9306  33.1752
+  released         mIoU  21.4585  20.4688   40.2887  40.3679

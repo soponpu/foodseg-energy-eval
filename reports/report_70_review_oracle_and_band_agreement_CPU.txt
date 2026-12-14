@@ -1,0 +1,148 @@
+==============================================================================================================
+REPORT — 70_review_oracle_and_band_agreement_CPU
+==============================================================================================================
+generated : 2026-11-05T20:16:31
+config    : {'table': 'energy_density_table_sr28.csv', 'n_boot': 5000, 'n_big': 10000, 'n_cross_boot': 1000, 'draws': 30, 'n_joint': 300, 'seed': 42, 'budget': 0.1}
+
+STATUS
+  A: OK
+  B: OK
+  C: OK
+  D: OK
+  E: OK
+  F: OK
+  G: OK
+  H: OK
+
+KEY
+  E released models, lead of five-band EWAE over fwIoU (target from unperturbed SR28): as released 9.23; jittered median 8.03, 2.5-97.5% 6.15 to 10.83
+  E weighed run 2, lead of SR28 EWAE over fwIoU: as released 2.31; jittered median 2.26, 2.5-97.5% 1.68 to 2.62
+  E classes changing band per draw: median 8 of 103 (range 0 to 14)
+
+A_review_oracle
+--------------------------------------------------------------------------------------------------------------
+            set                     ranking     loa_lo    loa_hi  within20  removed_pct  removed_pct_pooled  kcal_per_100_reviewed
+      N5k run 2                   no review  -182.0547  156.9101   47.9124       0.0000              0.0000                 0.0000
+      N5k run 2                       fwIoU  -175.4922  153.2032   48.7371       3.0204              3.0787              1581.2092
+      N5k run 2                  AbsAreaErr  -175.8519  152.2216   49.0206       3.3461              3.3648              1728.1416
+      N5k run 2     EWAE k=5, dish per-gram  -171.5933  148.4797   49.4716       5.3214              5.8104              2984.2020
+      N5k run 2              EWAE k=5, SR28  -171.6890  149.0443   49.2655       5.2536              5.7099              2932.5995
+      N5k run 2      estimator's own change  -170.1090  149.4379   49.2268       5.3537              5.9305              3045.8911
+      N5k run 2 rank by the weighed error W  -166.8737  144.4131   48.9948       6.6174              7.1730              3684.0114
+      N5k run 2    oracle (removable error)  -160.3434  138.7431   51.9588      12.6272             13.2785              6819.7961
+  N5k new folds                   no review  -188.5063  157.3145   48.2732       0.0000              0.0000                 0.0000
+  N5k new folds                       fwIoU  -178.5389  151.3567   49.0335       3.7786              3.8878              2008.5886
+  N5k new folds                  AbsAreaErr  -182.8938  153.0104   49.2397       3.1489              3.0975              1600.2899
+  N5k new folds     EWAE k=5, dish per-gram  -172.8492  145.8936   49.8454       6.5874              7.0999              3668.0174
+  N5k new folds              EWAE k=5, SR28  -172.7062  145.5058   49.6907       6.8241              7.3012              3772.0521
+  N5k new folds      estimator's own change  -171.0373  147.7927   49.7809       6.9284              7.4202              3833.5002
+  N5k new folds rank by the weighed error W  -167.8174  142.5323   49.3814       7.7987              8.4703              4376.0428
+  N5k new folds    oracle (removable error)  -161.2677  137.1401   52.3582      13.9393             14.6390              7563.0041
+             NV                   no review -1432.2756 1674.0301   25.5724       0.0000              0.0000                 0.0000
+             NV                       fwIoU -1379.8870 1654.6259   25.9437       2.2214              2.1753              9692.8321
+             NV                  AbsAreaErr -1377.2947 1639.1626   25.8509       2.9198              2.9286             13049.2388
+             NV     EWAE k=5, dish per-gram -1373.6768 1634.5469   25.8354       2.3134              2.3771             10591.7311
+             NV              EWAE k=5, SR28 -1373.9672 1641.1637   26.1448       2.0876              2.2278              9926.6298
+             NV      estimator's own change -1360.9831 1642.7837   26.0210       3.4356              3.5834             15966.8424
+             NV rank by the weighed error W -1324.2511 1577.2450   26.0675       5.6594              6.3873             28460.6678
+             NV    oracle (removable error) -1289.8131 1514.3799   27.6145       9.4813             10.2523             45682.3199
+
+B_sign_and_dominance
+--------------------------------------------------------------------------------------------------------------
+            set                 ranking  n_neg  n_pos         lead_all        lead_b_neg       lead_b_pos    sign_balanced      b_dominates segmentation_at_least_as_large  n_cmp_b_dom  n_cmp_seg
+      N5k run 2 EWAE k=5, dish per-gram    479    491  +3.0 [1.4, 4.5] -3.8 [-6.0, -1.8] +9.6 [7.6, 11.6]  +2.9 [1.3, 4.4] +1.8 [-0.1, 3.7]                +5.7 [3.6, 7.6]        19177       7973
+      N5k run 2          EWAE k=5, SR28    479    491  +2.3 [0.8, 3.8] -3.9 [-6.1, -1.8] +8.4 [6.4, 10.4]  +2.2 [0.7, 3.7] +1.1 [-0.8, 3.0]                +5.1 [3.2, 7.0]        19177       7973
+      N5k run 2  estimator's own change    479    491  +4.0 [2.1, 5.7]  -1.6 [-3.9, 0.9] +9.4 [7.0, 11.6]  +3.9 [2.1, 5.5] +0.3 [-2.0, 2.5]             +12.7 [10.9, 14.6]        19177       7973
+      N5k run 2              AbsAreaErr    479    491 +0.2 [-0.9, 1.3] -4.0 [-5.4, -2.6]  +4.4 [2.8, 5.9] +0.2 [-1.0, 1.2] -0.0 [-1.5, 1.4]               +0.8 [-0.5, 2.2]        19177       7973
+  N5k new folds EWAE k=5, dish per-gram    489    481  +2.3 [0.8, 3.9] -4.4 [-6.4, -2.3] +9.2 [7.1, 11.3]  +2.4 [0.9, 3.9] +0.7 [-1.3, 2.6]                +6.2 [4.1, 8.2]        19051       8105
+  N5k new folds          EWAE k=5, SR28    489    481  +1.9 [0.2, 3.5] -5.7 [-7.8, -3.5] +9.6 [7.3, 11.8]  +2.0 [0.4, 3.5] +0.3 [-1.8, 2.2]                +5.8 [3.6, 7.8]        19051       8105
+  N5k new folds  estimator's own change    489    481  +3.8 [2.1, 5.5]  -2.2 [-4.6, 0.2] +9.9 [7.5, 12.2]  +3.8 [2.2, 5.5] +0.2 [-2.1, 2.4]             +12.3 [10.4, 14.2]        19051       8105
+  N5k new folds              AbsAreaErr    489    481 -0.0 [-1.2, 1.2] -5.4 [-6.8, -4.0]  +5.5 [3.7, 7.3] +0.0 [-1.1, 1.2] -0.2 [-1.8, 1.2]               +0.5 [-1.1, 2.1]        19051       8105
+             NV EWAE k=5, dish per-gram    340    468 +0.9 [-0.4, 2.3] -3.7 [-5.7, -1.7]  +4.3 [2.3, 6.3] +0.3 [-1.0, 1.7]  +1.9 [0.3, 3.5]              -1.9 [-3.9, -0.1]        16877       5746
+             NV          EWAE k=5, SR28    340    468 +0.6 [-0.8, 2.1] -5.1 [-7.2, -3.0]  +4.7 [2.7, 6.7] -0.2 [-1.5, 1.2]  +1.8 [0.1, 3.4]              -3.0 [-4.9, -1.1]        16877       5746
+             NV  estimator's own change    340    468  +3.1 [1.5, 4.7] -4.6 [-7.4, -1.8] +8.7 [6.6, 11.0]  +2.0 [0.5, 3.7]  +2.5 [0.5, 4.6]                +4.8 [3.2, 6.6]        16877       5746
+             NV              AbsAreaErr    340    468  +0.9 [0.1, 1.7] -3.5 [-4.6, -2.6]  +4.1 [3.0, 5.2] +0.3 [-0.4, 1.0]  +1.0 [0.0, 2.1]               +0.4 [-0.5, 1.3]        16877       5746
+
+C_leave_one_network_out
+--------------------------------------------------------------------------------------------------------------
+            set                 ranking  reference   lead  loo_min  loo_max  jack_se  jack_lo  jack_hi  pairs_favoring  n_pairs
+      N5k run 2 EWAE k=5, dish per-gram      fwIoU 2.9715   2.8770   3.0944   0.1886   2.6017   3.3412              28       28
+      N5k run 2          EWAE k=5, SR28      fwIoU 2.3084   2.1200   2.5303   0.3709   1.5814   3.0355              27       28
+  N5k new folds          EWAE k=5, SR28      fwIoU 1.8981   1.5600   2.0959   0.4397   1.0364   2.7599              24       28
+  N5k new folds          EWAE k=5, SR28 AbsAreaErr 1.9091   1.5240   2.2655   0.6419   0.6510   3.1673              23       28
+  N5k new folds  estimator's own change      fwIoU 3.7995   3.4006   4.0251   0.6380   2.5490   5.0499              28       28
+             NV EWAE k=5, dish per-gram      fwIoU 0.9017   0.3654   1.4322   0.9796  -1.0182   2.8217              14       28
+
+D_tables_outside_USDA
+--------------------------------------------------------------------------------------------------------------
+            set                           table  rank_corr_with_SR28  EWAE_k5   fwIoU   lead      lo     hi
+      N5k run 2                            SR28               1.0000  41.9568 44.2652 2.3084  0.8701 3.8488
+      N5k run 2   original (assistant-assigned)               0.9899  42.0967 44.2652 2.1685  0.6623 3.6963
+      N5k run 2       language model 1 (Claude)               0.9729  42.1409 44.2652 2.1243  0.7516 3.6528
+      N5k run 2 language model (gemini-3.1-pro)               0.9782  41.8899 44.2652 2.3753  0.9432 3.9143
+      N5k run 2          language model (gpt-6)               0.9736  41.9568 44.2652 2.3084  0.8607 3.8533
+  N5k new folds                            SR28               1.0000  42.4199 44.3180 1.8981  0.3465 3.4446
+  N5k new folds   original (assistant-assigned)               0.9899  42.2857 44.3180 2.0323  0.4287 3.5936
+  N5k new folds       language model 1 (Claude)               0.9729  42.4067 44.3180 1.9113  0.3861 3.4263
+  N5k new folds language model (gemini-3.1-pro)               0.9782  41.9558 44.3180 2.3622  0.8760 3.9384
+  N5k new folds          language model (gpt-6)               0.9736  42.0915 44.3180 2.2265  0.7311 3.7537
+             NV                            SR28               1.0000  44.3742 44.9410 0.5668 -0.9484 2.1013
+             NV   original (assistant-assigned)               0.9348  44.1993 44.9410 0.7417 -0.5383 2.0379
+             NV       language model 1 (Claude)               0.9706  44.4253 44.9410 0.5157 -0.8465 1.9017
+             NV language model (gemini-3.1-pro)               0.9458  44.2283 44.9410 0.7127 -0.6213 2.0915
+             NV          language model (gpt-6)               0.9610  44.4960 44.9410 0.4450 -0.9349 1.8655
+
+F_band_agreement
+--------------------------------------------------------------------------------------------------------------
+                            table  classes  same_band_pct  kappa  kappa_linear  off_by_two_or_more  rank_corr
+    original (assistant-assigned)      103        87.3786 0.8422        0.9218                   0     0.9877
+        language model 1 (Claude)      103        89.3204 0.8665        0.9279                   1     0.9801
+  language model (gemini-3.1-pro)      103        85.4369 0.8179        0.9089                   0     0.9841
+           language model (gpt-6)      103        85.4369 0.8180        0.9036                   1     0.9787
+       language model 1, repeat 1      103        88.3495 0.8544        0.9216                   1     0.9805
+       language model 1, repeat 2      103        89.3204 0.8665        0.9279                   1     0.9800
+       language model 1, repeat 3      103        86.4078 0.8301        0.9093                   1     0.9772
+       language model 1, repeat 4      103        88.3495 0.8544        0.9216                   1     0.9795
+       language model 1, repeat 5      103        88.3495 0.8543        0.9218                   1     0.9799
+
+G_global_holm
+--------------------------------------------------------------------------------------------------------------
+                               criterion      p  holm_all  below_005
+            19 released coverage vs mIoU 0.0020    0.0400       True
+       23-24 MyFoodRepo coverage vs mIoU 0.0020    0.0400       True
+        30 Nutrition5k inversion (run 2) 0.0006    0.0132       True
+                 30 Nutrition5k coverage 0.6800    1.0000      False
+      32 current architectures inversion 0.0020    0.0400       True
+                32 SegFormer-B5 coverage 0.0020    0.0400       True
+                 32 Mask2Former coverage 0.0020    0.0400       True
+  32 label-free vs entropy, SegFormer-B5 0.1300    1.0000      False
+   32 label-free vs entropy, Mask2Former 0.6500    1.0000      False
+            34 53-mIoU network inversion 0.0020    0.0400       True
+             34 53-mIoU network coverage 0.2400    1.0000      False
+     35 MyFoodRepo Mask2Former inversion 0.0020    0.0400       True
+      35 MyFoodRepo Mask2Former coverage 0.0020    0.0400       True
+        37 NutritionVerse-Real inversion 0.2100    1.0000      False
+         37 NutritionVerse-Real coverage 0.9500    1.0000      False
+    44 MyFoodRepo SegFormer-B5 inversion 0.0020    0.0400       True
+     44 MyFoodRepo SegFormer-B5 coverage 0.0020    0.0400       True
+          49 FoodSeg103 models inversion 0.0002    0.0054       True
+           49 FoodSeg103 models coverage 0.0580    0.5220      False
+             57 D1 second seed inversion 0.0010    0.0210       True
+           57 D2 volume target inversion 0.0002    0.0054       True
+            57 D3 volume target coverage 0.1700    1.0000      False
+               66 C1 own change vs fwIoU 0.0002    0.0054       True
+                66 C2 SR28 EWAE vs fwIoU 0.0140    0.1400      False
+           66 C3 SR28 EWAE vs area error 0.0005    0.0115       True
+              68 P1 Swin-L EWAE vs fwIoU 0.0002    0.0054       True
+         68 P2 Swin-L EWAE vs food fwIoU 0.3612    1.0000      False
+
+H_vs_strongest_mask_only
+--------------------------------------------------------------------------------------------------------------
+            set     target                 ranking    rate  lead_fwIoU   fw_lo   fw_hi   strongest_mask_only  strongest_rate  lead_strongest      lo     hi
+      N5k run 2          W EWAE k=5, dish per-gram 41.2937      2.9715  1.3975  4.4707 unweighted area error         44.0491          2.7554  1.6351 3.9090
+      N5k run 2          W          EWAE k=5, SR28 41.9568      2.3084  0.7015  3.7955 unweighted area error         44.0491          2.0923  1.0094 3.2058
+  N5k new folds          W          EWAE k=5, SR28 42.4199      1.8981  0.3402  3.4354                 fwIoU         44.3180          1.8981  0.3402 3.4354
+  N5k new folds          W  estimator's own change 40.5185      3.7995  1.9786  5.3973                 fwIoU         44.3180          3.7995  1.9786 5.3973
+             NV          W EWAE k=5, dish per-gram 44.0393      0.9017 -0.4449  2.3054 unweighted area error         44.0578          0.0186 -1.2273 1.3314
+      N5k run 2 dish total EWAE k=5, dish per-gram 44.4727      0.0761 -1.4820  1.6754                 fwIoU         44.5488          0.0761 -1.4820 1.6754
+      N5k run 2          S          EWAE k=5, SR28 13.0254     16.0117 14.8245 17.1755 unweighted area error         19.5749          6.5495  5.5147 7.5733

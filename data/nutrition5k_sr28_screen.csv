@@ -1,0 +1,208 @@
+ingredient,n_dishes,kcal_nutrition5k,sr28_ndb,sr28_description,kcal_sr28,match,ratio,differs_as_served
+almonds,176,578.1,12061.0,"Nuts, almonds",579.0,reviewed,0.9984455958549223,False
+apple,238,52.0,9003.0,"Apples, raw, with skin",52.0,reviewed,1.0,False
+artichokes,40,47.0,11007.0,"Artichokes, (globe or french), raw",47.0,reviewed,1.0,False
+arugula,515,25.0,11959.0,"Arugula, raw",25.0,name,1.0,False
+asparagus,95,20.4,11011.0,"Asparagus, raw",20.0,name,1.02,False
+avocado,85,160.0,9037.0,"Avocados, raw, all commercial varieties",160.0,reviewed,1.0,False
+baby carrots,3,41.0,11124.0,"Carrots, raw",41.0,name,1.0,False
+bacon,268,541.0,43378.0,"Pork, cured, bacon, cooked, broiled, pan-fried or roasted, reduced sodium",541.0,reviewed,1.0,False
+bagels,28,250.0,18001.0,"Bagels, plain, enriched, with calcium propionate (includes onion, poppy, sesame)",264.0,reviewed,0.946969696969697,False
+banana,48,89.0,9040.0,"Bananas, raw",89.0,name,1.0,False
+banana with peel,2,55.60000000000001,9040.0,"Bananas, raw",89.0,reviewed,0.6247191011235956,False
+basil,153,24.0,2044.0,"Basil, fresh",23.0,name,1.0434782608695652,False
+bean(seed),30,140.0,16038.0,"Beans, navy, mature seeds, cooked, boiled, without salt",140.0,reviewed,1.0,False
+beef,215,250.0,23568.0,"Beef, ground, 85% lean meat / 15% fat, patty, cooked, broiled",250.0,reviewed,1.0,False
+beets,15,44.0,11080.0,"Beets, raw",43.0,name,1.0232558139534884,False
+bell peppers,297,40.0,11821.0,"Peppers, sweet, red, raw",31.0,reviewed,1.2903225806451613,True
+berries,268,56.99999999999999,9050.0,"Blueberries, raw",57.0,reviewed,0.9999999999999999,False
+biscuits,4,352.50000000000006,18016.0,"Biscuits, plain or buttermilk, prepared from recipe",353.0,reviewed,0.9985835694050993,False
+black beans,13,132.0,16015.0,"Beans, black, mature seeds, cooked, boiled, without salt",132.0,reviewed,1.0,False
+blackberries,57,42.99999999999999,9042.0,"Blackberries, raw",43.0,name,0.9999999999999999,False
+blue cheese,9,352.99999999999994,1004.0,"Cheese, blue",353.0,name,0.9999999999999999,False
+blueberries,174,57.2,9050.0,"Blueberries, raw",57.0,name,1.0035087719298246,False
+bok choy,228,13.0,11116.0,"Cabbage, chinese (pak-choi), raw",13.0,reviewed,1.0,False
+bread,43,265.4,18069.0,"Bread, white, commercially prepared (includes soft bread crumbs)",266.0,reviewed,0.9977443609022556,False
+broccoli,526,35.0,11090.0,"Broccoli, raw",34.0,name,1.0294117647058822,False
+brown rice,230,111.0,20037.0,"Rice, brown, long-grain, cooked",123.0,reviewed,0.9024390243902439,False
+brown sugar,1,380.0,19334.0,"Sugars, brown",380.0,reviewed,1.0,False
+brownies,15,466.1,18154.0,"Cookies, brownies, prepared from recipe",466.0,reviewed,1.0002145922746781,False
+brussels sprouts,207,43.00000000000001,11098.0,"Brussels sprouts, raw",43.0,name,1.0000000000000002,False
+bulgur,38,342.00000000000006,20013.0,"Bulgur, cooked",83.0,reviewed,4.120481927710844,True
+butter,45,717.0,1001.0,"Butter, salted",717.0,name,1.0,False
+buttermilk,8,40.2,1088.0,"Milk, buttermilk, fluid, cultured, lowfat",40.0,reviewed,1.0050000000000001,False
+cabbage,77,21.000000000000004,11109.0,"Cabbage, raw",25.0,name,0.8400000000000002,False
+caesar dressing,53,44.1,43015.0,"Salad dressing, caesar dressing, regular",542.0,reviewed,0.08136531365313654,True
+caesar salad,188,44.0,,no SR28 counterpart,,reviewed,,False
+cantaloupe,212,34.0,9181.0,"Melons, cantaloupe, raw",34.0,name,1.0,False
+carrot,510,41.0,11124.0,"Carrots, raw",41.0,name,1.0,False
+cauliflower,331,25.0,11135.0,"Cauliflower, raw",25.0,name,1.0,False
+celery,32,16.0,11143.0,"Celery, raw",16.0,name,1.0,False
+celery root,16,42.00000000000001,11141.0,"Celeriac, raw",42.0,reviewed,1.0000000000000002,False
+cereal,3,376.0,8142.0,"Cereals, WHEATENA, dry",357.0,name,1.0532212885154062,False
+chard,233,19.0,11147.0,"Chard, swiss, raw",19.0,name,1.0,False
+chayote squash,18,24.000000000000004,11150.0,"Chayote, fruit, cooked, boiled, drained, without salt",24.0,reviewed,1.0000000000000002,False
+cheese,87,402.00000000000006,1009.0,"Cheese, cheddar",404.0,reviewed,0.9950495049504952,False
+cheese pizza,277,265.9,21224.0,"Pizza, cheese topping, regular crust, frozen, cooked",268.0,reviewed,0.9921641791044775,False
+cherry tomatoes,501,18.000000000000004,11529.0,"Tomatoes, red, ripe, raw, year round average",18.0,reviewed,1.0000000000000002,False
+chia seeds,29,486.00000000000006,12006.0,"Seeds, chia seeds, dried",486.0,reviewed,1.0000000000000002,False
+chicken,394,165.0,5064.0,"Chicken, broilers or fryers, breast, meat only, cooked, roasted",165.0,reviewed,1.0,False
+chicken apple sausage,54,160.0,,no SR28 counterpart,,reviewed,,False
+chicken breast,53,165.2,5064.0,"Chicken, broilers or fryers, breast, meat only, cooked, roasted",165.0,reviewed,1.0012121212121212,False
+chicken salad,6,227.0,,no SR28 counterpart,,reviewed,,False
+chicken thighs,100,177.2,5098.0,"Chicken, broilers or fryers, thigh, meat only, cooked, roasted",179.0,reviewed,0.9899441340782122,False
+chickpeas,44,164.0,16057.0,"Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",164.0,reviewed,1.0,False
+chilaquiles,7,195.0,,no SR28 counterpart,,reviewed,,False
+chili,126,40.0,11819.0,"Peppers, hot chili, red, raw",40.0,reviewed,1.0,False
+chive,156,30.0,11156.0,"Chives, raw",30.0,name,1.0,False
+cilantro,180,22.8,11165.0,"Coriander (cilantro) leaves, raw",23.0,name,0.991304347826087,False
+cod,2,84.7,15192.0,"Fish, cod, Pacific, cooked, dry heat (may have been previously frozen)",85.0,reviewed,0.9964705882352941,False
+cookies,9,492.0,18159.0,"Cookies, chocolate chip, commercially prepared, regular, higher fat, enriched",492.0,reviewed,1.0,False
+corn,87,96.0,11168.0,"Corn, sweet, yellow, cooked, boiled, drained, without salt",96.0,reviewed,1.0,False
+corn on the cob,132,106.1,11168.0,"Corn, sweet, yellow, cooked, boiled, drained, without salt",96.0,reviewed,1.1052083333333333,False
+cottage cheese,12,98.0,1012.0,"Cheese, cottage, creamed, large or small curd",98.0,reviewed,1.0,False
+country rice,49,152.04,,no SR28 counterpart,,reviewed,,False
+couscous,26,112.0,20029.0,"Couscous, cooked",112.0,reviewed,1.0,False
+cranberries,58,46.0,9078.0,"Cranberries, raw",46.0,name,1.0,False
+cream,82,336.30000000000007,1053.0,"Cream, fluid, heavy whipping",340.0,reviewed,0.9891176470588238,False
+cream cheese,24,350.0,1017.0,"Cheese, cream",350.0,name,1.0,False
+croutons,45,408.1,18242.0,"Croutons, plain",407.0,name,1.0027027027027027,False
+cucumbers,408,10.0,11206.0,"Cucumber, peeled, raw",12.0,reviewed,0.8333333333333334,False
+egg whites,187,52.0,1124.0,"Egg, white, raw, fresh",52.0,reviewed,1.0,False
+eggplant,95,24.8,11209.0,"Eggplant, raw",25.0,name,0.992,False
+eggs,47,155.5,1129.0,"Egg, whole, cooked, hard-boiled",155.0,reviewed,1.0032258064516129,False
+feta cheese,38,264.1,1019.0,"Cheese, feta",264.0,name,1.000378787878788,False
+figs,39,275.0,9089.0,"Figs, raw",74.0,reviewed,3.7162162162162162,True
+fish,241,90.0,15034.0,"Fish, haddock, cooked, dry heat",90.0,reviewed,1.0,False
+flour,8,364.1,20081.0,"Wheat flour, white, all-purpose, enriched, bleached",364.0,reviewed,1.0002747252747253,False
+fried rice,27,157.7,36602.0,"Restaurant, Chinese, fried rice, without meat",174.0,reviewed,0.9063218390804597,False
+frozen yogurt,4,163.3,19293.0,"Frozen yogurts, vanilla, soft-serve",159.0,reviewed,1.0270440251572328,False
+fruit salad,2,59.0,9104.0,"Fruit salad, (peach and pear and apricot and pineapple and cherry), canned, light syrup, solids and liquids",58.0,reviewed,1.0172413793103448,False
+garden salad,11,64.60000000000001,,no SR28 counterpart,,reviewed,,False
+garlic,981,149.0,11215.0,"Garlic, raw",149.0,name,1.0,False
+ginger,79,80.0,11216.0,"Ginger root, raw",80.0,name,1.0,False
+goat cheese,23,264.0,1159.0,"Cheese, goat, soft type",264.0,reviewed,1.0,False
+granola,48,469.30000000000007,8037.0,"Cereals ready-to-eat, granola, homemade",489.0,reviewed,0.9597137014314929,False
+grapefruit juice,3,38.9,9128.0,"Grapefruit juice, white, raw",39.0,name,0.9974358974358974,False
+grapes,132,69.0,9132.0,"Grapes, red or green (European type, such as Thompson seedless), raw",69.0,reviewed,1.0,False
+greek salad,5,113.0,,no SR28 counterpart,,reviewed,,False
+greek yogurt,28,59.0,1256.0,"Yogurt, Greek, plain, nonfat",59.0,reviewed,1.0,False
+green beans,161,31.0,11052.0,"Beans, snap, green, raw",31.0,name,1.0,False
+green onions,119,32.0,11291.0,"Onions, spring or scallions (includes tops and bulb), raw",32.0,reviewed,1.0,False
+grilled chicken,27,226.2,5009.0,"Chicken, broilers or fryers, meat and skin, cooked, roasted",239.0,reviewed,0.9464435146443514,False
+ground turkey,19,258.0,5666.0,"Ground turkey, 93% lean, 7% fat, pan-broiled crumbles",213.0,reviewed,1.2112676056338028,False
+ham,75,145.0,7029.0,"Ham, sliced, regular (approximately 11% fat)",163.0,reviewed,0.8895705521472392,False
+hash browns,29,326.0,11370.0,"Potatoes, hash brown, home-prepared",265.0,reviewed,1.230188679245283,False
+hominy,14,72.1,20030.0,"Hominy, canned, white",72.0,name,1.0013888888888889,False
+honeydew melons,79,36.00000000000001,9184.0,"Melons, honeydew, raw",36.0,name,1.0000000000000002,False
+ice cream cones,2,418.9,18271.0,"Ice cream cones, cake or wafer-type",417.0,reviewed,1.004556354916067,False
+jalapenos,228,29.000000000000004,11979.0,"Peppers, jalapeno, raw",29.0,name,1.0000000000000002,False
+jicama,29,38.00000000000001,11603.0,"Yambean (jicama), raw",38.0,name,1.0000000000000002,False
+kale,217,49.0,11233.0,"Kale, raw",49.0,name,1.0,False
+ketchup,16,112.0,11935.0,Catsup,101.0,reviewed,1.108910891089109,False
+kimchi,8,30.0,11118.0,"Cabbage, kimchi",15.0,reviewed,2.0,True
+kiwi,54,61.0,9148.0,"Kiwifruit, green, raw",61.0,reviewed,1.0,False
+lemon,57,29.000000000000004,9150.0,"Lemons, raw, without peel",29.0,reviewed,1.0000000000000002,False
+lemon juice,589,17.0,9152.0,"Lemon juice, raw",22.0,name,0.7727272727272727,False
+lentils,22,114.0,16070.0,"Lentils, mature seeds, cooked, boiled, without salt",116.0,reviewed,0.9827586206896551,False
+lettuce,161,15.0,11251.0,"Lettuce, cos or romaine, raw",17.0,name,0.8823529411764706,False
+lime,249,30.0,9159.0,"Limes, raw",30.0,name,1.0,False
+mandarin oranges,28,53.0,9218.0,"Tangerines, (mandarin oranges), raw",53.0,reviewed,1.0,False
+mangos,18,60.6,9176.0,"Mangos, raw",60.0,name,1.01,False
+mayonnaise,55,680.0,4025.0,"Salad dressing, mayonnaise, regular",680.0,reviewed,1.0,False
+milk,28,51.0,1080.0,"Milk, reduced fat, fluid, 2% milkfat, with added nonfat milk solids and vitamin A and vitamin D",51.0,reviewed,1.0,False
+millet,181,119.0,20032.0,"Millet, cooked",119.0,reviewed,1.0,False
+mixed greens,389,28.000000000000004,,no SR28 counterpart,,reviewed,,False
+mozzarella cheese,2,277.6,1028.0,"Cheese, mozzarella, part skim milk",254.0,reviewed,1.0929133858267717,False
+mushroom,220,22.0,11260.0,"Mushrooms, white, raw",22.0,reviewed,1.0,False
+mustard,392,61.3,2046.0,"Mustard, prepared, yellow",60.0,reviewed,1.0216666666666667,False
+mustard greens,112,27.0,11270.0,"Mustard greens, raw",27.0,name,1.0,False
+noodles,36,138.0,20310.0,"Noodles, egg, cooked, enriched, with added salt",138.0,reviewed,1.0,False
+nopales,29,15.999999999999998,11963.0,"Nopales, raw",16.0,name,0.9999999999999999,False
+nuts,60,606.9999999999999,12135.0,"Nuts, mixed nuts, dry roasted, with peanuts, without salt added",607.0,reviewed,0.9999999999999998,False
+oatmeal,68,68.0,8121.0,"Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt",71.0,reviewed,0.9577464788732394,False
+olive oil,1653,884.0,4053.0,"Oil, olive, salad or cooking",884.0,name,1.0,False
+olives,296,115.0,9193.0,"Olives, ripe, canned (small-extra large)",115.0,reviewed,1.0,False
+onions,711,40.0,11282.0,"Onions, raw",40.0,name,1.0,False
+orange,101,47.0,9200.0,"Oranges, raw, all commercial varieties",47.0,reviewed,1.0,False
+orange juice,34,47.0,9206.0,"Orange juice, raw",45.0,name,1.0444444444444445,False
+orange with peel,1,29.4,9200.0,"Oranges, raw, all commercial varieties",47.0,reviewed,0.625531914893617,False
+oregano,45,270.0,2027.0,"Spices, oregano, dried",265.0,name,1.0188679245283019,False
+parmesan cheese,115,430.7000000000001,1032.0,"Cheese, parmesan, grated",420.0,reviewed,1.0254761904761907,False
+parsley,512,37.1,11297.0,"Parsley, fresh",36.0,name,1.0305555555555557,False
+parsnips,6,75.0,11298.0,"Parsnips, raw",75.0,name,1.0,False
+pasta,27,131.6,20094.0,"Pasta, fresh-refrigerated, plain, cooked",131.0,reviewed,1.0045801526717557,False
+pasta salad,2,201.5,,no SR28 counterpart,,reviewed,,False
+pears,71,57.2,9252.0,"Pears, raw",57.0,name,1.0035087719298246,False
+pecans,36,690.0,12142.0,"Nuts, pecans",691.0,name,0.9985528219971056,False
+pepper,747,40.0,11821.0,"Peppers, sweet, red, raw",31.0,reviewed,1.2903225806451613,True
+pepperoni,2,493.6,7057.0,"Pepperoni, beef and pork, sliced",504.0,name,0.9793650793650794,False
+pepperoni pizza,56,282.0,22903.0,"Pizza, pepperoni topping, regular crust, frozen, cooked",274.0,reviewed,1.0291970802919708,False
+pesto,9,562.0,6626.0,"Sauce, pesto, ready-to-serve, refrigerated",418.0,reviewed,1.3444976076555024,True
+pickles,10,11.000000000000002,11937.0,"Pickles, cucumber, dill or kosher dill",12.0,reviewed,0.9166666666666669,False
+pilaf,7,159.20000000000002,32003.0,"Rice and vermicelli mix, rice pilaf flavor, prepared with 80% margarine",148.0,reviewed,1.0756756756756758,False
+pineapple,249,50.0,9266.0,"Pineapple, raw, all varieties",50.0,name,1.0,False
+pizza,91,266.0,21224.0,"Pizza, cheese topping, regular crust, frozen, cooked",268.0,reviewed,0.9925373134328358,False
+pork,170,238.00000000000003,10023.0,"Pork, fresh, loin, whole, separable lean and fat, cooked, roasted",248.0,reviewed,0.9596774193548389,False
+potato chips,48,536.0,19411.0,"Snacks, potato chips, plain, salted",532.0,reviewed,1.0075187969924813,False
+potatoes,121,77.0,11352.0,"Potatoes, flesh and skin, raw",77.0,reviewed,1.0,False
+pumpkin seeds,37,446.0,12163.0,"Seeds, pumpkin and squash seeds, whole, roasted, without salt",446.0,reviewed,1.0,False
+quinoa,137,120.0,20137.0,"Quinoa, cooked",120.0,reviewed,1.0,False
+radishes,121,16.0,11429.0,"Radishes, raw",16.0,name,1.0,False
+raisins,8,299.0,9298.0,"Raisins, seedless",299.0,name,1.0,False
+raspberries,71,53.0,9302.0,"Raspberries, raw",52.0,name,1.0192307692307692,False
+rice noodles,18,109.0,20134.0,"Rice noodles, cooked",108.0,reviewed,1.0092592592592593,False
+roast chicken,3,223.7,5009.0,"Chicken, broilers or fryers, meat and skin, cooked, roasted",239.0,reviewed,0.9359832635983263,False
+roasted potatoes,170,141.0,11361.0,"Potatoes, roasted, salt added in processing, frozen, unprepared",130.0,reviewed,1.0846153846153845,False
+rosemary,151,131.0,2063.0,"Rosemary, fresh",131.0,name,1.0,False
+salmon,129,178.0,15239.0,"Fish, salmon, coho, farmed, cooked, dry heat",178.0,reviewed,1.0,False
+salsa,20,29.0,6164.0,"Sauce, salsa, ready-to-serve",29.0,reviewed,1.0,False
+salt,1430,0.0,2047.0,"Salt, table",0.0,reviewed,,False
+sandwiches,5,232.9,,no SR28 counterpart,,reviewed,,False
+sausage,163,344.6,7089.0,"Sausage, Italian, pork, cooked",344.0,reviewed,1.0017441860465117,False
+scrambled eggs,292,148.0,1132.0,"Egg, whole, cooked, scrambled",149.0,name,0.9932885906040269,False
+shallots,412,20.0,11677.0,"Shallots, raw",72.0,reviewed,0.2777777777777778,True
+shrimp,39,99.0,15151.0,"Crustaceans, shrimp, mixed species, cooked, moist heat (may have been previously frozen)",119.0,reviewed,0.8319327731092437,False
+snow peas,29,81.0,11300.0,"Peas, edible-podded, raw",42.0,reviewed,1.9285714285714286,True
+sour cream,53,198.0,1056.0,"Cream, sour, cultured",198.0,reviewed,1.0,False
+soy sauce,123,53.0,16123.0,Soy sauce made from soy and wheat (shoyu),53.0,reviewed,1.0,False
+spinach (cooked),152,23.0,11458.0,"Spinach, cooked, boiled, drained, without salt",23.0,reviewed,1.0,False
+spinach (raw),451,23.0,11457.0,"Spinach, raw",23.0,name,1.0,False
+squash,205,20.5,11642.0,"Squash, summer, all varieties, cooked, boiled, drained, without salt",20.0,reviewed,1.025,False
+steak,79,271.0,23227.0,"Beef, rib eye steak, boneless, lip off, separable lean and fat, trimmed to 0"" fat, all grades, cooked, grilled",271.0,reviewed,1.0,False
+strawberries,67,33.0,9316.0,"Strawberries, raw",32.0,name,1.03125,False
+succotash,2,99.0,11495.0,"Succotash, (corn and limas), raw",99.0,name,1.0,False
+sugar,50,388.0,19335.0,"Sugars, granulated",387.0,reviewed,1.0025839793281655,False
+sun dried tomatoes,23,258.0,11955.0,"Tomatoes, sun-dried",258.0,reviewed,1.0,False
+sunflower seeds,4,546.0,12536.0,"Seeds, sunflower seed kernels from shell, dry roasted, with salt added",546.0,reviewed,1.0,False
+sweet potato,222,76.0,11510.0,"Sweet potato, cooked, boiled, without skin",76.0,reviewed,1.0,False
+syrup,1,260.0,19353.0,"Syrups, maple",260.0,reviewed,1.0,False
+tatsoi,29,22.0,11274.0,"Mustard spinach, (tendergreen), raw",22.0,reviewed,1.0,False
+tempeh,3,192.9,16114.0,Tempeh,192.0,name,1.0046875,False
+thyme,305,101.0,2049.0,"Thyme, fresh",101.0,name,1.0,False
+toast,1,313.1,18065.0,"Bread, wheat, toasted",313.0,reviewed,1.0003194888178915,False
+tofu,136,73.0,16427.0,"Tofu, raw, regular, prepared with calcium sulfate",76.0,reviewed,0.9605263157894737,False
+tomatillo,35,32.0,11954.0,"Tomatillos, raw",32.0,name,1.0,False
+tomatoes,215,34.0,11529.0,"Tomatoes, red, ripe, raw, year round average",18.0,reviewed,1.8888888888888888,True
+tortilla,91,218.00000000000003,18363.0,"Tortillas, ready-to-bake or -fry, corn",218.0,reviewed,1.0000000000000002,False
+tortilla chips,6,464.2000000000001,25028.0,"Tortilla chips, yellow, plain, salted",497.0,name,0.9340040241448694,False
+tuna,19,130.0,15127.0,"Fish, tuna, fresh, yellowfin, raw",109.0,reviewed,1.1926605504587156,False
+tuna salad,5,187.00000000000003,,no SR28 counterpart,,reviewed,,False
+turkey bacon,36,379.7,7973.0,"Turkey bacon, microwaved",368.0,reviewed,1.0317934782608695,False
+turnips,19,21.7,11565.0,"Turnips, cooked, boiled, drained, without salt",22.0,reviewed,0.9863636363636363,False
+vegetable oil,8,886.4000000000001,4044.0,"Oil, soybean, salad or cooking",884.0,reviewed,1.002714932126697,False
+vinaigrette,86,465.5,4120.0,"Salad dressing, french dressing, commercial, regular",457.0,reviewed,1.0185995623632385,False
+vinegar,737,0.0,2053.0,"Vinegar, distilled",18.0,reviewed,0.0,True
+waffles,12,290.3,18367.0,"Waffles, plain, prepared from recipe",291.0,name,0.9975945017182131,False
+walnuts,88,653.3000000000001,12155.0,"Nuts, walnuts, english",654.0,reviewed,0.9989296636085628,False
+watermelon,110,30.0,9326.0,"Watermelon, raw",30.0,name,1.0,False
+wheat berry,306,91.0,,no SR28 counterpart,,reviewed,,False
+wheat bread,1,246.8,18064.0,"Bread, wheat",267.0,name,0.9243445692883896,False
+white beans,23,139.0,16050.0,"Beans, white, mature seeds, cooked, boiled, without salt",139.0,reviewed,1.0,False
+white rice,316,130.0,20045.0,"Rice, white, long-grain, regular, enriched, cooked",130.0,reviewed,1.0,False
+white wine,45,82.0,14106.0,"Alcoholic beverage, wine, table, white",82.0,reviewed,1.0,False
+wild rice,15,119.0,20089.0,"Wild rice, cooked",101.0,reviewed,1.1782178217821782,False
+wine,49,85.0,14096.0,"Alcoholic beverage, wine, table, red",85.0,reviewed,1.0,False
+yam,102,124.1,11601.0,"Yam, raw",118.0,name,1.0516949152542372,False
+yogurt,8,58.9,1116.0,"Yogurt, plain, whole milk, 8 grams protein per 8 ounce",61.0,reviewed,0.9655737704918033,False
+zucchini,132,15.0,11477.0,"Squash, summer, zucchini, includes skin, raw",17.0,name,0.8823529411764706,False

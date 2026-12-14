@@ -1,0 +1,44 @@
+class_id,class_name,chosen_ndb,chosen_description,issue_type,issue
+1,candy,19075,"Candies, CARAMELLO Candy Bar",generic,one candy brand; rule 3
+2,egg tart,18027,"Bread, egg",food,"egg bread, not an egg tart or custard"
+3,french fries,21238,"McDONALD'S, french fries",generic,one restaurant brand; rule 3: generic entry if one exists
+5,biscuit,18010,"Biscuits, plain or buttermilk, dry mix",form,dry mix; rule 1: as eaten
+6,popcorn,25026,"Popcorn, microwave, regular (butter) flavor, made with palm oil",generic,microwave butter-flavor popcorn; rules 3 and 5
+7,pudding,19206,"Puddings, vanilla, dry mix, regular",form,dry mix powder; rule 1: as eaten
+9,cheese butter,28265,"KEEBLER, Cheese & Peanut Butter Sandwich Crackers",food,"branded crackers, not cheese or butter"
+10,cake,18087,"Cake, angelfood, dry mix",form,dry cake mix; rule 1: as eaten
+11,wine,43154,"Alcoholic beverage, wine, cooking",generic,cooking wine; rule 1: as drunk
+12,milkshake,43078,"Beverage, milkshake mix, dry, not chocolate",form,dry mix powder; rule 1: as drunk
+13,coffee,14183,"Beverages, coffee, ready to drink, iced, mocha, milk based",generic,iced mocha milk drink; rule 3: most generic coffee
+15,milk,1109,"Milk, sheep, fluid",generic,sheep's milk; rule 3: most generic milk
+16,tea,14545,"Beverages, tea, herb, brewed, chamomile",generic,chamomile herbal tea; rule 3
+18,red beans,16032,"Beans, kidney, red, mature seeds, raw",form,raw dry seeds; rule 2: eaten cooked
+19,cashew,12588,"Nuts, cashew butter, plain, with salt added",generic,cashew butter (a spread); rule 1
+21,soy,16223,"Soymilk (All flavors), enhanced",food,"soymilk (a drink), not soybeans"
+22,walnut,12156,"Nuts, walnuts, glazed",generic,glazed walnuts; rule 3
+24,egg,1125,"Egg, yolk, raw, fresh",food,"egg yolk only, not the whole egg"
+27,apricot,9032,"Apricots, dried, sulfured, uncooked",form,dried apricot; check rule 1 (form usually eaten in dishes)
+30,strawberry,9140,"Guavas, strawberry, raw",food,"another fruit (guava), not strawberry"
+31,cherry,9001,"Acerola, (west indian cherry), raw",food,"another fruit (acerola), not cherry"
+32,blueberry,18275,"Muffins, blueberry, dry mix",food,"a muffin mix, not the fruit"
+33,raspberry,8677,"Cereals ready-to-eat, KELLOGG'S FROSTED MINI-WHEATS Touch of Fruit in the Middle, Raspberry",food,"a breakfast cereal, not the fruit"
+37,lemon,9152,"Lemon juice, raw",food,lemon juice; the class is the fruit as seen on the plate
+39,fig,9095,"Figs, dried, stewed",form,"dried, stewed figs; check rule 1"
+41,grape,11974,"Grape leaves, raw",food,"grape leaves, not the fruit"
+44,orange,9216,"Orange peel, raw",food,"orange peel, not the fruit flesh"
+46,steak,36607,"CRACKER BARREL, steak fries",food,"steak fries (potato), not beef steak"
+50,fried meat,21472,"Fast Foods, Fried Chicken, Wing, meat and skin and breading",generic,fast-food fried chicken wing with breading; rule 3
+54,fish,15008,"Fish, carp, raw",form,raw carp; rule 2: fish is eaten cooked; rule 4: representative
+56,shrimp,21059,"Fast foods, shrimp, breaded and fried",form,breaded fried fast-food shrimp; rules 3 and 5
+57,soup,6128,"Soup, chicken noodle, dry, mix",form,dry soup mix; rule 1: as eaten
+60,hamburg,21228,"McDONALD'S, Hamburger",generic,one restaurant brand; rule 3
+61,pizza,21294,"PIZZA HUT 14"" Cheese Pizza, Pan Crust",generic,one restaurant brand; rule 3
+62,hanamaki baozi,18134,"Cake, sponge, prepared from recipe",food,"sponge cake; if no steamed bun exists, choose the closest bread-type item, tick Unsure and explain"
+63,wonton dumplings,22952,"SWANSON, Chicken and Dumplings",food,"a branded chicken-and-dumplings dish; if nothing fits, choose the closest, tick Unsure and explain"
+64,pasta,20120,"Pasta, dry, enriched",form,dry uncooked pasta; rule 2: eaten cooked
+65,noodles,20113,"Noodles, chinese, chow mein",form,dry fried chow mein noodles; rule 1–2: as eaten
+70,potato,22971,Potato salad with egg,food,"potato salad with egg (a dish), not potato"
+90,snow peas,11305,"Peas, green, cooked, boiled, drained, without salt",food,"shelled green peas, not edible-podded peas"
+92,bean sprouts,11038,"Lima beans, immature seeds, frozen, fordhook, cooked, boiled, drained, without salt",food,"lima beans, not bean sprouts"
+96,French beans,16323,"Beans, french, mature seeds, cooked, boiled, with salt",food,"dry mature bean seeds, not green pods"
+102,salad,21083,"Fast foods, taco salad",food,taco salad (fast food dish); check rule 4 and 5

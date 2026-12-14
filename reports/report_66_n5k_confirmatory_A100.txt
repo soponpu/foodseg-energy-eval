@@ -1,0 +1,24 @@
+==============================================================================================================
+REPORT — 66_n5k_confirmatory_A100
+==============================================================================================================
+generated : 2026-10-29T15:00:11
+torch     : 2.11.0+cu130
+smp       : 0.6.0
+gpu       : NVIDIA A100-SXM4-80GB
+hand_commit: 0997586b5c177fa8f2c0a61eb7f958ab18605362
+config    : folds=5 epochs=30 batch=8 lr=0.0002 fold_seed=2027 train_seed=44 smoke=False
+models    : Unet_resnet18, Unet_resnet50, FPN_resnet34, DeepLabV3Plus_resnet50, PSPNet_resnet34, Linknet_resnet34, FPN_mobilenet_v2, DeepLabV3Plus_efficientnet-b3
+
+0. STATUS
+--------------------------------------------------------------------------------------------------------------
+  setup     OK · 1056 dishes with images, 1056 with depth · 40 categories · GPU NVIDIA A100-SXM4-80GB
+  data      OK · depth for 1056 dishes · 5 fold(s) · test sizes [212, 211, 211, 211, 211] · unmapped pixels 0
+  train     OK · 40 trained this run · 40 fold files on disk
+  assemble  OK · 1056 dishes × 8 models · 970 dishes with complete nutrition
+  analysis  ERROR FileNotFoundError: [Errno 2] No such file or directory: '<FOODSEG_DATA>/energy_density_table_sr28.csv'
+  [DEPTH UNIT] mm per depth unit used: [0.1, 1.0]; median camera-to-scene distance 358 mm
+  [DEPTH] height maps for 1056 of 1056 dishes; median food height 27.6 mm
+
+1. PRE-SPECIFIED VERDICTS
+--------------------------------------------------------------------------------------------------------------
+  {}

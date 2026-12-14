@@ -1,0 +1,111 @@
+====================================================================================================
+REPORT — 21_boundary_parameter_sweep_CPU
+====================================================================================================
+generated : 2026-11-05T20:17:27
+env       : {"timestamp": "2026-11-05T20:17:27", "python": "3.13.16", "numpy": "2.5.3", "pandas": "3.0.5", "cv2": "5.0.0", "cpu_count": 2}
+params    : BIoU d (frac of 724px diag) [0.005, 0.01, 0.02, 0.03, 0.05, 0.1, 0.2, 1.0] · BF theta [1, 2, 3, 5, 8, 12, 20] · wIoU tau [1, 2, 5, 10, 20, 50, 100, 1000000000.0]
+
+0. STATUS
+----------------------------------------------------------------------------------------------------
+  cache              old8: old8_crop 8 models 2135 images · zoo11: zoo11_cropfull 11 models 2135 images
+  boundary old8      OK · 0s · errors 0
+  boundary zoo11     OK · 0s · errors 0
+  gate               PASS
+
+1. GATE
+----------------------------------------------------------------------------------------------------
+                                     check    got  reference  diff   ok
+                    inversion mIoU (cache) 0.4273     0.4273  -0.0 True
+                   inversion fwIoU (cache) 0.3552     0.3552  -0.0 True
+                inversion NWAE k=5 (cache) 0.2610     0.2610  -0.0 True
+          old8: anchor BIoU d=100% vs mIoU 0.4273     0.4273  -0.0 True
+         old8: anchor wIoU tau=1e9 vs mIoU 0.4273     0.4273  -0.0 True
+   old8: IoU recomputed from masks vs mIoU 0.4273     0.4273  -0.0 True
+         zoo11: anchor BIoU d=100% vs mIoU 0.4029     0.4029  -0.0 True
+        zoo11: anchor wIoU tau=1e9 vs mIoU 0.4029     0.4029  -0.0 True
+  zoo11: IoU recomputed from masks vs mIoU 0.4029     0.4029  -0.0 True
+
+2. REFERENCE MEASURES (from cache)
+----------------------------------------------------------------------------------------------------
+  family  measure    inv  inv_lo  inv_hi  comparisons   cap10
+    old8     mIoU 0.4273  0.4191  0.4337        59780 21.3622
+    old8    fwIoU 0.3552  0.3477  0.3631        59780 26.2588
+    old8 NWAE k=3 0.2677  0.2593  0.2759        59779 32.9022
+    old8 NWAE k=5 0.2610  0.2523  0.2685        59780 29.9482
+   zoo11     mIoU 0.4029  0.3957  0.4093       117425 21.4585
+   zoo11    fwIoU 0.3393  0.3325  0.3465       117425 27.6319
+   zoo11 NWAE k=3 0.2618  0.2540  0.2697       117423 34.6804
+   zoo11 NWAE k=5 0.2470  0.2392  0.2544       117425 30.9457
+
+3. FULL SWEEP
+----------------------------------------------------------------------------------------------------
+  family measure      param  conventional    inv  comparisons   cap10  anchor
+    old8    BIoU     d=0.5%         False 0.4268        59780 20.6865   False
+    old8    BIoU       d=1%         False 0.4257        59780 20.8438   False
+    old8    BIoU       d=2%          True 0.4255        59780 21.0964   False
+    old8    BIoU       d=3%         False 0.4260        59780 21.0417   False
+    old8    BIoU       d=5%         False 0.4270        59780 21.0910   False
+    old8    BIoU      d=10%         False 0.4270        59780 21.2090   False
+    old8    BIoU      d=20%         False 0.4273        59780 21.3471   False
+    old8    BIoU     d=100%         False 0.4273        59780 21.3622    True
+    old8      BF  theta=1px         False 0.4298        59780 20.4174   False
+    old8      BF  theta=2px         False 0.4264        59780 20.5538   False
+    old8      BF  theta=3px          True 0.4244        59780 20.7702   False
+    old8      BF  theta=5px         False 0.4255        59780 20.7582   False
+    old8      BF  theta=8px         False 0.4270        59776 21.0340   False
+    old8      BF theta=12px         False 0.4291        59767 21.4518   False
+    old8      BF theta=20px         False 0.4316        59727 21.2832   False
+    old8    wIoU    tau=1px          True 0.4352        59780 20.2515   False
+    old8    wIoU    tau=2px         False 0.4326        59780 20.2730   False
+    old8    wIoU    tau=5px         False 0.4295        59780 20.5153   False
+    old8    wIoU   tau=10px         False 0.4289        59780 20.7340   False
+    old8    wIoU   tau=20px         False 0.4289        59780 20.8890   False
+    old8    wIoU   tau=50px         False 0.4286        59780 20.9170   False
+    old8    wIoU  tau=100px         False 0.4275        59780 21.0100   False
+    old8    wIoU    tau=inf         False 0.4273        59780 21.3622    True
+   zoo11    BIoU     d=0.5%         False 0.4123       117425 20.3704   False
+   zoo11    BIoU       d=1%         False 0.4100       117425 20.6717   False
+   zoo11    BIoU       d=2%          True 0.4078       117425 20.9143   False
+   zoo11    BIoU       d=3%         False 0.4070       117425 21.1350   False
+   zoo11    BIoU       d=5%         False 0.4056       117425 21.2678   False
+   zoo11    BIoU      d=10%         False 0.4038       117425 21.4272   False
+   zoo11    BIoU      d=20%         False 0.4029       117425 21.4552   False
+   zoo11    BIoU     d=100%         False 0.4029       117425 21.4585    True
+   zoo11      BF  theta=1px         False 0.4145       117425 20.4195   False
+   zoo11      BF  theta=2px         False 0.4122       117425 20.7351   False
+   zoo11      BF  theta=3px          True 0.4108       117425 20.7728   False
+   zoo11      BF  theta=5px         False 0.4092       117413 21.2077   False
+   zoo11      BF  theta=8px         False 0.4085       117385 21.1996   False
+   zoo11      BF theta=12px         False 0.4087       117250 21.3764   False
+   zoo11      BF theta=20px         False 0.4104       116917 21.4774   False
+   zoo11    wIoU    tau=1px          True 0.4148       117425 20.5865   False
+   zoo11    wIoU    tau=2px         False 0.4117       117425 20.7254   False
+   zoo11    wIoU    tau=5px         False 0.4091       117425 20.7618   False
+   zoo11    wIoU   tau=10px         False 0.4071       117425 20.8127   False
+   zoo11    wIoU   tau=20px         False 0.4057       117425 21.0231   False
+   zoo11    wIoU   tau=50px         False 0.4041       117425 21.1768   False
+   zoo11    wIoU  tau=100px         False 0.4038       117425 21.2474   False
+   zoo11    wIoU    tau=inf         False 0.4029       117425 21.4585    True
+
+4. BEST (oracle-tuned on the target) vs CONVENTIONAL SETTING
+----------------------------------------------------------------------------------------------------
+  family measure best_param  best_inv  best_lo  best_hi  best_cap10 best_cap_param conv_param  conv_inv  conv_cap10
+    old8    BIoU       d=2%    0.4255   0.4179   0.4315     21.3471          d=20%       d=2%    0.4255     21.0964
+    old8      BF  theta=3px    0.4244   0.4170   0.4309     21.4518     theta=12px  theta=3px    0.4244     20.7702
+    old8    wIoU  tau=100px    0.4275   0.4193   0.4343     21.0100      tau=100px    tau=1px    0.4352     20.2515
+   zoo11    BIoU      d=20%    0.4029   0.3957   0.4093     21.4552          d=20%       d=2%    0.4078     20.9143
+   zoo11      BF  theta=8px    0.4085   0.4016   0.4147     21.4774     theta=20px  theta=3px    0.4108     20.7728
+   zoo11    wIoU  tau=100px    0.4038   0.3966   0.4103     21.2474      tau=100px    tau=1px    0.4148     20.5865
+
+5. VERDICT (criteria written before the results; old8 is primary)
+----------------------------------------------------------------------------------------------------
+  [TUNING: CLOSES NO GAP] families ['old8', 'zoo11']
+    old8 BIoU: best         d=2% inv 0.4255 [0.4179,0.4315] · best cap10 21.35 (d=20%) | fwIoU 0.3552 / 26.26 | NWAE k=5 0.2610 / 29.95
+    old8 BF  : best    theta=3px inv 0.4244 [0.4170,0.4309] · best cap10 21.45 (theta=12px) | fwIoU 0.3552 / 26.26 | NWAE k=5 0.2610 / 29.95
+    old8 wIoU: best    tau=100px inv 0.4275 [0.4193,0.4343] · best cap10 21.01 (tau=100px) | fwIoU 0.3552 / 26.26 | NWAE k=5 0.2610 / 29.95
+    zoo11 BIoU: best        d=20% inv 0.4029 [0.3957,0.4093] · best cap10 21.46 (d=20%) | fwIoU 0.3393 / 27.63 | NWAE k=5 0.2470 / 30.95
+    zoo11 BF  : best    theta=8px inv 0.4085 [0.4016,0.4147] · best cap10 21.48 (theta=20px) | fwIoU 0.3393 / 27.63 | NWAE k=5 0.2470 / 30.95
+    zoo11 wIoU: best    tau=100px inv 0.4038 [0.3966,0.4103] · best cap10 21.25 (tau=100px) | fwIoU 0.3393 / 27.63 | NWAE k=5 0.2470 / 30.95
+
+6. NOTES
+----------------------------------------------------------------------------------------------------

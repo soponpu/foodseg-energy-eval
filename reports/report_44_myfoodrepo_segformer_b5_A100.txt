@@ -1,0 +1,55 @@
+==============================================================================================================
+REPORT — 44_myfoodrepo_segformer_b5_A100
+==============================================================================================================
+generated : 2026-10-22T02:30:33
+env       : {"timestamp": "2026-10-22T02:30:33", "python": "3.13.15", "torch": "2.11.0+cu130", "cuda": "13.0", "device": "cuda", "gpu": "NVIDIA A100-SXM4-80GB", "cpus": 12, "out_dir": "<FOODSEG_DATA>", "local_disk_free_GB": 207.4}
+config    : {"source": "kaggle_2.0", "src_subdir": "myfoodrepo", "kaggle_dataset": "awsaf49/food-recognition-2022-dataset", "train_tar": "public_training_set_release_2.1.tar.gz", "val_tar": "public_validation_set_2.1.tar.gz", "local_root": "<FOODSEG_WORK>/mfr", "cache_short_side": 1024, "holdout_n": 2000, "n_prep_procs": 8, "crop": 512, "scale_range": [0.5, 2.0], "seed": 42, "num_workers": 8, "eval_batch": 8, "tag": "segformer_b5_mfr", "checkpoint": "nvidia/segformer-b5-finetuned-ade-640-640", "iters": 80000, "batch_size": 8, "lr": 6e-05, "head_lr_mult": 10.0, "weight_decay": 0.01, "warmup": 1500, "ckpt_every": 2000, "amp_dtype": "bfloat16", "n_boot": 1000, "budget": 0.1, "project_dir": "<FOODSEG_DATA>", "smoke_test": false}
+  extract   OK · kaggle: archive found · unzipped archive.zip in 93s · train: 39962 images, 76491 annotations, 498 categories · val: 1000 images, 1830 annotations, 498 categories
+  cache     OK · 79s · ok 40962 · train 37962 · evaluation 3000
+  classes   OK · 498 classes · 0 with no training instance
+  gt        3000 evaluation masks (0 written now) in <FOODSEG_DATA>/ann_dir_mfr_eval
+  train     OK · 80000 iterations
+  analysis  OK · gate WEAK · M1 PASS · M2 PASS
+VERDICT   : {'gate': 'WEAK', 'M1': 'PASS', 'M2': 'PASS'}
+
+leaderboard
+--------------------------------------------------------------------------------------------------------------
+                   model  dataset mIoU (crop)  mIoU over classes with >= 20 eval images (descriptive)
+  0         fcn_resnet50              10.9308                                                 32.5864
+  1   deeplabv3_resnet50               7.1839                                                 27.5540
+  2         segformer_b0               5.9234                                                 23.3569
+  3        fcn_resnet101              11.7846                                                 34.1869
+  4  deeplabv3_resnet101               7.5814                                                 28.2540
+  5  deeplabv3_mobilenet               6.8346                                                 24.7443
+  6     lraspp_mobilenet               4.3485                                                 20.2885
+  7         segformer_b2              17.1097                                                 37.7923
+  8     segformer_b5_mfr              24.3918                                                 42.8195
+
+inversion_pairs_with_new
+--------------------------------------------------------------------------------------------------------------
+                                 scope            measure  inversion  comparisons
+  0                         all images               mIoU     0.3303        22326
+  1                         all images  mIoU (GT classes)     0.2837        22326
+  2                         all images              fwIoU     0.2743        22326
+  3                         all images      net food area     0.2382        22326
+  4                         all images           EWAE k=5     0.1277        22325
+  5   at most one food class, the same               mIoU     0.2229         1391
+  6   at most one food class, the same  mIoU (GT classes)     0.2229         1391
+  7   at most one food class, the same              fwIoU     0.2185         1391
+  8   at most one food class, the same      net food area     0.0000         1391
+  9   at most one food class, the same           EWAE k=5     0.0000         1391
+  10                          the rest               mIoU     0.3374        20935
+  11                          the rest  mIoU (GT classes)     0.2877        20935
+  12                          the rest              fwIoU     0.2781        20935
+  13                          the rest      net food area     0.2540        20935
+  14                          the rest           EWAE k=5     0.1362        20934
+
+triage_new
+--------------------------------------------------------------------------------------------------------------
+               ranking  coverage10
+  0               mIoU     23.4219
+  1  mIoU (GT classes)     25.8758
+  2              fwIoU     29.7691
+  3      net food area     30.7418
+  4           EWAE k=5     48.8695
+  5             oracle     51.4043

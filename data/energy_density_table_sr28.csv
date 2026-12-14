@@ -1,0 +1,104 @@
+class_id,class_name,kcal_per_100g,band_k2,band_k3,band_k5,nutrition5k_match,source
+1,candy,394,2,3,5,none,USDA SR28 NDB 19107
+2,egg tart,210,2,3,4,none,USDA SR28 NDB 18317
+3,french fries,312,2,3,5,none,USDA SR28 NDB 21138
+4,chocolate,535,2,3,5,none,USDA SR28 NDB 19120
+5,biscuit,467,2,3,5,none,USDA SR28 NDB 18155
+6,popcorn,387,2,3,5,none,USDA SR28 NDB 19034
+7,pudding,130,2,2,4,none,USDA SR28 NDB 19201
+8,ice cream,207,2,3,4,approximate,USDA SR28 NDB 19095
+9,cheese butter,404,2,3,5,approximate,USDA SR28 NDB 1009
+10,cake,391,2,3,5,none,USDA SR28 NDB 18141
+11,wine,85,2,2,3,exact,USDA SR28 NDB 14096
+12,milkshake,112,2,2,4,none,USDA SR28 NDB 1111
+13,coffee,1,1,1,1,none,USDA SR28 NDB 14209
+14,juice,45,1,2,2,none,USDA SR28 NDB 9206
+15,milk,61,1,2,3,exact,USDA SR28 NDB 1077
+16,tea,1,1,1,1,none,USDA SR28 NDB 14355
+17,almond,579,2,3,5,approximate,USDA SR28 NDB 12061
+18,red beans,128,2,2,4,none,USDA SR28 NDB 16002
+19,cashew,553,2,3,5,none,USDA SR28 NDB 12087
+20,dried cranberries,308,2,3,5,approximate,USDA SR28 NDB 9079
+21,soy,172,2,3,4,none,USDA SR28 NDB 16109
+22,walnut,654,2,3,5,approximate,USDA SR28 NDB 12155
+23,peanut,567,2,3,5,none,USDA SR28 NDB 16087
+24,egg,155,2,3,4,approximate,USDA SR28 NDB 1129
+25,apple,52,1,2,3,exact,USDA SR28 NDB 9003
+26,date,277,2,3,5,none,USDA SR28 NDB 9421
+27,apricot,48,1,2,3,none,USDA SR28 NDB 9021
+28,avocado,160,2,3,4,exact,USDA SR28 NDB 9037
+29,banana,89,2,2,3,exact,USDA SR28 NDB 9040
+30,strawberry,32,1,1,2,none,USDA SR28 NDB 9316
+31,cherry,63,1,2,3,none,USDA SR28 NDB 9070
+32,blueberry,57,1,2,3,none,USDA SR28 NDB 9050
+33,raspberry,52,1,2,3,none,USDA SR28 NDB 9302
+34,mango,60,1,2,3,none,USDA SR28 NDB 9176
+35,olives,115,2,2,4,exact,USDA SR28 NDB 9193
+36,peach,39,1,2,2,none,USDA SR28 NDB 9236
+37,lemon,29,1,1,1,exact,USDA SR28 NDB 9150
+38,pear,57,1,2,3,approximate,USDA SR28 NDB 9252
+39,fig,74,2,2,3,approximate,USDA SR28 NDB 9089
+40,pineapple,50,1,2,3,exact,USDA SR28 NDB 9266
+41,grape,69,2,2,3,none,USDA SR28 NDB 9132
+42,kiwi,61,1,2,3,exact,USDA SR28 NDB 9148
+43,melon,34,1,1,2,approximate,USDA SR28 NDB 9181
+44,orange,47,1,2,2,exact,USDA SR28 NDB 9200
+45,watermelon,30,1,1,1,exact,USDA SR28 NDB 9326
+46,steak,233,2,3,4,exact,USDA SR28 NDB 13362
+47,pork,238,2,3,5,exact,USDA SR28 NDB 10188
+48,chicken duck,223,2,3,4,approximate,USDA SR28 NDB 5112
+49,sausage,325,2,3,5,exact,USDA SR28 NDB 7064
+50,fried meat,238,2,3,5,none,USDA SR28 NDB 10179
+51,lamb,294,2,3,5,none,USDA SR28 NDB 17002
+52,sauce,101,2,2,3,none,USDA SR28 NDB 11935
+53,crab,83,2,2,3,none,USDA SR28 NDB 15140
+54,fish,206,2,3,4,exact,USDA SR28 NDB 15237
+55,shellfish,148,2,3,4,none,USDA SR28 NDB 15159
+56,shrimp,119,2,2,4,exact,USDA SR28 NDB 15151
+57,soup,33,1,1,2,none,USDA SR28 NDB 6024
+58,bread,266,2,3,5,exact,USDA SR28 NDB 18069
+59,corn,96,2,2,3,exact,USDA SR28 NDB 11168
+60,hamburg,263,2,3,5,approximate,USDA SR28 NDB 21108
+61,pizza,266,2,3,5,exact,USDA SR28 NDB 21299
+62,hanamaki baozi,310,2,3,5,none,USDA SR28 NDB 18342
+63,wonton dumplings,136,2,3,4,none,USDA SR28 NDB 32013
+64,pasta,158,2,3,4,exact,USDA SR28 NDB 20121
+65,noodles,138,2,3,4,exact,USDA SR28 NDB 20110
+66,rice,130,2,2,4,approximate,USDA SR28 NDB 20045
+67,pie,237,2,3,4,none,USDA SR28 NDB 18301
+68,tofu,78,2,2,3,exact,USDA SR28 NDB 16126
+69,eggplant,35,1,1,2,exact,USDA SR28 NDB 11210
+70,potato,86,2,2,3,approximate,USDA SR28 NDB 11367
+71,garlic,149,2,3,4,exact,USDA SR28 NDB 11215
+72,cauliflower,23,1,1,1,exact,USDA SR28 NDB 11136
+73,tomato,18,1,1,1,approximate,USDA SR28 NDB 11529
+74,kelp,43,1,2,2,none,USDA SR28 NDB 11445
+75,seaweed,35,1,1,2,none,USDA SR28 NDB 11446
+76,spring onion,32,1,1,2,none,USDA SR28 NDB 11291
+77,rape,12,1,1,1,none,USDA SR28 NDB 11117
+78,ginger,80,2,2,3,exact,USDA SR28 NDB 11216
+79,okra,22,1,1,1,none,USDA SR28 NDB 11279
+80,lettuce,14,1,1,1,exact,USDA SR28 NDB 11252
+81,pumpkin,20,1,1,1,approximate,USDA SR28 NDB 11423
+82,cucumber,15,1,1,1,approximate,USDA SR28 NDB 11205
+83,white radish,14,1,1,1,none,USDA SR28 NDB 11637
+84,carrot,35,1,1,2,exact,USDA SR28 NDB 11125
+85,asparagus,22,1,1,1,exact,USDA SR28 NDB 11012
+86,bamboo shoots,12,1,1,1,none,USDA SR28 NDB 11027
+87,broccoli,35,1,1,2,exact,USDA SR28 NDB 11091
+88,celery stick,16,1,1,1,approximate,USDA SR28 NDB 11143
+89,cilantro mint,23,1,1,1,approximate,USDA SR28 NDB 11165
+90,snow peas,42,1,2,2,exact,USDA SR28 NDB 11300
+91,cabbage,23,1,1,1,exact,USDA SR28 NDB 11110
+92,bean sprouts,30,1,1,1,none,USDA SR28 NDB 11043
+93,onion,40,1,2,2,approximate,USDA SR28 NDB 11282
+94,pepper,20,1,1,1,exact,USDA SR28 NDB 11333
+95,green beans,35,1,1,2,exact,USDA SR28 NDB 11053
+96,French beans,35,1,1,2,none,USDA SR28 NDB 11053
+97,king oyster mushroom,33,1,1,2,none,USDA SR28 NDB 11987
+98,shiitake,34,1,1,2,none,USDA SR28 NDB 11238
+99,enoki mushroom,37,1,2,2,none,USDA SR28 NDB 11950
+100,oyster mushroom,33,1,1,2,none,USDA SR28 NDB 11987
+101,white button mushroom,22,1,1,1,none,USDA SR28 NDB 11260
+102,salad,14,1,1,1,approximate,USDA SR28 NDB 11252
+103,other ingredients,66,2,2,3,none,median of the 102 SR28 values (no single food)

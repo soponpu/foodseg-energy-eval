@@ -1,0 +1,499 @@
+label,category_id,name,name_readable,kcal_per_100g,is_drink,band_k2,band_k3,band_k5,kcal_ai,sr28_ndb_number,sr28_description,match_quality,source
+1,50,beetroot-steamed-without-addition-of-salt,"Beetroot, steamed, without addition of salt",44.0,False,1,1,1,44,11081,"Beets, cooked, boiled, drained",exact,USDA SR28 NDB 11081
+2,143,carrot-steamed-without-addition-of-salt,"Carrot, steamed, without addition of salt",35.0,False,1,1,1,35,11125,"Carrots, cooked, boiled, drained, without salt",exact,USDA SR28 NDB 11125
+3,158,mushroom-average-stewed-without-addition-of-fat-without-addition-of-salt,"Mushroom, (average), stewed, without addition of fat, without addition of salt",28.0,False,1,1,1,28,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+4,198,savoy-cabbage-steamed-without-addition-of-salt,"Savoy cabbage, steamed, without addition of salt",27.0,False,1,1,1,27,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+5,232,zucchini-stewed-without-addition-of-fat-without-addition-of-salt,"Zucchini, stewed, without addition of fat, without addition of salt",17.0,False,1,1,1,17,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+6,236,vanille-cream-cooked-custard-creme-dessert,"Vanille cream, cooked, Custard, Crème dessert",120.0,False,1,2,2,120,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+7,259,shrimp-boiled,"Shrimp, boiled",99.0,False,1,2,2,99,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+8,281,spinach-steamed-without-addition-of-salt,"Spinach, steamed, without addition of salt",23.0,False,1,1,1,23,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+9,282,spinach-raw,"Spinach, raw",23.0,False,1,1,1,23,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+10,387,green-bean-steamed-without-addition-of-salt,"Green bean, steamed, without addition of salt",35.0,False,1,1,1,35,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+11,483,sweet-corn-canned,"Sweet corn, canned",81.0,False,1,1,2,81,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+12,578,watermelon-fresh,"Watermelon, fresh",30.0,False,1,1,1,30,09326,"Watermelon, raw",exact,USDA SR28 NDB 09326
+13,629,pizza-with-ham-with-mushrooms-baked,"Pizza, with ham, with mushrooms, baked",230.0,False,2,2,3,230,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+14,630,pizza-with-ham-baked,"Pizza, with ham, baked",282.0,False,2,3,4,240,21302,"Fast Food, Pizza Chain, 14"" pizza, pepperoni topping, regular crust",close,USDA SR28 NDB 21302
+15,633,pizza-with-vegetables-baked,"Pizza, with vegetables, baked",244.0,False,2,2,4,220,21304,"Fast Food, Pizza Chain, 14"" pizza, meat and vegetable topping, regular crust",close,USDA SR28 NDB 21304
+16,656,bell-pepper-red-stewed-without-addition-of-fat-without-addition-of-salt,"Bell pepper, red, stewed, without addition of fat, without addition of salt",28.0,False,1,1,1,28,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+17,727,applesauce-unsweetened-canned,"Applesauce, unsweetened, canned",42.0,False,1,1,1,42,09019,"Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity)",exact,USDA SR28 NDB 09019
+18,732,quiche-with-cheese-baked-with-puff-pastry,"Quiche, with cheese, baked, with puff pastry",300.0,False,2,3,4,300,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+19,733,quiche-with-spinach-baked-with-cake-dough,"Quiche, with spinach, baked, with cake dough",210.0,False,2,2,3,250,18317,"Pie, egg custard, commercially prepared",weak,USDA SR28 NDB 18317
+20,752,risotto-with-mushrooms-cooked,"Risotto, with mushrooms, cooked",140.0,False,1,2,3,140,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+21,780,potato-salad-with-mayonnaise-yogurt-dressing,"Potato salad, with mayonnaise yogurt dressing",143.0,False,1,2,3,150,11414,"Potato salad, home-prepared",close,USDA SR28 NDB 11414
+22,843,wienerli-swiss-sausage,Wienerli (Swiss sausage),270.0,False,2,3,4,270,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+23,870,curds-natural-with-at-most-10-fidm,"Curds, natural, with at most 10% fidm",75.0,False,1,1,2,75,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+24,922,tuna-in-oil-drained,"Tuna, in oil, drained",198.0,False,2,2,3,198,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+25,929,tomato-stewed-without-addition-of-fat-without-addition-of-salt,"Tomato, stewed, without addition of fat, without addition of salt",20.0,False,1,1,1,20,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+26,1004,sweet-potato,Sweet potato,90.0,False,1,2,2,86,11508,"Sweet potato, cooked, baked in skin, flesh, without salt",close,USDA SR28 NDB 11508
+27,1007,country-fries,Country fries,123.0,False,1,2,3,150,11410,"USDA Commodity, Potato wedges, frozen",close,USDA SR28 NDB 11410
+28,1009,potato-gnocchi,Potato-gnocchi,140.0,False,1,2,3,140,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+29,1010,potatoes-steamed,Potatoes steamed,86.0,False,1,1,2,80,11367,"Potatoes, boiled, cooked without skin, flesh, without salt",close,USDA SR28 NDB 11367
+30,1013,chips-french-fries,"Chips, french fries",312.0,False,2,3,4,312,21138,"Fast foods, potato, french fried in vegetable oil",exact,USDA SR28 NDB 21138
+31,1014,rosti,Rosti,160.0,False,1,2,3,160,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+32,1019,vegetable-mix-peas-and-carrots,"Vegetable mix, peas and carrots",50.0,False,1,1,2,50,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+33,1020,coleslaw-chopped-without-sauce,Coleslaw (chopped without sauce),25.0,False,1,1,1,25,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+34,1021,vegetables,Vegetables,65.0,False,1,1,2,30,11584,"Vegetables, mixed, frozen, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11584
+35,1022,mixed-vegetables,Mixed vegetables,65.0,False,1,1,2,40,11584,"Vegetables, mixed, frozen, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11584
+36,1024,ratatouille,Ratatouille,65.0,False,1,1,2,60,11584,"Vegetables, mixed, frozen, cooked, boiled, drained, without salt",weak,USDA SR28 NDB 11584
+37,1026,mixed-salad-chopped-without-sauce,Mixed salad (chopped without sauce),15.0,False,1,1,1,20,11253,"Lettuce, green leaf, raw",close,USDA SR28 NDB 11253
+38,1032,leaf-spinach,Leaf spinach,23.0,False,1,1,1,23,11458,"Spinach, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11458
+39,1033,witloof-chicory,Witloof chicory,17.0,False,1,1,1,17,11151,"Chicory, witloof, raw",exact,USDA SR28 NDB 11151
+40,1038,salad-rocket,"Salad, rocket",25.0,False,1,1,1,25,11959,"Arugula, raw",exact,USDA SR28 NDB 11959
+41,1040,salad-leaf-salad-green,"Salad, leaf / salad, green",15.0,False,1,1,1,15,11253,"Lettuce, green leaf, raw",exact,USDA SR28 NDB 11253
+42,1050,salad-lambs-ear,"Salad, lambs' ear",15.0,False,1,1,1,21,11253,"Lettuce, green leaf, raw",close,USDA SR28 NDB 11253
+43,1054,artichoke,Artichoke,47.0,False,1,1,2,47,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+44,1055,eggplant,Eggplant,35.0,False,1,1,1,25,11210,"Eggplant, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11210
+45,1056,avocado,Avocado,160.0,False,1,2,3,160,09037,"Avocados, raw, all commercial varieties",exact,USDA SR28 NDB 09037
+46,1058,french-beans,French beans,35.0,False,1,1,1,31,11053,"Beans, snap, green, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11053
+47,1060,cucumber-pickled,"Cucumber, pickled ",12.0,False,1,1,1,12,11937,"Pickles, cucumber, dill or kosher dill",exact,USDA SR28 NDB 11937
+48,1061,cucumber,Cucumber,15.0,False,1,1,1,15,11205,"Cucumber, with peel, raw",exact,USDA SR28 NDB 11205
+49,1062,capers,Capers,23.0,False,1,1,1,23,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+50,1065,pumpkin,Pumpkin,20.0,False,1,1,1,26,11423,"Pumpkin, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11423
+51,1068,bell-pepper-red-raw,"Bell pepper, red, raw ",31.0,False,1,1,1,31,11821,"Peppers, sweet, red, raw",exact,USDA SR28 NDB 11821
+52,1069,tomato-raw,"Tomato, raw ",18.0,False,1,1,1,18,11529,"Tomatoes, red, ripe, raw, year round average",exact,USDA SR28 NDB 11529
+53,1070,zucchini,Zucchini,15.0,False,1,1,1,17,11478,"Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11478
+54,1074,red-radish,Red radish,16.0,False,1,1,1,16,11429,"Radishes, raw",exact,USDA SR28 NDB 11429
+55,1075,beetroot-raw,"Beetroot, raw",43.0,False,1,1,1,43,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+56,1076,white-radish,White radish,18.0,False,1,1,1,18,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+57,1078,carrot-raw,"Carrot, raw",41.0,False,1,1,1,41,11124,"Carrots, raw",exact,USDA SR28 NDB 11124
+58,1082,celeriac,Celeriac,42.0,False,1,1,1,42,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+59,1084,cauliflower,Cauliflower,23.0,False,1,1,1,25,11136,"Cauliflower, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11136
+60,1085,broccoli,Broccoli,35.0,False,1,1,1,34,11091,"Broccoli, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11091
+61,1086,chinese-cabbage,Chinese cabbage,14.0,False,1,1,1,13,11120,"Cabbage, chinese (pe-tsai), cooked, boiled, drained, without salt",close,USDA SR28 NDB 11120
+62,1089,kolhrabi,Kolhrabi,29.0,False,1,1,1,27,11242,"Kohlrabi, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11242
+63,1090,romanesco,Romanesco,32.0,False,1,1,1,31,11967,"Cauliflower, green, cooked, no salt added",close,USDA SR28 NDB 11967
+64,1091,brussel-sprouts,Brussel sprouts,36.0,False,1,1,1,43,11099,"Brussels sprouts, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11099
+65,1092,red-cabbage,Red cabbage,29.0,False,1,1,1,31,11113,"Cabbage, red, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11113
+66,1093,sauerkraut,Sauerkraut,19.0,False,1,1,1,19,11439,"Sauerkraut, canned, solids and liquids",exact,USDA SR28 NDB 11439
+67,1094,white-cabbage,White cabbage,25.0,False,1,1,1,25,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+68,1098,mushroom,Mushroom,28.0,False,1,1,1,22,11261,"Mushrooms, white, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11261
+69,1102,mushrooms,Mushrooms,28.0,False,1,1,1,22,11261,"Mushrooms, white, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11261
+70,1107,peas,Peas,81.0,False,1,1,2,81,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+71,1108,corn,Corn,96.0,False,1,2,2,86,11168,"Corn, sweet, yellow, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11168
+72,1111,spring-onion-scallion,Spring onion / scallion,32.0,False,1,1,1,32,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+73,1112,garlic,Garlic,149.0,False,1,2,3,149,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+74,1113,leek,Leek,31.0,False,1,1,1,61,11247,"Leeks, (bulb and lower leaf-portion), cooked, boiled, drained, without salt",close,USDA SR28 NDB 11247
+75,1115,pearl-onions,Pearl onions,40.0,False,1,1,1,40,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+76,1116,onion,Onion,44.0,False,1,1,1,40,11283,"Onions, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11283
+77,1119,fennel,Fennel,31.0,False,1,1,1,31,11957,"Fennel, bulb, raw",close,USDA SR28 NDB 11957
+78,1120,swiss-chard,Swiss chard,20.0,False,1,1,1,19,11148,"Chard, swiss, cooked, boiled, drained, without salt",close,USDA SR28 NDB 11148
+79,1121,mungbean-sprouts,Mungbean sprouts,30.0,False,1,1,1,30,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+80,1123,green-asparagus,Green asparagus,22.0,False,1,1,1,20,11012,"Asparagus, cooked, boiled, drained",close,USDA SR28 NDB 11012
+81,1124,white-asparagus,White asparagus,22.0,False,1,1,1,20,11012,"Asparagus, cooked, boiled, drained",close,USDA SR28 NDB 11012
+82,1125,shoots,Shoots,30.0,False,1,1,1,30,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+83,1126,alfa-sprouts,Alfa sprouts,23.0,False,1,1,1,23,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+84,1130,celery,Celery,16.0,False,1,1,1,16,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+85,1134,bean-seeds,bean seeds,120.0,False,1,2,2,120,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+86,1138,beans-kidney,"Beans, kidney",127.0,False,1,2,3,127,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+87,1141,beans-white,"Beans, white",139.0,False,1,2,3,139,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+88,1143,chickpeas,Chickpeas,164.0,False,2,2,3,164,16057,"Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",exact,USDA SR28 NDB 16057
+89,1144,lentils,Lentils,116.0,False,1,2,2,116,16070,"Lentils, mature seeds, cooked, boiled, without salt",exact,USDA SR28 NDB 16070
+90,1150,pineapple,Pineapple,50.0,False,1,1,2,50,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+91,1151,apple,Apple,52.0,False,1,1,2,52,09003,"Apples, raw, with skin",exact,USDA SR28 NDB 09003
+92,1152,pomegranate,Pomegranate,83.0,False,1,1,2,83,09286,"Pomegranates, raw",exact,USDA SR28 NDB 09286
+93,1153,apricots,Apricots,48.0,False,1,1,2,48,09021,"Apricots, raw",exact,USDA SR28 NDB 09021
+94,1154,banana,Banana,89.0,False,1,2,2,89,09040,"Bananas, raw",exact,USDA SR28 NDB 09040
+95,1156,berries,Berries,32.0,False,1,1,1,50,09316,"Strawberries, raw",close,USDA SR28 NDB 09316
+96,1157,pear,Pear,57.0,False,1,1,2,57,09252,"Pears, raw",exact,USDA SR28 NDB 09252
+97,1158,blackberry,Blackberry,43.0,False,1,1,1,43,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+98,1162,dates,Dates,282.0,False,2,3,4,282,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+99,1163,strawberries,Strawberries,32.0,False,1,1,1,32,09316,"Strawberries, raw",exact,USDA SR28 NDB 09316
+100,1164,figs,Figs,74.0,False,1,1,2,74,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+101,1166,fruit-salad,Fruit salad,50.0,False,1,1,2,55,09103,"Fruit salad, (peach and pear and apricot and pineapple and cherry), canned, juice pack, solids and liquids",close,USDA SR28 NDB 09103
+102,1167,grapefruit-pomelo,"Grapefruit, pomelo",32.0,False,1,1,1,42,09111,"Grapefruit, raw, pink and red and white, all areas",exact,USDA SR28 NDB 09111
+103,1169,blueberries,Blueberries,57.0,False,1,1,2,57,09050,"Blueberries, raw",exact,USDA SR28 NDB 09050
+104,1170,raspberries,Raspberries,52.0,False,1,1,2,52,09302,"Raspberries, raw",exact,USDA SR28 NDB 09302
+105,1174,kaki,Kaki,70.0,False,1,1,2,70,09263,"Persimmons, japanese, raw",exact,USDA SR28 NDB 09263
+106,1175,cherries,Cherries,63.0,False,1,1,2,63,09070,"Cherries, sweet, raw",exact,USDA SR28 NDB 09070
+107,1176,kiwi,Kiwi,61.0,False,1,1,2,61,09148,"Kiwifruit, green, raw",exact,USDA SR28 NDB 09148
+108,1180,mandarine,Mandarine,53.0,False,1,1,2,53,09218,"Tangerines, (mandarin oranges), raw",exact,USDA SR28 NDB 09218
+109,1181,mango,Mango,60.0,False,1,1,2,60,09176,"Mangos, raw",exact,USDA SR28 NDB 09176
+110,1184,sugar-melon,Sugar Melon,34.0,False,1,1,1,34,09181,"Melons, cantaloupe, raw",close,USDA SR28 NDB 09181
+111,1186,nectarine,Nectarine,44.0,False,1,1,1,44,09191,"Nectarines, raw",exact,USDA SR28 NDB 09191
+112,1187,orange,Orange,47.0,False,1,1,2,47,09200,"Oranges, raw, all commercial varieties",exact,USDA SR28 NDB 09200
+113,1190,peach,Peach,39.0,False,1,1,1,39,09236,"Peaches, yellow, raw",exact,USDA SR28 NDB 09236
+114,1191,plums,Plums,46.0,False,1,1,2,46,09279,"Plums, raw",exact,USDA SR28 NDB 09279
+115,1198,grapes,Grapes,69.0,False,1,1,2,69,09132,"Grapes, red or green (European type, such as Thompson seedless), raw",exact,USDA SR28 NDB 09132
+116,1199,dried-raisins,Dried raisins,299.0,False,2,3,4,299,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+117,1200,lemon,Lemon,29.0,False,1,1,1,29,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+118,1201,damson-plum,Damson plum,46.0,False,1,1,2,46,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+119,1203,peanut-butter,Peanut butter,588.0,False,2,3,5,588,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+120,1204,chestnuts,Chestnuts,200.0,False,2,2,3,200,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+121,1205,seeds,Seeds,560.0,False,2,3,5,560,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+122,1206,pumpkin-seeds,Pumpkin seeds,559.0,False,2,3,5,559,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+123,1207,pine-nuts,Pine nuts,673.0,False,2,3,5,673,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+124,1208,sunflower-seeds,Sunflower seeds,584.0,False,2,3,5,584,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+125,1209,mixed-seeds,Mixed seeds,560.0,False,2,3,5,560,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+126,1210,almonds,Almonds,579.0,False,2,3,5,579,12061,"Nuts, almonds",exact,USDA SR28 NDB 12061
+127,1211,nuts,Nuts,607.0,False,2,3,5,607,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+128,1212,walnut,Walnut,654.0,False,2,3,5,654,12155,"Nuts, walnuts, english",exact,USDA SR28 NDB 12155
+129,1213,cashew-nut,Cashew nut,553.0,False,2,3,5,553,12087,"Nuts, cashew nuts, raw",exact,USDA SR28 NDB 12087
+130,1214,peanut,Peanut,587.0,False,2,3,5,567,16390,"Peanuts, all types, dry-roasted, without salt",close,USDA SR28 NDB 16390
+131,1215,hazelnut,Hazelnut,628.0,False,2,3,5,628,12120,"Nuts, hazelnuts or filberts",exact,USDA SR28 NDB 12120
+132,1216,coconut,Coconut,354.0,False,2,3,5,354,12104,"Nuts, coconut meat, raw",exact,USDA SR28 NDB 12104
+133,1218,brazil-nut,Brazil nut,659.0,False,2,3,5,659,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+134,1219,pecan-nut,Pecan nut,691.0,False,2,3,5,691,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+135,1220,mixed-nuts,Mixed nuts,607.0,False,2,3,5,607,12135,"Nuts, mixed nuts, dry roasted, with peanuts, without salt added",close,USDA SR28 NDB 12135
+136,1221,pistachio,Pistachio,560.0,False,2,3,5,560,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+137,1222,linseeds,Linseeds,534.0,False,2,3,5,534,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+138,1223,sesame-seeds,Sesame seeds,573.0,False,2,3,5,573,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+139,1228,green-olives,Green olives,145.0,False,1,2,3,145,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+140,1229,black-olives,Black olives,115.0,False,1,2,2,115,09193,"Olives, ripe, canned (small-extra large)",exact,USDA SR28 NDB 09193
+141,1237,milk,Milk,61.0,True,1,1,2,64,01077,"Milk, whole, 3.25% milkfat, with added vitamin D",close,USDA SR28 NDB 01077
+142,1249,kefir-drink,Kefir drink,41.0,True,1,1,1,60,01289,"Kefir, lowfat, plain, LIFEWAY",close,USDA SR28 NDB 01289
+143,1253,coconut-milk,Coconut milk,197.0,True,2,2,3,230,12118,"Nuts, coconut milk, canned (liquid expressed from grated meat and water)",close,USDA SR28 NDB 12118
+144,1256,soya-drink-soy-milk,Soya drink (soy milk),40.0,True,1,1,1,40,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+145,1257,soya-yaourt-yahourt-yogourt-ou-yoghourt,"Soya Yaourt, yahourt, yogourt ou yoghourt",60.0,False,1,1,2,60,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+146,1264,cottage-cheese,Cottage cheese,98.0,False,1,2,2,98,01012,"Cheese, cottage, creamed, large or small curd",exact,USDA SR28 NDB 01012
+147,1266,curd,Curd,75.0,False,1,1,2,75,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+148,1280,blue-mould-cheese,Blue mould cheese,353.0,False,2,3,5,353,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+149,1282,brie,Brie,334.0,False,2,3,4,334,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+150,1290,cheddar,Cheddar,403.0,False,2,3,5,403,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+151,1293,emmental-cheese,Emmental cheese,380.0,False,2,3,5,380,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+152,1294,feta,Feta,264.0,False,2,2,4,264,01019,"Cheese, feta",exact,USDA SR28 NDB 01019
+153,1295,fondue,Fondue,174.0,False,2,2,3,230,06930,"Sauce, cheese, ready-to-serve",weak,USDA SR28 NDB 06930
+154,1300,fresh-cheese,Fresh cheese,350.0,False,2,3,5,200,01017,"Cheese, cream",close,USDA SR28 NDB 01017
+155,1307,gruyere,Gruyère,413.0,False,2,3,5,413,01023,"Cheese, gruyere",exact,USDA SR28 NDB 01023
+156,1308,semi-hard-cheese,Semi-hard cheese,356.0,False,2,3,5,360,01022,"Cheese, gouda",close,USDA SR28 NDB 01022
+157,1309,halloumi,Halloumi,321.0,False,2,3,4,321,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+158,1310,hard-cheese,Hard cheese,393.0,False,2,3,5,400,01040,"Cheese, swiss",close,USDA SR28 NDB 01040
+159,1311,cheese,Cheese,404.0,False,2,3,5,380,01009,"Cheese, cheddar",close,USDA SR28 NDB 01009
+160,1321,mozzarella,Mozzarella,300.0,False,2,3,4,280,01026,"Cheese, mozzarella, whole milk",exact,USDA SR28 NDB 01026
+161,1323,parmesan,Parmesan,392.0,False,2,3,5,431,01033,"Cheese, parmesan, hard",exact,USDA SR28 NDB 01033
+162,1325,philadelphia,Philadelphia,253.0,False,2,2,4,253,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+163,1327,cheese-for-raclette,Cheese for raclette,340.0,False,2,3,5,357,01041,"Cheese, tilsit",close,USDA SR28 NDB 01041
+164,1328,cream-cheese,Cream cheese,342.0,False,2,3,5,342,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+165,1337,processed-cheese,Processed cheese,300.0,False,2,3,4,300,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+166,1346,tete-de-moine,Tête de Moine,400.0,False,2,3,5,400,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+167,1348,tomme,Tomme,300.0,False,2,3,4,300,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+168,1352,soft-cheese,Soft cheese,334.0,False,2,3,4,320,01006,"Cheese, brie",close,USDA SR28 NDB 01006
+169,1366,mousse,Mousse,225.0,False,2,2,3,225,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+170,1367,panna-cotta,Panna cotta,230.0,False,2,2,3,230,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+171,1371,tiramisu,Tiramisu,321.0,False,2,3,4,283,18147,Cheesecake commercially prepared,weak,USDA SR28 NDB 18147
+172,1376,cream,Cream,250.0,False,2,2,4,250,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+173,1383,sour-cream,Sour cream,193.0,False,2,2,3,193,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+174,1384,thickened-cream-35,Thickened cream (> 35%),340.0,False,2,3,5,340,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+175,1402,dairy-ice-cream,Dairy ice cream,207.0,False,2,2,3,207,19095,"Ice creams, vanilla",exact,USDA SR28 NDB 19095
+176,1411,sorbet,Sorbet,130.0,False,1,2,3,130,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+177,1422,flakes-oat,"Flakes, oat",379.0,False,2,3,5,372,08120,"Cereals, oats, regular and quick, not fortified, dry",exact,USDA SR28 NDB 08120
+178,1453,rice-noodles-vermicelli,Rice noodles/vermicelli,108.0,False,1,2,2,109,20134,"Rice noodles, cooked",exact,USDA SR28 NDB 20134
+179,1454,bulgur,Bulgur,83.0,False,1,1,2,83,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+180,1455,couscous,Couscous,112.0,False,1,2,2,112,20029,"Couscous, cooked",exact,USDA SR28 NDB 20029
+181,1456,ebly,Ebly,120.0,False,1,2,2,120,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+182,1463,grits-polenta-maize-flour,"Grits, polenta, maize flour",65.0,False,1,1,2,85,08164,"Cereals, corn grits, yellow, regular and quick, enriched, cooked with water, without salt",close,USDA SR28 NDB 08164
+183,1467,quinoa,Quinoa,120.0,False,1,2,2,120,20137,"Quinoa, cooked",exact,USDA SR28 NDB 20137
+184,1468,rice,Rice,130.0,False,1,2,3,130,20045,"Rice, white, long-grain, regular, enriched, cooked",exact,USDA SR28 NDB 20045
+185,1469,rice-basmati,"Rice, Basmati",130.0,False,1,2,3,130,20045,"Rice, white, long-grain, regular, enriched, cooked",close,USDA SR28 NDB 20045
+186,1471,rice-jasmin,"Rice, Jasmin",130.0,False,1,2,3,130,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+187,1478,rice-whole-grain,"Rice, whole-grain",123.0,False,1,2,3,123,20037,"Rice, brown, long-grain, cooked",exact,USDA SR28 NDB 20037
+188,1479,rice-wild,"Rice, wild",101.0,False,1,2,2,101,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+189,1482,spaetzle,Spaetzle,138.0,False,1,2,3,150,20110,"Noodles, egg, enriched, cooked",close,USDA SR28 NDB 20110
+190,1483,pasta,Pasta,158.0,False,1,2,3,158,20121,"Pasta, cooked, enriched, without added salt",exact,USDA SR28 NDB 20121
+191,1487,pasta-hornli,"Pasta, Hörnli",158.0,False,1,2,3,158,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+192,1488,pasta-in-butterfly-form-farfalle,"Pasta in butterfly form, farfalle",158.0,False,1,2,3,158,20121,"Pasta, cooked, enriched, without added salt",exact,USDA SR28 NDB 20121
+193,1490,pasta-linguini-parpadelle-tagliatelle,"Pasta, linguini, parpadelle, Tagliatelle",158.0,False,1,2,3,158,20121,"Pasta, cooked, enriched, without added salt",exact,USDA SR28 NDB 20121
+194,1492,pasta-in-conch-form,Pasta in conch form,158.0,False,1,2,3,158,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+195,1494,pasta-noodles,"Pasta, noodles",138.0,False,1,2,3,158,20110,"Noodles, egg, enriched, cooked",close,USDA SR28 NDB 20110
+196,1496,pasta-penne,"Pasta, penne",158.0,False,1,2,3,158,20121,"Pasta, cooked, enriched, without added salt",exact,USDA SR28 NDB 20121
+197,1500,pasta-ravioli-stuffing,"Pasta, ravioli, stuffing",154.0,False,1,2,3,200,36055,"Restaurant, Italian, cheese ravioli with marinara sauce",weak,USDA SR28 NDB 36055
+198,1505,pasta-spaghetti,"Pasta, spaghetti",158.0,False,1,2,3,158,20121,"Pasta, cooked, enriched, without added salt",exact,USDA SR28 NDB 20121
+199,1506,pasta-twist,"Pasta, twist",158.0,False,1,2,3,158,20121,"Pasta, cooked, enriched, without added salt",exact,USDA SR28 NDB 20121
+200,1509,pasta-tortelloni-stuffing,"Pasta, tortelloni, stuffing",220.0,False,2,2,3,220,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+201,1513,pasta-wholemeal,"Pasta, wholemeal",149.0,False,1,2,3,150,20125,"Pasta, whole-wheat, cooked",exact,USDA SR28 NDB 20125
+202,1517,bagel-without-filling,Bagel (without filling),257.0,False,2,2,4,257,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+203,1520,bread-french-white-flour,"Bread, French (white flour)",272.0,False,2,3,4,270,18029,"Bread, french or vienna (includes sourdough)",exact,USDA SR28 NDB 18029
+204,1522,bread,Bread,266.0,False,2,3,4,260,18069,"Bread, white, commercially prepared (includes soft bread crumbs)",close,USDA SR28 NDB 18069
+205,1523,bread-5-grain,"Bread, 5-grain",265.0,False,2,3,4,250,28397,"Bread, multi-grain (includes whole-grain)",close,USDA SR28 NDB 28397
+206,1528,bread-spelt,"Bread, spelt",250.0,False,2,2,4,250,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+207,1533,bread-fruit,"Bread, fruit",274.0,False,2,3,4,280,18047,"Bread, raisin, enriched",close,USDA SR28 NDB 18047
+208,1536,bread-half-white,"Bread, half white",267.0,False,2,3,4,250,18064,"Bread, wheat",close,USDA SR28 NDB 18064
+209,1538,bread-grain,"Bread, grain",265.0,False,2,3,4,250,28397,"Bread, multi-grain (includes whole-grain)",close,USDA SR28 NDB 28397
+210,1545,bread-nut,"Bread, nut",290.0,False,2,3,4,290,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+211,1546,bread-olive,"Bread, olive",271.0,False,2,3,4,270,18033,"Bread, italian",close,USDA SR28 NDB 18033
+212,1547,bread-pita,"Bread, pita",275.0,False,2,3,4,275,18041,"Bread, pita, white, enriched",exact,USDA SR28 NDB 18041
+213,1551,bread-rye,"Bread, rye",259.0,False,2,2,4,259,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+214,1554,bread-whole-wheat,"Bread, whole wheat",252.0,False,2,2,4,247,18075,"Bread, whole-wheat, commercially prepared",exact,USDA SR28 NDB 18075
+215,1556,bread-sourdough,"Bread, sourdough",272.0,False,2,3,4,260,18029,"Bread, french or vienna (includes sourdough)",exact,USDA SR28 NDB 18029
+216,1557,bread-black,"Bread, black",230.0,False,2,2,3,230,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+217,1559,bread-ticino,"Bread, Ticino",271.0,False,2,3,4,270,18033,"Bread, italian",close,USDA SR28 NDB 18033
+218,1560,bread-toast,"Bread, toast",290.0,False,2,3,4,265,18070,"Bread, white, commercially prepared, toasted",exact,USDA SR28 NDB 18070
+219,1561,bread-wholemeal-toast,"Bread, wholemeal toast",306.0,False,2,3,4,250,18076,"Bread, whole-wheat, commercially prepared, toasted",exact,USDA SR28 NDB 18076
+220,1565,bread-wholemeal,"Bread, wholemeal",252.0,False,2,2,4,247,18075,"Bread, whole-wheat, commercially prepared",exact,USDA SR28 NDB 18075
+221,1566,bread-white,"Bread, white",266.0,False,2,3,4,265,18069,"Bread, white, commercially prepared (includes soft bread crumbs)",exact,USDA SR28 NDB 18069
+222,1568,brioche,Brioche,321.0,False,2,3,4,350,28348,"Rolls, dinner, sweet",close,USDA SR28 NDB 28348
+223,1569,roll-of-half-white-or-white-flour-with-large-void,"Roll of half-white or white flour, with large void",293.0,False,2,3,4,270,18353,"Rolls, hard (includes kaiser)",close,USDA SR28 NDB 18353
+224,1572,hamburger-bun,Hamburger bun,280.0,False,2,3,4,280,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+225,1580,roll-with-pieces-of-chocolate,Roll with pieces of chocolate,321.0,False,2,3,4,380,28348,"Rolls, dinner, sweet",weak,USDA SR28 NDB 28348
+226,1584,white-bread-with-butter-eggs-and-milk,"White bread with butter, eggs and milk",287.0,False,2,3,4,300,18027,"Bread, egg",close,USDA SR28 NDB 18027
+227,1587,focaccia,Focaccia,249.0,False,2,2,4,270,18973,"Focaccia, Italian flatbread, plain",exact,USDA SR28 NDB 18973
+228,1588,croissant,Croissant,406.0,False,2,3,5,406,18239,"Croissants, butter",exact,USDA SR28 NDB 18239
+229,1592,croissant-wholegrain,"Croissant, wholegrain",380.0,False,2,3,5,380,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+230,1595,lye-pretzel-soft,Lye pretzel (soft),338.0,False,2,3,5,290,43109,"Pretzels, soft",close,USDA SR28 NDB 43109
+231,1607,braided-white-loaf,Braided white loaf,287.0,False,2,3,4,300,18027,"Bread, egg",close,USDA SR28 NDB 18027
+232,1612,crisp-bread-wasa,"Crisp bread, Wasa",330.0,False,2,3,4,330,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+233,1614,breadcrumbs-unspiced,Breadcrumbs (unspiced),395.0,False,2,3,5,395,18079,"Bread crumbs, dry, grated, plain",exact,USDA SR28 NDB 18079
+234,1615,rice-waffels,Rice waffels,387.0,False,2,3,5,387,19816,"Snacks, rice cakes, brown rice, plain, unsalted",close,USDA SR28 NDB 19816
+235,1616,grissini,Grissini,410.0,False,2,3,5,410,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+236,1620,rusk-wholemeal,"Rusk, wholemeal",400.0,False,2,3,5,400,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+237,1626,corn-flakes,Corn Flakes,357.0,False,2,3,5,357,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+238,1627,crunch-muesli,Crunch Müesli,489.0,False,2,3,5,430,08037,"Cereals ready-to-eat, granola, homemade",close,USDA SR28 NDB 08037
+239,1670,muesli,Müesli,355.0,False,2,3,5,360,08286,"Cereals ready-to-eat, KELLOGG, KELLOGG'S MUESLIX",close,USDA SR28 NDB 08286
+240,1695,dough-puff-pastry-shortcrust-bread-pizza-dough,"Dough (puff pastry, shortcrust, bread, pizza dough)",330.0,False,2,3,4,330,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+241,1696,pastry-flaky,"Pastry, flaky",550.0,False,2,3,5,550,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+242,1707,meat,Meat,200.0,False,2,2,3,200,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+243,1711,minced-meat,Minced meat,250.0,False,2,2,4,250,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+244,1724,beef,Beef,230.0,False,2,2,3,200,13361,"Beef, composite of trimmed retail cuts, separable lean and fat, trimmed to 0"" fat, all grades, cooked",close,USDA SR28 NDB 13361
+245,1725,beef-roast,"Beef, roast",190.0,False,2,2,3,190,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+246,1727,beef-sirloin-steak,"Beef, sirloin steak",212.0,False,2,2,3,210,13451,"Beef, top sirloin, steak, separable lean and fat, trimmed to 0"" fat, all grades, cooked, broiled",exact,USDA SR28 NDB 13451
+247,1728,beef-filet,"Beef, filet",180.0,False,2,2,3,180,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+248,1730,beef-minced-only-meat,"Beef, minced (only meat)",256.0,False,2,2,4,250,23570,"Beef, ground, 85% lean meat / 15% fat, crumbles, cooked, pan-browned",close,USDA SR28 NDB 23570
+249,1731,beef-cut-into-stripes-only-meat,"Beef, cut into stripes (only meat)",160.0,False,1,2,3,160,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+250,1748,pork,Pork,240.0,False,2,2,4,240,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+251,1749,pork-roast,"Pork, roast",230.0,False,2,2,3,230,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+252,1757,pork-chop,"Pork, chop",230.0,False,2,2,3,230,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+253,1760,pork-escalope,"Pork, escalope",160.0,False,1,2,3,160,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+254,1765,lamb,Lamb,260.0,False,2,2,4,260,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+255,1770,lamb-chop,"Lamb, chop",280.0,False,2,3,4,280,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+256,1788,chicken,Chicken,239.0,False,2,2,4,220,05009,"Chicken, broilers or fryers, meat and skin, cooked, roasted",close,USDA SR28 NDB 05009
+257,1789,chicken-breast,"Chicken, breast",165.0,False,2,2,3,165,05064,"Chicken, broilers or fryers, breast, meat only, cooked, roasted",close,USDA SR28 NDB 05064
+258,1791,chicken-wing,"Chicken, wing",260.0,False,2,2,4,260,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+259,1793,chicken-cut-into-stripes-only-meat,"Chicken, cut into stripes (only meat)",187.0,False,2,2,3,150,05063,"Chicken, broilers or fryers, breast, meat only, cooked, fried",close,USDA SR28 NDB 05063
+260,1794,chicken-leg,"Chicken, leg",184.0,False,2,2,3,210,05078,"Chicken, broilers or fryers, leg, meat and skin, cooked, roasted",close,USDA SR28 NDB 05078
+261,1831,frying-sausage,Frying sausage,333.0,False,2,3,4,300,07013,"Bratwurst, pork, cooked",close,USDA SR28 NDB 07013
+262,1835,cervelat,Cervelat,290.0,False,2,3,4,290,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+263,1837,chicken-nuggets,Chicken nuggets,296.0,False,2,3,4,296,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+264,1838,chorizo,Chorizo,455.0,False,2,3,5,455,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+265,1845,meatloaf,Meatloaf,230.0,False,2,2,3,230,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+266,1849,hamburger,Hamburger,250.0,False,2,2,4,250,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+267,1853,dried-meat,Dried meat,153.0,False,1,2,3,230,13350,"Beef, cured, dried",close,USDA SR28 NDB 13350
+268,1856,veal-sausage,Veal sausage,280.0,False,2,3,4,280,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+269,1857,processed-meat-charcuterie,"Processed meat, Charcuterie",260.0,False,2,2,4,300,07090,"Luncheon sausage, pork and beef",weak,USDA SR28 NDB 07090
+270,1879,salami,Salami,378.0,False,2,3,5,400,07072,"Salami, dry or hard, pork, beef",exact,USDA SR28 NDB 07072
+271,1883,cooked-sausage,Cooked sausage,280.0,False,2,3,4,280,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+272,1886,ham,Ham,163.0,False,2,2,3,145,07029,"Ham, sliced, regular (approximately 11% fat)",close,USDA SR28 NDB 07029
+273,1889,ham-cooked,"Ham, cooked",163.0,False,2,2,3,120,07029,"Ham, sliced, regular (approximately 11% fat)",close,USDA SR28 NDB 07029
+274,1893,ham-raw,"Ham, raw",195.0,False,2,2,3,250,10141,"Pork, cured, ham, center slice, country-style, separable lean only, raw",close,USDA SR28 NDB 10141
+275,1895,ham-turkey,"Ham, turkey",110.0,False,1,2,2,110,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+276,1908,smoked-cooked-sausage-of-pork-and-beef-meat-sausag,Smoked cooked sausage of pork and beef meat sausag,300.0,False,2,3,4,300,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+277,1914,bacon,Bacon,400.0,False,2,3,5,400,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+278,1915,bacon-frying,"Bacon, frying",468.0,False,2,3,5,450,10862,"Pork, cured, bacon, pre-sliced, cooked, pan-fried",exact,USDA SR28 NDB 10862
+279,1916,bacon-cooking,"Bacon, cooking",350.0,False,2,3,5,350,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+280,1917,bacon-raw,"Bacon, raw",400.0,False,2,3,5,400,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+281,1919,meat-terrine-pate,"Meat terrine, paté",319.0,False,2,3,4,320,07055,"Pate, liver, not specified, canned",close,USDA SR28 NDB 07055
+282,1924,sausage,Sausage,300.0,False,2,3,4,300,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+283,1942,veggie-burger,Veggie burger,200.0,False,2,2,3,200,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+284,1948,tofu,Tofu,144.0,False,1,2,3,120,16426,"Tofu, raw, firm, prepared with calcium sulfate",close,USDA SR28 NDB 16426
+285,1956,fish,Fish,105.0,False,1,2,2,130,15016,"Fish, cod, Atlantic, cooked, dry heat",close,USDA SR28 NDB 15016
+286,1958,cod,Cod,82.0,False,1,1,2,82,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+287,1967,salmon,Salmon,206.0,False,2,2,3,208,15237,"Fish, salmon, Atlantic, farmed, cooked, dry heat",exact,USDA SR28 NDB 15237
+288,1975,anchovies,Anchovies,210.0,False,2,2,3,210,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+289,1980,tuna,Tuna,86.0,False,1,1,2,130,15121,"Fish, tuna, light, canned in water, drained solids",close,USDA SR28 NDB 15121
+290,1985,shrimp-prawn-small,Shrimp / prawn (small),119.0,False,1,2,2,99,15151,"Crustaceans, shrimp, mixed species, cooked, moist heat (may have been previously frozen)",exact,USDA SR28 NDB 15151
+291,1986,shrimp-prawn-large,Shrimp / prawn (large),99.0,False,1,2,2,99,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+292,2002,fish-crunchies-battered,Fish crunchies (battered),250.0,False,2,2,4,250,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+293,2003,fish-fingers-breaded,Fish fingers (breaded),277.0,False,2,3,4,230,15027,"Fish, fish sticks, frozen, prepared",exact,USDA SR28 NDB 15027
+294,2022,egg,Egg,155.0,False,1,2,3,155,01129,"Egg, whole, cooked, hard-boiled",close,USDA SR28 NDB 01129
+295,2031,oil,Oil,884.0,False,2,3,5,884,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+296,2053,butter,Butter,717.0,False,2,3,5,717,01145,"Butter, without salt",exact,USDA SR28 NDB 01145
+297,2056,butter-herb,"Butter, herb",650.0,False,2,3,5,650,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+298,2062,margarine,Margarine,717.0,False,2,3,5,717,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+299,2073,praline,Praline,510.0,False,2,3,5,530,19138,"Candies, truffles, prepared-from-recipe",close,USDA SR28 NDB 19138
+300,2099,jam,Jam,278.0,False,2,3,4,250,19297,Jams and preserves,exact,USDA SR28 NDB 19297
+301,2103,honey,Honey,304.0,False,2,3,4,304,19296,Honey,exact,USDA SR28 NDB 19296
+302,2113,sugar-glazing,"Sugar, glazing",390.0,False,2,3,5,390,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+303,2115,maple-syrup-concentrate,Maple syrup (Concentrate),260.0,False,2,2,4,260,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+304,2131,dark-chocolate,Dark chocolate,550.0,False,2,3,5,546,19905,"Candies, chocolate, dark, NFS (45-59% cacao solids 90%; 60-69% cacao solids 5%; 70-85% cacao solids 5%)",exact,USDA SR28 NDB 19905
+305,2132,milk-chocolate,Milk chocolate,535.0,False,2,3,5,535,19120,"Candies, milk chocolate",exact,USDA SR28 NDB 19120
+306,2133,white-chocolate,White chocolate,539.0,False,2,3,5,539,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+307,2134,chocolate,Chocolate,540.0,False,2,3,5,540,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+308,2135,chocolate-filled,"Chocolate, filled",480.0,False,2,3,5,480,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+309,2171,cocoa-powder,Cocoa powder,300.0,False,2,3,4,300,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+310,2172,hazelnut-chocolate-spread-nutella-ovomaltine-caotina,"Hazelnut-chocolate spread(Nutella, Ovomaltine, Caotina)",541.0,False,2,3,5,539,19125,Chocolate-flavored hazelnut spread,exact,USDA SR28 NDB 19125
+311,2184,m-m-s,M&M's,492.0,False,2,3,5,492,19141,"Candies, MARS SNACKFOOD US, M&M's Milk Chocolate Candies",exact,USDA SR28 NDB 19141
+312,2194,chocolate-egg-small,"Chocolate egg, small",520.0,False,2,3,5,520,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+313,2203,sweets-candies,Sweets / candies,390.0,False,2,3,5,390,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+314,2211,gummi-bears-fruit-jellies-jelly-babies-with-fruit-essence,"Gummi bears, fruit jellies, Jelly babies with fruit essence",343.0,False,2,3,5,343,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+315,2237,apple-pie,Apple pie,237.0,False,2,2,3,237,18301,"Pie, apple, commercially prepared, enriched flour",exact,USDA SR28 NDB 18301
+316,2254,brownie,Brownie,466.0,False,2,3,5,466,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+317,2259,cake-oblong,Cake (oblong),353.0,False,2,3,5,400,18120,"Cake, pound, commercially prepared, butter (includes fresh and frozen)",close,USDA SR28 NDB 18120
+318,2262,lemon-cake,Lemon Cake,389.0,False,2,3,5,380,18121,"Cake, pound, commercially prepared, other than all butter, enriched",close,USDA SR28 NDB 18121
+319,2269,crepe-plain,"Crêpe, plain",227.0,False,2,2,3,200,18293,"Pancakes, plain, prepared from recipe",close,USDA SR28 NDB 18293
+320,2278,fruit-tart,Fruit tart,250.0,False,2,2,4,250,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+321,2300,cake-marble,"Cake, marble",400.0,False,2,3,5,400,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+322,2303,cake-chocolate,"Cake, chocolate",371.0,False,2,3,5,371,18101,"Cake, chocolate, prepared from recipe without frosting",close,USDA SR28 NDB 18101
+323,2312,muffin,Muffin,375.0,False,2,3,5,380,18274,"Muffins, blueberry, commercially prepared (Includes mini-muffins)",close,USDA SR28 NDB 18274
+324,2320,omelette-plain,"Omelette, plain",154.0,False,1,2,3,154,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+325,2333,carrot-cake,Carrot cake,391.0,False,2,3,5,400,18141,"Cake, yellow, commercially prepared, with vanilla frosting",weak,USDA SR28 NDB 18141
+326,2340,black-forest-tart,Black Forest Tart,389.0,False,2,3,5,280,18096,"Cake, chocolate, commercially prepared with chocolate frosting, in-store bakery",close,USDA SR28 NDB 18096
+327,2350,tart,Tart,237.0,False,2,2,3,300,18301,"Pie, apple, commercially prepared, enriched flour",close,USDA SR28 NDB 18301
+328,2355,waffle,Waffle,290.0,False,2,3,4,290,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+329,2362,croissant-with-chocolate-filling,Croissant with chocolate filling,406.0,False,2,3,5,420,18239,"Croissants, butter",close,USDA SR28 NDB 18239
+330,2376,cookies,Cookies,467.0,False,2,3,5,480,18155,"Cookies, butter, commercially prepared, enriched",close,USDA SR28 NDB 18155
+331,2388,biscuits,Biscuits,467.0,False,2,3,5,450,18155,"Cookies, butter, commercially prepared, enriched",close,USDA SR28 NDB 18155
+332,2395,macaroon,Macaroon,400.0,False,2,3,5,400,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+333,2400,meringue,Meringue,390.0,False,2,3,5,390,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+334,2408,biscuit-with-butter,Biscuit with Butter,480.0,False,2,3,5,480,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+335,2413,chocolate-cookies,Chocolate cookies,492.0,False,2,3,5,490,18159,"Cookies, chocolate chip, commercially prepared, regular, higher fat, enriched",close,USDA SR28 NDB 18159
+336,2446,juice-apple,"Juice, apple",46.0,True,1,1,2,46,09016,"Apple juice, canned or bottled, unsweetened, without added ascorbic acid",exact,USDA SR28 NDB 09016
+337,2452,juice-multifruit,"Juice, multifruit",50.0,True,1,1,2,50,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+338,2454,juice-orange,"Juice, orange",49.0,True,1,1,2,45,09209,"Orange juice, chilled, includes from concentrate",exact,USDA SR28 NDB 09209
+339,2461,smoothie,Smoothie,60.0,True,1,1,2,60,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+340,2467,coca-cola,Coca Cola,42.0,True,1,1,1,42,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+341,2468,coca-cola-zero,Coca Cola Zero,0.0,True,1,1,1,0,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+342,2470,ice-tea,Ice tea,45.0,True,1,1,2,28,14199,"Beverages, tea, black, ready-to-drink, lemon, sweetened",close,USDA SR28 NDB 14199
+343,2495,syrup-diluted-ready-to-drink,"Syrup (diluted, ready to drink)",46.0,True,1,1,2,30,14269,"Beverages, Fruit punch drink, frozen concentrate, prepared with water",close,USDA SR28 NDB 14269
+344,2498,tea,Tea,1.0,True,1,1,1,1,14355,"Beverages, tea, black, brewed, prepared with tap water",close,USDA SR28 NDB 14355
+345,2501,cappuccino,Cappuccino,71.0,True,1,1,2,40,14179,"Beverages, coffee, ready to drink, milk based, sweetened",weak,USDA SR28 NDB 14179
+346,2504,espresso-with-caffeine,"Espresso, with caffeine",9.0,True,1,1,1,2,14210,"Beverages, coffee, brewed, espresso, restaurant-prepared",exact,USDA SR28 NDB 14210
+347,2512,coffee-with-caffeine,"Coffee, with caffeine",1.0,True,1,1,1,2,14209,"Beverages, coffee, brewed, prepared with tap water",exact,USDA SR28 NDB 14209
+348,2513,coffee-decaffeinated,"Coffee, decaffeinated",2.0,True,1,1,1,2,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+349,2518,latte-macchiato-with-caffeine,"Latte macchiato, with caffeine",50.0,True,1,1,2,50,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+350,2521,white-coffee-with-caffeine,"White coffee, with caffeine",71.0,True,1,1,2,25,14179,"Beverages, coffee, ready to drink, milk based, sweetened",weak,USDA SR28 NDB 14179
+351,2524,ristretto-with-caffeine,"Ristretto, with caffeine",9.0,True,1,1,1,2,14210,"Beverages, coffee, brewed, espresso, restaurant-prepared",close,USDA SR28 NDB 14210
+352,2530,tea-green,"Tea, green",1.0,True,1,1,1,1,14278,"Beverages, tea, green, brewed, regular",exact,USDA SR28 NDB 14278
+353,2534,tea-black,"Tea, black",1.0,True,1,1,1,1,14355,"Beverages, tea, black, brewed, prepared with tap water",exact,USDA SR28 NDB 14355
+354,2543,tea-verveine,"Tea, verveine",1.0,True,1,1,1,1,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+355,2546,tea-fruit,"Tea, fruit",1.0,True,1,1,1,1,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+356,2548,tea-spice,"Tea, spice",1.0,True,1,1,1,1,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+357,2553,tea-ginger,"Tea, ginger",1.0,True,1,1,1,1,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+358,2555,herbal-tea,Herbal tea,1.0,True,1,1,1,1,14381,"Beverages, tea, herb, other than chamomile, brewed",exact,USDA SR28 NDB 14381
+359,2562,tea-peppermint,"Tea, peppermint",1.0,True,1,1,1,1,14381,"Beverages, tea, herb, other than chamomile, brewed",close,USDA SR28 NDB 14381
+360,2563,tea-rooibos,"Tea, rooibos",1.0,True,1,1,1,1,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+361,2577,ice-cubes,Ice cubes,0.0,True,1,1,1,0,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+362,2578,water,Water,0.0,True,1,1,1,0,14411,"Beverages, water, tap, drinking",exact,USDA SR28 NDB 14411
+363,2580,water-mineral,"Water, mineral",0.0,True,1,1,1,0,14555,"Water, bottled, generic",close,USDA SR28 NDB 14555
+364,2585,aperitif-with-alcohol-aperol-spritz,"Aperitif, with alcohol, apérol, Spritz",100.0,True,1,2,2,100,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+365,2588,cocktail,Cocktail,186.0,True,2,2,3,150,14010,"Alcoholic beverage, daiquiri, prepared-from-recipe",weak,USDA SR28 NDB 14010
+366,2605,champagne,Champagne,76.0,True,1,1,2,76,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+367,2607,prosecco,Prosecco,75.0,True,1,1,2,75,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+368,2610,sekt,Sekt,80.0,True,1,1,2,80,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+369,2616,wine-rose,"Wine, rosé",83.0,True,1,1,2,71,14253,"Alcoholic beverages, wine, rose",exact,USDA SR28 NDB 14253
+370,2618,wine-red,"Wine, red",85.0,True,1,1,2,85,14096,"Alcoholic beverage, wine, table, red",exact,USDA SR28 NDB 14096
+371,2620,wine-white,"Wine, white",82.0,True,1,1,2,82,14106,"Alcoholic beverage, wine, table, white",exact,USDA SR28 NDB 14106
+372,2634,beer,Beer,43.0,True,1,1,1,43,14003,"Alcoholic beverage, beer, regular, all",exact,USDA SR28 NDB 14003
+373,2636,light-beer,Light beer,29.0,True,1,1,1,29,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+374,2711,sauce-savoury,Sauce (savoury),53.0,False,1,1,2,100,06116,"Gravy, beef, canned, ready-to-serve",weak,USDA SR28 NDB 06116
+375,2714,sauce-roast,"Sauce, roast",60.0,False,1,1,2,60,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+376,2716,sauce-carbonara,"Sauce, carbonara",200.0,False,2,2,3,200,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+377,2718,sauce-cocktail,"Sauce, cocktail",400.0,False,2,3,5,400,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+378,2719,sauce-curry,"Sauce, curry",179.0,False,2,2,3,120,06618,"Sauce, peanut, made from coconut, water, sugar, peanuts",weak,USDA SR28 NDB 06618
+379,2728,sauce-pesto,"Sauce, pesto",450.0,False,2,3,5,450,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+380,2729,sauce-mushroom,"Sauce, mushroom",100.0,False,1,2,2,100,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+381,2730,sauce-cream,"Sauce, cream",147.0,False,1,2,3,160,06166,"Sauce, homemade, white, medium",close,USDA SR28 NDB 06166
+382,2731,sauce-sweet-sour,"Sauce, sweet & sour",150.0,False,1,2,3,150,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+383,2734,ketchup,Ketchup,112.0,False,1,2,2,112,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+384,2736,bolognaise-sauce,Bolognaise sauce,50.0,False,1,1,2,130,06931,"Sauce, pasta, spaghetti/marinara, ready-to-serve",weak,USDA SR28 NDB 06931
+385,2738,tomato-sauce,Tomato sauce,50.0,False,1,1,2,50,06931,"Sauce, pasta, spaghetti/marinara, ready-to-serve",close,USDA SR28 NDB 06931
+386,2740,dips,Dips,250.0,False,2,2,4,250,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+387,2741,salad-dressing,Salad dressing,240.0,False,2,2,4,300,04114,"Salad dressing, italian dressing, commercial, regular",close,USDA SR28 NDB 04114
+388,2742,balsamic-salad-dressing,Balsamic salad dressing,449.0,False,2,3,5,250,04135,"Salad dressing, home recipe, vinegar and oil",close,USDA SR28 NDB 04135
+389,2743,french-salad-dressing,French salad dressing,457.0,False,2,3,5,400,04120,"Salad dressing, french dressing, commercial, regular",exact,USDA SR28 NDB 04120
+390,2744,italian-salad-dressing,Italian salad dressing,250.0,False,2,2,4,250,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+391,2747,oil-vinegar-salad-dressing,Oil & vinegar salad dressing,450.0,False,2,3,5,450,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+392,2749,guacamole,Guacamole,160.0,False,1,2,3,160,09037,"Avocados, raw, all commercial varieties",close,USDA SR28 NDB 09037
+393,2750,mayonnaise,Mayonnaise,680.0,False,2,3,5,680,04025,"Salad dressing, mayonnaise, regular",exact,USDA SR28 NDB 04025
+394,2751,tartar-sauce,Tartar sauce,500.0,False,2,3,5,500,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+395,2752,tzatziki,Tzatziki,100.0,False,1,2,2,100,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+396,2760,basil,Basil,23.0,False,1,1,1,23,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+397,2767,coriander,Coriander,23.0,False,1,1,1,23,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+398,2768,bouquet-garni,Bouquet garni,40.0,False,1,1,1,40,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+399,2773,parsley,Parsley,36.0,False,1,1,1,36,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+400,2778,chives,Chives,30.0,False,1,1,1,30,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+401,2791,cenovis-yeast-spread,"Cenovis, yeast spread",230.0,False,2,2,3,230,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+402,2807,sauce-soya,"Sauce, soya",53.0,False,1,1,2,53,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+403,2810,mustard,Mustard,66.0,False,1,1,2,66,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+404,2811,mustard-dijon,"Mustard, Dijon",140.0,False,1,2,3,140,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+405,2815,balsamic-vinegar,Balsamic vinegar,88.0,False,1,2,2,88,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+406,2836,soup-vegetable,"Soup, vegetable",28.0,False,1,1,1,35,06468,"Soup, vegetarian vegetable, canned, prepared with equal volume water",close,USDA SR28 NDB 06468
+407,2837,soup-cream-of-vegetables,"Soup, cream of vegetables",65.0,False,1,1,2,70,06201,"Soup, cream of asparagus, canned, prepared with equal volume milk",close,USDA SR28 NDB 06201
+408,2840,soup-potato,"Soup, potato",70.0,False,1,1,2,70,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+409,2841,soup-pumpkin,"Soup, pumpkin",65.0,False,1,1,2,50,06201,"Soup, cream of asparagus, canned, prepared with equal volume milk",weak,USDA SR28 NDB 06201
+410,2846,soup-miso,"Soup, Miso",30.0,False,1,1,1,30,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+411,2852,soup-tomato,"Soup, tomato",32.0,False,1,1,1,40,06559,"Soup, tomato, canned, prepared with equal volume water, commercial",close,USDA SR28 NDB 06559
+412,2855,bouillon,Bouillon,5.0,False,1,1,1,5,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+413,2859,bouillon-vegetable,"Bouillon, vegetable",5.0,False,1,1,1,5,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+414,2873,falafel-balls,Falafel (balls),333.0,False,2,3,4,333,16138,"Falafel, home-prepared",exact,USDA SR28 NDB 16138
+415,2895,savoury-puff-pastry,Savoury puff pastry,400.0,False,2,3,5,400,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+416,2896,savoury-puff-pastry-stick,Savoury puff pastry stick,480.0,False,2,3,5,480,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+417,2898,corn-crisps,Corn crisps,500.0,False,2,3,5,500,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+418,2899,crackers,Crackers,510.0,False,2,3,5,450,18229,"Crackers, standard snack-type, regular",close,USDA SR28 NDB 18229
+419,2900,croutons,Croutons,410.0,False,2,3,5,410,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+420,2905,crisps,Crisps,532.0,False,2,3,5,536,19411,"Snacks, potato chips, plain, salted",exact,USDA SR28 NDB 19411
+421,2906,popcorn-salted,Popcorn salted,500.0,False,2,3,5,400,19807,"Snacks, popcorn, oil-popped, white popcorn, salt added",exact,USDA SR28 NDB 19807
+422,2913,croque-monsieur,Croque monsieur,241.0,False,2,2,4,270,22537,"HOT POCKETS Ham 'N Cheese Stuffed Sandwich, frozen",weak,USDA SR28 NDB 22537
+423,2918,spring-roll-fried,Spring roll (fried),214.0,False,2,2,3,250,22955,"Egg rolls, vegetable, frozen, prepared",close,USDA SR28 NDB 22955
+424,2920,ham-croissant,Ham croissant,330.0,False,2,3,4,330,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+425,2923,salt-cake-vegetables-filled,"Salt cake (vegetables, filled)",210.0,False,2,2,3,250,18317,"Pie, egg custard, commercially prepared",weak,USDA SR28 NDB 18317
+426,2930,hamburger-bread-meat-ketchup,"Hamburger (Bread, meat, ketchup)",263.0,False,2,2,4,250,21108,"Fast foods, hamburger; single, regular patty; with condiments",close,USDA SR28 NDB 21108
+427,2932,cordon-bleu-from-pork-schnitzel-fried,"Cordon bleu, from pork schnitzel, fried",238.0,False,2,2,4,280,17096,"Veal, leg (top round), separable lean and fat, cooked, pan-fried, breaded",weak,USDA SR28 NDB 17096
+428,2934,lasagne-meat-prepared,"Lasagne, meat, prepared",135.0,False,1,2,3,150,22977,"Lasagna with meat sauce, frozen, prepared",close,USDA SR28 NDB 22977
+429,2935,mashed-potatoes-prepared-with-full-fat-milk-with-butter,"Mashed potatoes, prepared, with full fat milk, with butter",113.0,False,1,2,2,110,11934,"Potatoes, mashed, home-prepared, whole milk and butter added",exact,USDA SR28 NDB 11934
+430,2939,pizza-margherita-baked,"Pizza, Margherita, baked",266.0,False,2,3,4,250,21299,"Fast Food, Pizza Chain, 14"" pizza, cheese topping, regular crust",close,USDA SR28 NDB 21299
+431,2941,sandwich-ham-cheese-and-butter,"Sandwich (ham, cheese and butter)",300.0,False,2,3,4,300,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+432,2944,sushi,Sushi,130.0,False,1,2,3,150,20053,"Rice, white, short-grain, enriched, cooked",weak,USDA SR28 NDB 20053
+433,2947,kebab-in-pita-bread,Kebab in pita bread,220.0,False,2,2,3,220,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+434,2949,pancakes,Pancakes,227.0,False,2,2,3,227,18293,"Pancakes, plain, prepared from recipe",exact,USDA SR28 NDB 18293
+435,2952,hummus,Hummus,166.0,False,2,2,3,166,16158,"Hummus, commercial",exact,USDA SR28 NDB 16158
+436,2954,greek-salad,Greek salad,18.0,False,1,1,1,100,11529,"Tomatoes, red, ripe, raw, year round average",weak,USDA SR28 NDB 11529
+437,2959,dumplings,Dumplings,200.0,False,2,2,3,200,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+438,2960,apricot-dried,"Apricot, dried",241.0,False,2,2,4,241,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+439,2961,chocolate-mousse,Chocolate mousse,300.0,False,2,3,4,300,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+440,2962,cheesecake,Cheesecake,321.0,False,2,3,4,321,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+441,2964,caprese-salad-tomato-mozzarella,Caprese salad (Tomato Mozzarella),300.0,False,2,3,4,150,01026,"Cheese, mozzarella, whole milk",weak,USDA SR28 NDB 01026
+442,2966,chili-con-carne-prepared,"Chili con carne, prepared",110.0,False,1,2,2,110,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+443,2967,taboule-prepared-with-couscous,"Taboulé, prepared, with couscous",150.0,False,1,2,3,150,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+444,2968,perch-fillets-lake,Perch fillets (lake),91.0,False,1,2,2,91,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+445,2970,risotto-without-cheese-cooked,"Risotto, without cheese, cooked",130.0,False,1,2,3,130,20053,"Rice, white, short-grain, enriched, cooked",weak,USDA SR28 NDB 20053
+446,2973,salmon-smoked,"Salmon, smoked",117.0,False,1,2,2,117,15077,"Fish, salmon, chinook, smoked",exact,USDA SR28 NDB 15077
+447,2990,pie-apricot-baked-with-cake-dough,"Pie, apricot, baked, with cake dough",224.0,False,2,2,3,230,18323,"Pie, peach",close,USDA SR28 NDB 18323
+448,2991,eggplant-caviar,Eggplant caviar,35.0,False,1,1,1,100,11210,"Eggplant, cooked, boiled, drained, without salt",weak,USDA SR28 NDB 11210
+449,2994,apple-crumble,Apple crumble,230.0,False,2,2,3,230,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+450,3042,egg-scrambled-prepared,"Egg, scrambled, prepared",149.0,False,1,2,3,150,01132,"Egg, whole, cooked, scrambled",exact,USDA SR28 NDB 01132
+451,3046,oat-milk,Oat milk,45.0,True,1,1,2,45,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+452,3055,lemon-pie,Lemon pie,300.0,False,2,3,4,300,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+453,3080,glucose-drink-50g,Glucose drink 50g,48.0,True,1,1,2,65,14150,"Beverages, carbonated, orange",weak,USDA SR28 NDB 14150
+454,3082,goat-average-raw,"Goat, (average), raw",109.0,False,1,2,2,109,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+455,3085,pie-rhubarb-baked-with-cake-dough,"Pie, rhubarb, baked, with cake dough",220.0,False,2,2,3,220,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+456,3100,chicken-curry-cream-coconut-milk-curry-spices-paste,Chicken curry (cream/coconut milk. curry spices/paste)),110.0,False,1,2,2,150,22989,"KASHI, Red Curry Chicken, Frozen Entree",weak,USDA SR28 NDB 22989
+457,3101,pie-plum-baked-with-cake-dough,"Pie, plum, baked, with cake dough",224.0,False,2,2,3,220,18323,"Pie, peach",close,USDA SR28 NDB 18323
+458,3115,potatoes-au-gratin-dauphinois-prepared,"Potatoes au gratin, dauphinois, prepared",132.0,False,1,2,3,140,11373,"Potatoes, au gratin, home-prepared from recipe using butter",exact,USDA SR28 NDB 11373
+459,3181,buckwheat-grain-peeled,"Buckwheat, grain peeled",92.0,False,1,2,2,92,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+460,3220,birchermuesli-prepared-no-sugar-added,"Birchermüesli, prepared, no sugar added",84.0,False,1,1,2,120,21463,"Yogurt parfait, lowfat, with fruit and granola",weak,USDA SR28 NDB 21463
+461,3221,fajita-bread-only,Fajita (bread only),306.0,False,2,3,4,300,18364,"Tortillas, ready-to-bake or -fry, flour, refrigerated",close,USDA SR28 NDB 18364
+462,3228,mango-dried,Mango dried,319.0,False,2,3,4,319,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+463,3230,lentils-green-du-puy-du-berry,"Lentils green (du Puy, du Berry)",116.0,False,1,2,2,116,16070,"Lentils, mature seeds, cooked, boiled, without salt",close,USDA SR28 NDB 16070
+464,3248,naan-indien-bread,Naan (indien bread),291.0,False,2,3,4,290,28307,"Bread, naan, plain, commercially prepared, refrigerated",exact,USDA SR28 NDB 28307
+465,3249,butter-spread-puree-almond,"Butter, spread, puree almond",614.0,False,2,3,5,614,12195,"Nuts, almond butter, plain, without salt added",exact,USDA SR28 NDB 12195
+466,3258,chocolate-milk-chocolate-drink,"Chocolate milk, chocolate drink",80.0,True,1,1,2,80,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+467,3262,water-with-lemon-juice,Water with lemon juice,0.0,True,1,1,1,2,14411,"Beverages, water, tap, drinking",close,USDA SR28 NDB 14411
+468,3293,sun-dried-tomatoe,Sun-dried tomatoe,258.0,False,2,2,4,258,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+469,3306,gluten-free-bread,Gluten-free bread,250.0,False,2,2,4,250,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+470,3308,fruit-coulis,Fruit coulis,100.0,False,1,2,2,100,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+471,3332,greek-yaourt-yahourt-yogourt-ou-yoghourt,"Greek Yaourt, yahourt, yogourt ou yoghourt",97.0,False,1,2,2,120,01293,"Yogurt, Greek, plain, whole milk",exact,USDA SR28 NDB 01293
+472,3337,cake-salted,"Cake, salted",300.0,False,2,3,4,300,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+473,3358,soup-of-lentils-dahl-dhal,"Soup of lentils, Dahl (Dhal)",120.0,False,1,2,2,120,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+474,3392,fig-dried,"Fig, dried",249.0,False,2,2,4,249,09094,"Figs, dried, uncooked",exact,USDA SR28 NDB 09094
+475,3399,turnover-with-meat-small-meat-pie-empanadas,"Turnover with meat (small meat pie, empanadas)",300.0,False,2,3,4,300,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+476,3415,lasagne-vegetable-prepared,"Lasagne, vegetable, prepared",139.0,False,1,2,3,120,22956,"Lasagna, Vegetable, frozen, baked",exact,USDA SR28 NDB 22956
+477,3416,sauce-sweet-salted-asian,"Sauce, sweet-salted (asian)",200.0,False,2,2,3,200,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+478,3417,french-pizza-from-alsace-baked,"French pizza from Alsace, baked",302.0,False,2,3,4,260,21301,"Fast Food, Pizza Chain, 14"" pizza, cheese topping, thin crust",weak,USDA SR28 NDB 21301
+479,3474,fruit-compotes,Fruit compotes,80.0,False,1,1,2,80,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+480,3532,vegetable-au-gratin-baked,"Vegetable au gratin, baked",100.0,False,1,2,2,100,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+481,3615,porridge-prepared-with-partially-skimmed-milk,"Porridge, prepared, with partially skimmed milk",80.0,False,1,1,2,80,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+482,3630,curry-vegetarian,"Curry, vegetarian",100.0,False,1,2,2,100,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+483,3739,bread-meat-substitute-lettuce-sauce,"(bread, meat substitute, lettuce, sauce)",254.0,False,2,2,4,220,21109,"Fast foods, hamburger; single, regular patty; with condiments and vegetables",weak,USDA SR28 NDB 21109
+484,4335,tartar-meat,Tartar (meat),150.0,False,1,2,3,150,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+485,4338,chia-grains,Chia grains,486.0,False,2,3,5,486,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+486,5247,faux-mage-cashew-vegan-chers,"Faux-mage Cashew, vegan chers",300.0,False,2,3,4,300,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+487,5618,milk-chocolate-with-hazelnuts,Milk Chocolate with hazelnuts,526.0,False,2,3,5,550,19132,"Candies, milk chocolate, with almonds",close,USDA SR28 NDB 19132
+488,5641,yaourt-yahourt-yogourt-ou-yoghourt-natural,"Yaourt, yahourt, yogourt ou yoghourt, natural",61.0,False,1,1,2,61,01116,"Yogurt, plain, whole milk, 8 grams protein per 8 ounce",exact,USDA SR28 NDB 01116
+489,5689,paprika-chips,Paprika chips,530.0,False,2,3,5,530,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+490,5748,banana-cake,Banana cake,326.0,False,2,3,4,330,18019,"Bread, banana, prepared from recipe, made with margarine",close,USDA SR28 NDB 18019
+491,5792,cream-spinach,Cream spinach,70.0,False,1,1,2,70,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+492,5812,cantonese-fried-rice,Cantonese fried rice,160.0,False,1,2,3,160,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+493,6404,goat-cheese-soft,Goat cheese (soft),270.0,False,2,3,4,270,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+494,7504,buckwheat-pancake,Buckwheat pancake,200.0,False,2,2,3,200,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+495,8025,meat-balls,Meat balls,230.0,False,2,2,3,230,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+496,8730,high-protein-pasta-made-of-lentils-peas,"High protein pasta (made of lentils, peas, ...)",150.0,False,1,2,3,150,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+497,9594,mix-of-dried-fruits-and-nuts,Mix of dried fruits and nuts,450.0,False,2,3,5,450,,,not mapped,AI-assigned (classes outside the 90% of ground-truth food pixels)
+498,10626,baked-potato,Baked potato,93.0,False,1,2,2,93,11674,"Potatoes, baked, flesh and skin, without salt",exact,USDA SR28 NDB 11674

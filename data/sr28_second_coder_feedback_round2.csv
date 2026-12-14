@@ -1,0 +1,32 @@
+class_id,class_name,chosen_ndb,chosen_description,issue_type,issue
+1,candy,19075,"Candies, CARAMELLO Candy Bar",generic,one candy brand; rule 3
+2,egg tart,18027,"Bread, egg",food,"egg bread, not an egg tart or custard"
+3,french fries,21238,"McDONALD'S, french fries",generic,one restaurant brand; rule 3: generic entry if one exists
+6,popcorn,25026,"Popcorn, microwave, regular (butter) flavor, made with palm oil",generic,microwave butter-flavor popcorn; rules 3 and 5
+9,cheese butter,28265,"KEEBLER, Cheese & Peanut Butter Sandwich Crackers",food,"branded crackers, not cheese or butter"
+11,wine,43154,"Alcoholic beverage, wine, cooking",generic,cooking wine; rule 1: as drunk
+12,milkshake,43078,"Beverage, milkshake mix, dry, not chocolate",form,dry mix powder; rule 1: as drunk
+13,coffee,14183,"Beverages, coffee, ready to drink, iced, mocha, milk based",generic,iced mocha milk drink; rule 3: most generic coffee
+15,milk,1109,"Milk, sheep, fluid",generic,sheep's milk; rule 3: most generic milk
+16,tea,14545,"Beverages, tea, herb, brewed, chamomile",generic,chamomile herbal tea; rule 3
+19,cashew,12588,"Nuts, cashew butter, plain, with salt added",generic,cashew butter (a spread); rule 1
+21,soy,16166,"Soymilk, chocolate, unfortified",food,still soymilk (a drink); the class is soy / soybean food as seen on a plate
+22,walnut,12156,"Nuts, walnuts, glazed",generic,glazed walnuts; rule 3
+27,apricot,9034,"Apricots, dried, sulfured, stewed, with added sugar",form,dried apricot stewed with sugar; check rule 1 (form as usually seen on a plate)
+37,lemon,9152,"Lemon juice, raw",food,lemon juice; the class is the fruit as seen on the plate
+39,fig,9095,"Figs, dried, stewed",form,"dried, stewed figs; check rule 1"
+41,grape,11974,"Grape leaves, raw",food,"grape leaves, not the fruit"
+44,orange,9216,"Orange peel, raw",food,"orange peel, not the fruit flesh"
+46,steak,36607,"CRACKER BARREL, steak fries",food,"steak fries (potato), not beef steak"
+50,fried meat,21472,"Fast Foods, Fried Chicken, Wing, meat and skin and breading",generic,fast-food fried chicken wing with breading; rule 3
+56,shrimp,21059,"Fast foods, shrimp, breaded and fried",form,breaded fried fast-food shrimp; rules 3 and 5
+60,hamburg,21228,"McDONALD'S, Hamburger",generic,one restaurant brand; rule 3
+62,hanamaki baozi,18134,"Cake, sponge, prepared from recipe",food,"sponge cake; if no steamed bun exists, choose the closest bread-type item, tick Unsure and explain"
+63,wonton dumplings,22952,"SWANSON, Chicken and Dumplings",food,"a branded chicken-and-dumplings dish; if nothing fits, choose the closest, tick Unsure and explain"
+65,noodles,20113,"Noodles, chinese, chow mein",form,dry fried chow mein noodles; rule 1–2: as eaten
+90,snow peas,11305,"Peas, green, cooked, boiled, drained, without salt",food,"shelled green peas, not edible-podded peas"
+92,bean sprouts,11713,"Beans, kidney, mature seeds, sprouted, cooked, boiled, drained, with salt",food,sprouts of kidney beans; check which bean the sprouts commonly eaten on a plate come from
+96,French beans,16323,"Beans, french, mature seeds, cooked, boiled, with salt",food,"dry mature bean seeds, not green pods"
+97,king oyster mushroom,11798,"Mushrooms, shiitake, cooked, with salt",food,"shiitake is a different mushroom; if no king oyster entry exists, choose the closest, tick Unsure and explain"
+99,enoki mushroom,11243,"Mushrooms, portabella, grilled",food,portabella is a different mushroom from enoki; rule: same food
+102,salad,21083,"Fast foods, taco salad",food,taco salad (fast food dish); check rule 4 and 5

@@ -1,0 +1,85 @@
+==============================================================================================================
+REPORT — 52_weighed_dish_controls_c_CPU
+==============================================================================================================
+generated : 2026-11-05T20:14:05
+config    : {'table': 'energy_density_table_sr28.csv', 'n_boot': 5000, 'n_big': 10000, 'n_cross_boot': 1000, 'draws': 30, 'n_joint': 300, 'seed': 42, 'budget': 0.1}
+
+STATUS
+  T: OK
+  U: OK (plate energy is constant across networks: its inversion is undefined except through the jitter, ignore)
+  V: OK (one image per dish is not assumed on NutritionVerse-Real here: simple limits over images)
+  W: OK
+
+KEY
+  V Nutrition5k: half-width of 95% limits over the eight networks (min / median / max), perfect masks: 162 / 164 / 212; 156
+  V NutritionVerse-Real: half-width of 95% limits over the eight networks (min / median / max), perfect masks: 1480 / 1520 / 1777; 1468
+
+T_kcal_rows
+--------------------------------------------------------------------------------------------------------------
+                                 set                         measure  inversion               lead  kcal_misordered_measure  kcal_misordered_fwIoU  comparisons_ge25     lead_ge25kcal  mean_weighed_kcal
+                       Nutrition5k W                 composition k=5    41.2937    +3.0 [1.5, 4.4]                  12.9891                13.4168              5755  +2.1 [-0.3, 4.6]           203.4900
+                       Nutrition5k W            composition unbanded    41.1390    +3.1 [1.7, 4.6]                  12.8407                13.4168              5755   +3.8 [2.0, 5.7]           203.4900
+                       Nutrition5k W             calibrated unbanded    40.3065    +4.0 [2.3, 5.8]                  12.7235                13.4168              5755   +4.1 [2.0, 6.3]           203.4900
+                       Nutrition5k S                 composition k=5    14.1599 +14.9 [13.7, 16.1]                  12.6590                 7.1896              5654  +0.4 [-1.9, 2.6]           203.4900
+               NutritionVerse-Real W                 composition k=5    44.0393   +0.9 [-0.5, 2.3]                 142.4787               136.5241             12320  +0.3 [-1.4, 2.0]           849.9812
+               NutritionVerse-Real W            composition unbanded    43.2790    +1.7 [0.3, 3.0]                 148.4539               136.5241             12320  +1.0 [-0.5, 2.6]           849.9812
+               NutritionVerse-Real W             calibrated unbanded    41.8468    +3.1 [1.4, 4.7]                 134.7763               136.5241             12320   +2.6 [1.0, 4.3]           849.9812
+               NutritionVerse-Real S                 composition k=5    20.3510    +3.9 [2.5, 5.4]                  94.5898                38.0522             11533 -3.5 [-4.9, -2.0]           849.9812
+  FoodSeg103 models on Nutrition5k W EWAE k=5, FoodSeg103 vocabulary    36.1242    +5.7 [4.2, 7.3]                  41.8655                43.8650             11648  +8.0 [5.7, 10.3]           203.4900
+  FoodSeg103 models on Nutrition5k W            EWAE k=5, categories    33.1921   +8.6 [7.2, 10.2]                  42.6202                43.8650             11648 +11.6 [9.4, 13.9]           203.4900
+
+U_knowledge_refs
+--------------------------------------------------------------------------------------------------------------
+                  set                    measure  inversion  coverage inversion lead over fwIoU coverage lead over fwIoU
+          Nutrition5k                      fwIoU    44.2652   22.6996                       NaN                      NaN
+          Nutrition5k                   EWAE k=5    41.2937   22.1977           +3.0 [1.5, 4.4]         -0.5 [-2.7, 1.7]
+          Nutrition5k     density-weighted fwIoU    44.1307   17.1678          +0.1 [-0.2, 0.5]        -5.5 [-8.2, -3.2]
+          Nutrition5k (1 - fwIoU) x plate energy    44.2652   24.6855           +0.0 [0.0, 0.0]          +2.0 [0.0, 3.8]
+          Nutrition5k               plate energy    49.6796   22.8211         -5.4 [-6.8, -4.1]         +0.1 [-4.2, 3.9]
+  NutritionVerse-Real                      fwIoU    44.9410   20.2613                       NaN                      NaN
+  NutritionVerse-Real                   EWAE k=5    44.0393   20.4582          +0.9 [-0.5, 2.3]         +0.2 [-2.6, 2.7]
+  NutritionVerse-Real     density-weighted fwIoU    45.1367   11.4121          -0.2 [-0.6, 0.2]       -8.8 [-12.2, -5.6]
+  NutritionVerse-Real (1 - fwIoU) x plate energy    44.9410   29.7912           +0.0 [0.0, 0.0]         +9.5 [5.5, 13.7]
+  NutritionVerse-Real               plate energy    48.3579   32.7902         -3.4 [-5.6, -1.3]        +12.5 [6.2, 19.3]
+
+V_loa_predicted
+--------------------------------------------------------------------------------------------------------------
+                  set       network     bias      lower     upper  half_width
+          Nutrition5k             0 -18.0005  -182.1927  146.1918    164.1923
+          Nutrition5k             1 -13.1258  -179.7507  153.4992    166.6249
+          Nutrition5k             2 -10.5928  -173.5473  152.3618    162.9545
+          Nutrition5k             3  -8.7757  -170.9873  153.4359    162.2116
+          Nutrition5k             4 -12.8822  -176.9582  151.1938    164.0760
+          Nutrition5k             5 -17.8166  -229.4642  193.8310    211.6476
+          Nutrition5k             6 -10.8018  -172.4510  150.8475    161.6492
+          Nutrition5k             7  -8.5828  -171.0858  153.9203    162.5031
+          Nutrition5k perfect masks  -9.3869  -165.3149  146.5411    155.9280
+  NutritionVerse-Real             0 169.3857 -1343.6720 1682.4434   1513.0577
+  NutritionVerse-Real             1  21.6538 -1561.2987 1604.6064   1582.9525
+  NutritionVerse-Real             2 150.7638 -1332.3683 1633.8959   1483.1321
+  NutritionVerse-Real             3 165.6499 -1384.1492 1715.4489   1549.7990
+  NutritionVerse-Real             4 151.4481 -1365.7009 1668.5970   1517.1489
+  NutritionVerse-Real             5 -16.3208 -1793.0214 1760.3798   1776.7006
+  NutritionVerse-Real             6 155.3863 -1324.1799 1634.9524   1479.5661
+  NutritionVerse-Real             7 169.0514 -1353.8142 1691.9169   1522.8655
+  NutritionVerse-Real perfect masks 146.2900 -1321.7926 1614.3727   1468.0827
+
+W_triage_weighed
+--------------------------------------------------------------------------------------------------------------
+            set    curve  budget  coverage      lo      hi
+  Nutrition5k W   oracle       1    8.3102  7.5144  8.9113
+  Nutrition5k W   oracle       5   28.3669 26.3867 30.0832
+  Nutrition5k W   oracle      10   44.2492 41.9926 46.3094
+  Nutrition5k W   oracle      20   63.7925 61.7639 65.7341
+  Nutrition5k W EWAE k=5       1    2.9400  2.2751  3.8626
+  Nutrition5k W EWAE k=5       5   12.0556 10.5245 13.8392
+  Nutrition5k W EWAE k=5      10   22.1977 20.0059 24.5241
+  Nutrition5k W EWAE k=5      20   38.8045 35.9819 41.6088
+  Nutrition5k W    fwIoU       1    3.5203  2.4020  4.4462
+  Nutrition5k W    fwIoU       5   13.3091 10.8906 15.8982
+  Nutrition5k W    fwIoU      10   22.6996 19.7495 25.8374
+  Nutrition5k W    fwIoU      20   38.1704 34.9652 41.7630
+  Nutrition5k W     mIoU       1    2.0503  1.2862  2.9515
+  Nutrition5k W     mIoU       5    8.8143  7.0874 10.8190
+  Nutrition5k W     mIoU      10   16.9586 14.5230 19.4891
+  Nutrition5k W     mIoU      20   31.6903 28.6887 34.9430

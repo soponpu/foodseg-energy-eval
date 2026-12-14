@@ -1,0 +1,207 @@
+model,class_id,class_name,kcal_per_100g_guess,band5
+gemini-3.1-pro,1,candy,400.0,5
+gemini-3.1-pro,2,egg tart,300.0,4
+gemini-3.1-pro,3,french fries,310.0,4
+gemini-3.1-pro,4,chocolate,530.0,5
+gemini-3.1-pro,5,biscuit,450.0,5
+gemini-3.1-pro,6,popcorn,380.0,5
+gemini-3.1-pro,7,pudding,120.0,3
+gemini-3.1-pro,8,ice cream,200.0,4
+gemini-3.1-pro,9,cheese butter,600.0,5
+gemini-3.1-pro,10,cake,350.0,4
+gemini-3.1-pro,11,wine,80.0,2
+gemini-3.1-pro,12,milkshake,110.0,3
+gemini-3.1-pro,13,coffee,2.0,1
+gemini-3.1-pro,14,juice,50.0,2
+gemini-3.1-pro,15,milk,60.0,2
+gemini-3.1-pro,16,tea,2.0,1
+gemini-3.1-pro,17,almond,580.0,5
+gemini-3.1-pro,18,red beans,130.0,3
+gemini-3.1-pro,19,cashew,550.0,5
+gemini-3.1-pro,20,dried cranberries,300.0,4
+gemini-3.1-pro,21,soy,170.0,3
+gemini-3.1-pro,22,walnut,650.0,5
+gemini-3.1-pro,23,peanut,560.0,5
+gemini-3.1-pro,24,egg,140.0,3
+gemini-3.1-pro,25,apple,50.0,2
+gemini-3.1-pro,26,date,280.0,4
+gemini-3.1-pro,27,apricot,50.0,2
+gemini-3.1-pro,28,avocado,160.0,3
+gemini-3.1-pro,29,banana,90.0,2
+gemini-3.1-pro,30,strawberry,30.0,1
+gemini-3.1-pro,31,cherry,50.0,2
+gemini-3.1-pro,32,blueberry,60.0,2
+gemini-3.1-pro,33,raspberry,50.0,2
+gemini-3.1-pro,34,mango,60.0,2
+gemini-3.1-pro,35,olives,110.0,3
+gemini-3.1-pro,36,peach,40.0,2
+gemini-3.1-pro,37,lemon,30.0,1
+gemini-3.1-pro,38,pear,60.0,2
+gemini-3.1-pro,39,fig,70.0,2
+gemini-3.1-pro,40,pineapple,50.0,2
+gemini-3.1-pro,41,grape,70.0,2
+gemini-3.1-pro,42,kiwi,60.0,2
+gemini-3.1-pro,43,melon,30.0,1
+gemini-3.1-pro,44,orange,50.0,2
+gemini-3.1-pro,45,watermelon,30.0,1
+gemini-3.1-pro,46,steak,250.0,4
+gemini-3.1-pro,47,pork,250.0,4
+gemini-3.1-pro,48,chicken duck,200.0,4
+gemini-3.1-pro,49,sausage,300.0,4
+gemini-3.1-pro,50,fried meat,300.0,4
+gemini-3.1-pro,51,lamb,250.0,4
+gemini-3.1-pro,52,sauce,150.0,3
+gemini-3.1-pro,53,crab,90.0,2
+gemini-3.1-pro,54,fish,120.0,3
+gemini-3.1-pro,55,shellfish,80.0,2
+gemini-3.1-pro,56,shrimp,100.0,3
+gemini-3.1-pro,57,soup,40.0,2
+gemini-3.1-pro,58,bread,250.0,4
+gemini-3.1-pro,59,corn,90.0,2
+gemini-3.1-pro,60,hamburg,250.0,4
+gemini-3.1-pro,61,pizza,260.0,4
+gemini-3.1-pro,62,hanamaki baozi,250.0,4
+gemini-3.1-pro,63,wonton dumplings,200.0,4
+gemini-3.1-pro,64,pasta,130.0,3
+gemini-3.1-pro,65,noodles,130.0,3
+gemini-3.1-pro,66,rice,130.0,3
+gemini-3.1-pro,67,pie,300.0,4
+gemini-3.1-pro,68,tofu,80.0,2
+gemini-3.1-pro,69,eggplant,25.0,1
+gemini-3.1-pro,70,potato,80.0,2
+gemini-3.1-pro,71,garlic,150.0,3
+gemini-3.1-pro,72,cauliflower,25.0,1
+gemini-3.1-pro,73,tomato,20.0,1
+gemini-3.1-pro,74,kelp,40.0,2
+gemini-3.1-pro,75,seaweed,40.0,2
+gemini-3.1-pro,76,spring onion,30.0,1
+gemini-3.1-pro,77,rape,20.0,1
+gemini-3.1-pro,78,ginger,80.0,2
+gemini-3.1-pro,79,okra,30.0,1
+gemini-3.1-pro,80,lettuce,15.0,1
+gemini-3.1-pro,81,pumpkin,25.0,1
+gemini-3.1-pro,82,cucumber,15.0,1
+gemini-3.1-pro,83,white radish,20.0,1
+gemini-3.1-pro,84,carrot,40.0,2
+gemini-3.1-pro,85,asparagus,20.0,1
+gemini-3.1-pro,86,bamboo shoots,25.0,1
+gemini-3.1-pro,87,broccoli,35.0,1
+gemini-3.1-pro,88,celery stick,15.0,1
+gemini-3.1-pro,89,cilantro mint,20.0,1
+gemini-3.1-pro,90,snow peas,40.0,2
+gemini-3.1-pro,91,cabbage,25.0,1
+gemini-3.1-pro,92,bean sprouts,30.0,1
+gemini-3.1-pro,93,onion,40.0,2
+gemini-3.1-pro,94,pepper,30.0,1
+gemini-3.1-pro,95,green beans,30.0,1
+gemini-3.1-pro,96,French beans,30.0,1
+gemini-3.1-pro,97,king oyster mushroom,35.0,1
+gemini-3.1-pro,98,shiitake,35.0,1
+gemini-3.1-pro,99,enoki mushroom,35.0,1
+gemini-3.1-pro,100,oyster mushroom,35.0,1
+gemini-3.1-pro,101,white button mushroom,20.0,1
+gemini-3.1-pro,102,salad,20.0,1
+gemini-3.1-pro,103,other ingredients,150.0,3
+gpt-6,1,candy,400.0,5
+gpt-6,2,egg tart,300.0,4
+gpt-6,3,french fries,310.0,4
+gpt-6,4,chocolate,550.0,5
+gpt-6,5,biscuit,450.0,5
+gpt-6,6,popcorn,380.0,5
+gpt-6,7,pudding,120.0,3
+gpt-6,8,ice cream,210.0,4
+gpt-6,9,cheese butter,650.0,5
+gpt-6,10,cake,350.0,4
+gpt-6,11,wine,85.0,2
+gpt-6,12,milkshake,120.0,3
+gpt-6,13,coffee,2.0,1
+gpt-6,14,juice,45.0,2
+gpt-6,15,milk,60.0,2
+gpt-6,16,tea,1.0,1
+gpt-6,17,almond,580.0,5
+gpt-6,18,red beans,125.0,3
+gpt-6,19,cashew,550.0,5
+gpt-6,20,dried cranberries,325.0,4
+gpt-6,21,soy,170.0,3
+gpt-6,22,walnut,650.0,5
+gpt-6,23,peanut,570.0,5
+gpt-6,24,egg,155.0,3
+gpt-6,25,apple,52.0,2
+gpt-6,26,date,280.0,4
+gpt-6,27,apricot,48.0,2
+gpt-6,28,avocado,160.0,3
+gpt-6,29,banana,89.0,2
+gpt-6,30,strawberry,32.0,1
+gpt-6,31,cherry,63.0,2
+gpt-6,32,blueberry,57.0,2
+gpt-6,33,raspberry,52.0,2
+gpt-6,34,mango,60.0,2
+gpt-6,35,olives,145.0,3
+gpt-6,36,peach,39.0,1
+gpt-6,37,lemon,29.0,1
+gpt-6,38,pear,57.0,2
+gpt-6,39,fig,74.0,2
+gpt-6,40,pineapple,50.0,2
+gpt-6,41,grape,69.0,2
+gpt-6,42,kiwi,61.0,2
+gpt-6,43,melon,34.0,1
+gpt-6,44,orange,47.0,2
+gpt-6,45,watermelon,30.0,1
+gpt-6,46,steak,250.0,4
+gpt-6,47,pork,240.0,4
+gpt-6,48,chicken duck,220.0,4
+gpt-6,49,sausage,320.0,4
+gpt-6,50,fried meat,300.0,4
+gpt-6,51,lamb,280.0,4
+gpt-6,52,sauce,80.0,2
+gpt-6,53,crab,100.0,2
+gpt-6,54,fish,130.0,3
+gpt-6,55,shellfish,100.0,2
+gpt-6,56,shrimp,100.0,2
+gpt-6,57,soup,40.0,2
+gpt-6,58,bread,265.0,4
+gpt-6,59,corn,96.0,2
+gpt-6,60,hamburg,250.0,4
+gpt-6,61,pizza,270.0,4
+gpt-6,62,hanamaki baozi,220.0,4
+gpt-6,63,wonton dumplings,200.0,3
+gpt-6,64,pasta,160.0,3
+gpt-6,65,noodles,140.0,3
+gpt-6,66,rice,130.0,3
+gpt-6,67,pie,320.0,4
+gpt-6,68,tofu,80.0,2
+gpt-6,69,eggplant,35.0,1
+gpt-6,70,potato,87.0,2
+gpt-6,71,garlic,149.0,3
+gpt-6,72,cauliflower,25.0,1
+gpt-6,73,tomato,18.0,1
+gpt-6,74,kelp,43.0,2
+gpt-6,75,seaweed,45.0,2
+gpt-6,76,spring onion,32.0,1
+gpt-6,77,rape,35.0,1
+gpt-6,78,ginger,80.0,2
+gpt-6,79,okra,33.0,1
+gpt-6,80,lettuce,15.0,1
+gpt-6,81,pumpkin,26.0,1
+gpt-6,82,cucumber,15.0,1
+gpt-6,83,white radish,18.0,1
+gpt-6,84,carrot,41.0,2
+gpt-6,85,asparagus,20.0,1
+gpt-6,86,bamboo shoots,27.0,1
+gpt-6,87,broccoli,34.0,1
+gpt-6,88,celery stick,16.0,1
+gpt-6,89,cilantro mint,35.0,1
+gpt-6,90,snow peas,42.0,2
+gpt-6,91,cabbage,25.0,1
+gpt-6,92,bean sprouts,31.0,1
+gpt-6,93,onion,40.0,2
+gpt-6,94,pepper,30.0,1
+gpt-6,95,green beans,35.0,1
+gpt-6,96,French beans,31.0,1
+gpt-6,97,king oyster mushroom,35.0,1
+gpt-6,98,shiitake,35.0,1
+gpt-6,99,enoki mushroom,37.0,1
+gpt-6,100,oyster mushroom,33.0,1
+gpt-6,101,white button mushroom,22.0,1
+gpt-6,102,salad,50.0,2
+gpt-6,103,other ingredients,100.0,3

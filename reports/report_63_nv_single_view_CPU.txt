@@ -1,0 +1,52 @@
+==============================================================================================================
+REPORT — 63_nv_single_view_CPU
+==============================================================================================================
+generated : 2026-11-05T20:14:54
+config    : {'table': 'energy_density_table_sr28.csv', 'n_boot': 5000, 'n_big': 10000, 'n_cross_boot': 1000, 'draws': 30, 'n_joint': 300, 'seed': 42, 'budget': 0.1}
+
+STATUS
+  GA: OK
+
+KEY
+  GA lead over 200 one-view draws (W, composition k=5): median +0.81, 2.5-97.5% -0.93 to +2.88
+  GA views per dish: {4: 170, 3: 36, 2: 9, 1: 2}
+
+GA_single_view
+--------------------------------------------------------------------------------------------------------------
+                                     subset  images target               measure    rate   fwIoU    lead      lo     hi  p_plus
+  all views (as reported), dishes resampled     808      W EWAE k=5, composition 44.0393 44.9410  0.9017 -0.5124 2.2704  0.2159
+  all views (as reported), dishes resampled     808      W        EWAE k=5, SR28 44.3742 44.9410  0.5668 -0.8860 1.9509  0.4418
+  all views (as reported), dishes resampled     808      W unweighted area error 44.0578 44.9410  0.8832  0.0593 1.6718  0.0340
+  all views (as reported), dishes resampled     808      S EWAE k=5, composition 20.3510 24.2585  3.9075  2.5118 5.3711  0.0010
+  all views (as reported), dishes resampled     808      S        EWAE k=5, SR28 23.1664 24.2585  1.0921 -0.5527 2.6756  0.1899
+  all views (as reported), dishes resampled     808      S unweighted area error 20.2759 24.2585  3.9826  3.0661 4.9030  0.0010
+               view position 1 of each dish     217      W EWAE k=5, composition 46.0829 45.6057 -0.4773 -2.8637 1.8771  0.6807
+               view position 1 of each dish     217      W        EWAE k=5, SR28 45.9740 45.6057 -0.3683 -2.7395 1.9535  0.7446
+               view position 1 of each dish     217      W unweighted area error 45.4965 45.6057  0.1092 -1.3574 1.6068  0.9245
+               view position 1 of each dish     217      S EWAE k=5, composition 20.9513 24.2265  3.2752  1.1846 5.3164  0.0040
+               view position 1 of each dish     217      S        EWAE k=5, SR28 23.6786 24.2265  0.5479 -1.6794 2.7943  0.6497
+               view position 1 of each dish     217      S unweighted area error 20.0231 24.2265  4.2034  2.8238 5.5964  0.0010
+               view position 2 of each dish     215      W EWAE k=5, composition 41.9837 44.7583  2.7745  0.3654 5.2999  0.0260
+               view position 2 of each dish     215      W        EWAE k=5, SR28 42.0169 44.7583  2.7413  0.3318 5.2658  0.0290
+               view position 2 of each dish     215      W unweighted area error 43.8185 44.7583  0.9397 -0.4792 2.2941  0.1729
+               view position 2 of each dish     215      S EWAE k=5, composition 20.4685 25.1703  4.7018  2.7409 6.8288  0.0010
+               view position 2 of each dish     215      S        EWAE k=5, SR28 23.4590 25.1703  1.7112 -0.3494 3.7890  0.1159
+               view position 2 of each dish     215      S unweighted area error 21.1864 25.1703  3.9839  2.6705 5.2898  0.0010
+               view position 3 of each dish     206      W EWAE k=5, composition 44.9376 45.4230  0.4854 -1.7515 2.7397  0.6857
+               view position 3 of each dish     206      W        EWAE k=5, SR28 45.9858 45.4230 -0.5628 -2.8953 1.8035  0.6567
+               view position 3 of each dish     206      W unweighted area error 44.0187 45.4230  1.4043 -0.0867 2.7913  0.0630
+               view position 3 of each dish     206      S EWAE k=5, composition 19.9376 23.4050  3.4674  1.4390 5.4612  0.0040
+               view position 3 of each dish     206      S        EWAE k=5, SR28 23.2877 23.4050  0.1173 -2.0549 2.2716  0.9335
+               view position 3 of each dish     206      S unweighted area error 19.2268 23.4050  4.1782  2.8259 5.4789  0.0010
+               view position 4 of each dish     170      W EWAE k=5, composition 42.9412 43.7395  0.7983 -1.8697 3.3824  0.5667
+               view position 4 of each dish     170      W        EWAE k=5, SR28 43.3613 43.7395  0.3782 -2.3950 3.0257  0.8176
+               view position 4 of each dish     170      W unweighted area error 42.5720 43.7395  1.1675 -0.4928 2.8069  0.1699
+               view position 4 of each dish     170      S EWAE k=5, composition 19.9370 24.1807  4.2437  1.5756 6.7232  0.0050
+               view position 4 of each dish     170      S        EWAE k=5, SR28 21.9958 24.1807  2.1849 -0.5672 4.7899  0.1109
+               view position 4 of each dish     170      S unweighted area error 20.7186 24.1807  3.4620  1.8444 5.1050  0.0010
+                   one random view per dish     217      W EWAE k=5, composition 43.9928 43.9105 -0.0823 -2.5021 2.3210  0.9525
+                   one random view per dish     217      W        EWAE k=5, SR28 44.5432 43.9105 -0.6327 -3.0527 1.7446  0.6017
+                   one random view per dish     217      W unweighted area error 43.5062 43.9105  0.4043 -1.0535 1.8452  0.5577
+                   one random view per dish     217      S EWAE k=5, composition 20.1777 23.0579  2.8802  0.6900 5.1350  0.0090
+                   one random view per dish     217      S        EWAE k=5, SR28 23.4239 23.0579 -0.3659 -2.6049 1.9586  0.7416
+                   one random view per dish     217      S unweighted area error 19.0288 23.0579  4.0291  2.7485 5.4970  0.0010

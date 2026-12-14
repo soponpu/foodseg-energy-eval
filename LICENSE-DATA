@@ -1,0 +1,46 @@
+The data tables in this repository are licensed under the Creative Commons Attribution 4.0 International
+license (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/ :
+
+  data/energy_density_table_sr28.csv         (the kcal values are USDA SR28 values, works of the U.S. Government in
+                                              the public domain; the CC BY grant covers the matching and the bands)
+  data/energy_density_table_sr28_cooked.csv  (as above)
+  data/foodseg103_sr28_mapping.csv
+  data/nutrition5k_sr28_screen.csv
+  data/energy_density_table.csv
+  data/mfr_sr28_mapping.csv
+  data/myfoodrepo/mfr_energy_density_table.csv
+  data/myfoodrepo/mfr_energy_density_table_sr28.csv
+  data/myfoodrepo/mfr_classes_by_area.csv
+  data/myfoodrepo/mfr_eval_images.csv
+  data/llm_band_elicitation*.csv
+  data/nutrition5k_ingredient_densities.csv
+  data/sr28_second_coder_sheet.csv, data/sr28_second_coder_round*.csv, data/sr28_second_coder_feedback_round*.csv,
+  data/energy_density_table_coder2*.csv
+  docs/criteria_fixed_in_advance.md, docs/llm_band_elicitation_prompt.md
+  reports/
+  the cached pixel counts distributed as cache_area_counts.zip and weighed_counts.zip (release assets)
+
+data/sr28_energy.csv is an extract of USDA SR28 (food description and energy), a work of the U.S. Government in
+the public domain; it is not covered by the CC BY 4.0 grant above.
+
+Exceptions: the per-image class areas derived from FoodSeg103 (zoo11_cropfull.npz, old8_crop.npz, boundary_*.npz,
+strong_counts.npz, mask2former_swin_l_hr_counts.npz, and foodseg_on_n5k_counts.npz and swinl_on_n5k_counts.npz, which are
+counts on Nutrition5k images from models trained on FoodSeg103) are licensed
+under the Creative Commons Attribution-NonCommercial 4.0 International license (CC BY-NC 4.0),
+https://creativecommons.org/licenses/by-nc/4.0/ , as the FoodSeg103 images are for non-commercial research. nvreal_counts.npz, nvreal_counts_1.npz and confusion_counts_1.npz in weighed_counts.zip are derived
+from NutritionVerse-Real and are licensed under CC BY-NC-SA 4.0, as the source dataset.
+data/nutritionverse_real/nutritionverse_dish_metadata3.csv is redistributed unchanged from NutritionVerse-Real (Kaggle
+nutritionverse/nutritionverse-real, version 2) under its license, CC BY-NC-SA 4.0,
+https://creativecommons.org/licenses/by-nc-sa/4.0/ ; it is not covered by the CC BY 4.0 grant above.
+
+The fine-tuned network weights attached to the GitHub release are not covered by CC BY 4.0. They are released for
+non-commercial research only, under the terms of their training data (FoodSeg103, MyFoodRepo) and of the pre-trained
+weights they start from (listed in README.md, section Licenses).
+
+Copyright (c) 2026 Sopon Phumeechanya and Parichat Sermwuthisarn.
+
+Please cite the article listed in CITATION.cff when using these data or weights. data/nutrition5k_ingredient_densities.csv is derived
+from the Nutrition5k dish metadata (Thames et al., CVPR 2021; CC BY 4.0). The cached pixel counts are per-image class
+areas derived from FoodSeg103, MyFoodRepo (CC BY 4.0), Nutrition5k with the annotations of Hand et al. (CC BY 4.0) and
+NutritionVerse-Real; the images and masks of these datasets remain under the terms set by their authors and are not
+redistributed here.

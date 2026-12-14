@@ -1,0 +1,92 @@
+==============================================================================================================
+REPORT — 55_weighed_dish_controls_d_CPU
+==============================================================================================================
+generated : 2026-11-05T20:14:24
+config    : {'table': 'energy_density_table_sr28.csv', 'n_boot': 5000, 'n_big': 10000, 'n_cross_boot': 1000, 'draws': 30, 'n_joint': 300, 'seed': 42, 'budget': 0.1}
+
+STATUS
+  X: OK
+  Y: OK
+  Z: OK
+  AA: OK
+  AB: OK
+
+KEY
+  AA Nutrition5k: Spearman over networks, mean signed EWAE vs mean signed S; vs mean signed W; sign agreement with S: 0.45; 0.45; 6/8
+  AA NutritionVerse-Real: Spearman over networks, mean signed EWAE vs mean signed S; vs mean signed W; sign agreement with S: 0.60; 0.60; 4/8
+  AB NutritionVerse-Real scale-normalized estimator: perfect-mask median absolute error: 30.6%
+
+X_twoway_rows
+--------------------------------------------------------------------------------------------------------------
+                                 row     interval
+                    N5k inversion, W   [1.0, 4.9]
+  N5k inversion, W, pairs >= 25 kcal  [-1.4, 6.7]
+     N5k dish total, >5% unannotated  [-6.1, 0.2]
+      N5k inversion, S (composition)  [7.8, 22.1]
+       NV inversion, S (composition) [-2.3, 10.8]
+               released inversion, T  [7.7, 11.0]
+                   ours inversion, T  [7.6, 11.6]
+             MyFoodRepo inversion, A [13.8, 16.6]
+
+Y_tolerance
+--------------------------------------------------------------------------------------------------------------
+                                 set   threshold  comparisons    EWAE   fwIoU               lead
+                       Nutrition5k W  0% of dish        27150 41.2937 44.2652    +3.0 [1.5, 4.4]
+                       Nutrition5k W  5% of dish        11221 33.1165 37.5100    +4.4 [2.6, 6.2]
+                       Nutrition5k W 10% of dish         7511 28.8510 33.2712    +4.4 [2.4, 6.6]
+                       Nutrition5k W 20% of dish         4588 23.6922 27.9207    +4.2 [1.8, 6.7]
+                       Nutrition5k S  0% of dish        27148 14.1599 29.0371 +14.9 [13.7, 16.1]
+                       Nutrition5k S  5% of dish        10367 11.6909 15.8291    +4.1 [2.4, 5.8]
+                       Nutrition5k S 10% of dish         7257 10.1282 13.3526    +3.2 [1.2, 5.2]
+                       Nutrition5k S 20% of dish         4853  8.2011 10.7356    +2.5 [0.2, 4.8]
+               NutritionVerse-Real W  0% of dish        22623 44.0393 44.9410   +0.9 [-0.5, 2.3]
+               NutritionVerse-Real W  5% of dish        11334 41.0535 41.6975   +0.6 [-1.2, 2.5]
+               NutritionVerse-Real W 10% of dish         8526 39.2798 39.1039   -0.2 [-2.2, 1.7]
+               NutritionVerse-Real W 20% of dish         6107 37.5143 35.7786   -1.7 [-3.8, 0.2]
+               NutritionVerse-Real S  0% of dish        22623 20.3510 24.2585    +3.9 [2.5, 5.4]
+               NutritionVerse-Real S  5% of dish        10501 12.1893  8.0183  -4.2 [-5.7, -2.5]
+               NutritionVerse-Real S 10% of dish         8318 10.6155  5.4460  -5.2 [-6.8, -3.5]
+               NutritionVerse-Real S 20% of dish         6281  9.5367  3.9643  -5.6 [-7.4, -3.7]
+  FoodSeg103 models on Nutrition5k W  0% of dish        27148 36.1242 41.8079    +5.7 [4.2, 7.3]
+  FoodSeg103 models on Nutrition5k W  5% of dish        20591 34.0294 40.2652    +6.2 [4.4, 8.0]
+  FoodSeg103 models on Nutrition5k W 10% of dish        16132 32.9345 40.2554    +7.3 [5.3, 9.3]
+  FoodSeg103 models on Nutrition5k W 20% of dish        10352 32.0904 39.7218   +7.6 [5.1, 10.1]
+
+Z_variance_decomposition
+--------------------------------------------------------------------------------------------------------------
+                  set  categories  var_log_kcal_per_g  var_log_g_per_px_between  cov_term  var_log_kcal_per_px  share_from_kcal_per_g  within_SD_log_g_per_px  spearman_kcal_per_g_vs_kcal_per_px                       predicted_rank_agreement_note
+          Nutrition5k          39              1.0144                    0.2959    0.0400               1.3503                 0.7512                  0.6659                              0.9000 ratio var(kcal/g) / [var(kcal/g) + var(g/px)]: 0.77
+  NutritionVerse-Real          34              0.5926                    0.4036   -0.0661               0.9300                 0.6372                  0.5744                              0.6468 ratio var(kcal/g) / [var(kcal/g) + var(g/px)]: 0.59
+
+AA_signed_bias
+--------------------------------------------------------------------------------------------------------------
+                  set  network  mean_signed_W_kcal  mean_signed_S_kcal  mean_signed_EWAE
+          Nutrition5k        0            -18.0005             -8.6136         -522.3694
+          Nutrition5k        1            -13.1258             -3.7389          -86.5768
+          Nutrition5k        2            -10.5928             -1.2059          -46.7003
+          Nutrition5k        3             -8.7757              0.6112          402.6595
+          Nutrition5k        4            -12.8822             -3.4953         -248.2014
+          Nutrition5k        5            -17.8166             -8.4297          595.2978
+          Nutrition5k        6            -10.8018             -1.4149           31.3178
+          Nutrition5k        7             -8.5828              0.8041          481.1266
+  NutritionVerse-Real        0            169.3857             23.0956        -1212.3746
+  NutritionVerse-Real        1             21.6538           -124.6362        -7748.4539
+  NutritionVerse-Real        2            150.7638              4.4737         -423.8901
+  NutritionVerse-Real        3            165.6499             19.3598          506.9850
+  NutritionVerse-Real        4            151.4481              5.1580         -635.5650
+  NutritionVerse-Real        5            -16.3208           -162.6108        -6132.8629
+  NutritionVerse-Real        6            155.3863              9.0962         -261.3661
+  NutritionVerse-Real        7            169.0514             22.7613          913.4979
+
+AB_power_and_scale
+--------------------------------------------------------------------------------------------------------------
+                  set                             estimator                                measure  inversion   lead over fwIoU
+          Nutrition5k                             power law                                  fwIoU    44.5414               NaN
+          Nutrition5k                             power law                      EWAE k=5 (linear)    42.8077   +1.7 [0.4, 3.1]
+          Nutrition5k                             power law        power-law EWAE k=5, composition    41.3039   +3.2 [1.7, 4.9]
+          Nutrition5k                             power law power-law, estimator's own table (= S)    40.1952   +4.3 [2.6, 6.3]
+  NutritionVerse-Real                             power law                                  fwIoU    34.5224               NaN
+  NutritionVerse-Real                             power law                      EWAE k=5 (linear)    38.9692 -4.4 [-5.8, -3.0]
+  NutritionVerse-Real                             power law        power-law EWAE k=5, composition    27.6842   +6.8 [5.1, 8.5]
+  NutritionVerse-Real                             power law power-law, estimator's own table (= S)    23.2418 +11.3 [9.3, 13.3]
+  NutritionVerse-Real scale-normalized (share of food area)                      EWAE k=5 vs fwIoU    43.6547  +0.7 [-0.8, 2.3]

@@ -1,0 +1,185 @@
+==============================================================================================================
+REPORT — 71_plate_chains_CPU
+==============================================================================================================
+generated : 2026-12-09T18:26:11
+config    : {'table': 'energy_density_table_sr28.csv', 'n_boot': 5000, 'n_big': 10000, 'n_cross_boot': 1000, 'draws': 30, 'n_joint': 300, 'seed': 42, 'budget': 0.1}
+
+STATUS
+  A: OK
+  B: OK
+  C: OK
+  D: OK
+  E: OK
+  F: OK
+  G: OK
+  H: OK
+  I: OK
+
+KEY
+  A chains (all 1,056 annotated dishes): 306 incremental links, 750 chains
+  A chains among the 970 evaluated dishes: 685 chains; sizes {1: np.int64(490), 2: np.int64(138), 3: np.int64(36), 4: np.int64(11), 5: np.int64(8), 6: np.int64(2)}; dishes in multi-dish chains 480
+  A N5k run 2: chains spread over more than one fold: 163 chains; 415 of 970 test dishes have a sibling in another fold
+  A N5k new folds: chains spread over more than one fold: 169 chains; 427 of 970 test dishes have a sibling in another fold
+  B family (e) with chain p-values (C1, C2, C3): 0.0006, 0.0200, 0.0036
+  G released: share of splits picking the deployment-best model: fwIoU 96.8%, EWAE 83.2%, EWAE / plate energy 68.8%, target T 94.0%, target T / plate energy 66.7%
+  G released: mean target of the two lowest-error models and their gap (%): 3067843, 3210026; gap 4.63%
+  G released: share of the summed target held by the 10% largest plates: 25.0%
+  H slope of log grams on log pixels within categories: OLS 0.744; orthogonal 1.046; reverse regression 1.433; r 0.721; units 2349
+  I SR28 / dish per-gram, per category: categories 40; within 2%: 4; within 10%: 15; median ratio 1.00; rank correlation 0.899
+
+B_chain_cluster
+--------------------------------------------------------------------------------------------------------------
+            set     target                 ranking  reference    lead  dish_lo  dish_hi  p_dish  chain_lo  chain_hi  p_chain  width_ratio
+      N5k run 2          W EWAE k=5, dish per-gram      fwIoU  2.9715   1.4890   4.5115  0.0004    1.4121    4.5043   0.0002       1.0230
+      N5k run 2          W          EWAE k=5, SR28      fwIoU  2.3084   0.8013   3.8717  0.0032    0.7593    3.8442   0.0026       1.0047
+      N5k run 2          W EWAE k=5, dish per-gram AbsAreaErr  2.7554   1.6169   3.9047  0.0002    1.5674    3.9650   0.0002       1.0480
+      N5k run 2          W          EWAE k=5, SR28 AbsAreaErr  2.0923   0.9575   3.2276  0.0008    0.9483    3.2767   0.0006       1.0257
+  N5k new folds          W  estimator's own change      fwIoU  3.7995   2.1154   5.4862  0.0002    2.0378    5.5683   0.0002       1.0474
+  N5k new folds          W          EWAE k=5, SR28      fwIoU  1.8981   0.3688   3.4097  0.0160    0.3537    3.4458   0.0200       1.0168
+  N5k new folds          W          EWAE k=5, SR28 AbsAreaErr  1.9091   0.7261   3.0696  0.0010    0.7090    3.1658   0.0018       1.0484
+      N5k run 2          S          EWAE k=5, SR28 AbsAreaErr  6.5495   5.5109   7.5991  0.0002    5.4874    7.6277   0.0002       1.0250
+      N5k run 2          S          EWAE k=5, SR28      fwIoU 16.0117  14.7781  17.2315  0.0002   14.7841   17.2188   0.0002       0.9924
+      N5k run 2 dish total EWAE k=5, dish per-gram      fwIoU  0.0761  -1.4420   1.6218  0.9121   -1.4815    1.6832   0.9181       1.0329
+      N5k run 2 W coverage EWAE k=5, dish per-gram      fwIoU -0.5019      NaN      NaN     NaN   -2.7438    1.8476   0.7096          NaN
+
+B2_chains_and_networks
+--------------------------------------------------------------------------------------------------------------
+            set target                 ranking  reference      lo      hi
+      N5k run 2      W EWAE k=5, dish per-gram      fwIoU  0.9985  4.9411
+      N5k run 2      W          EWAE k=5, SR28      fwIoU  0.3395  4.2937
+  N5k new folds      W  estimator's own change      fwIoU  1.4764  6.2536
+  N5k new folds      W          EWAE k=5, SR28      fwIoU -0.2461  4.1769
+      N5k run 2      S          EWAE k=5, SR28 AbsAreaErr  4.6287  8.7538
+  N5k new folds      W EWAE k=5, dish per-gram      fwIoU -0.0944  4.7272
+      N5k run 2      S EWAE k=5, dish per-gram      fwIoU  7.9382 22.4200
+      N5k run 2      S          EWAE k=5, SR28      fwIoU  9.7672 23.2053
+
+B3_global_holm_chains
+--------------------------------------------------------------------------------------------------------------
+                                     criterion      p  holm_all
+                  19 released coverage vs mIoU 0.0020    0.0400
+             23-24 MyFoodRepo coverage vs mIoU 0.0020    0.0400
+      30 Nutrition5k inversion (run 2, chains) 0.0002    0.0054
+       30 Nutrition5k coverage (run 2, chains) 0.7096    1.0000
+            32 current architectures inversion 0.0020    0.0400
+                      32 SegFormer-B5 coverage 0.0020    0.0400
+                       32 Mask2Former coverage 0.0020    0.0400
+        32 label-free vs entropy, SegFormer-B5 0.1300    1.0000
+         32 label-free vs entropy, Mask2Former 0.6500    1.0000
+                  34 53-mIoU network inversion 0.0020    0.0400
+                   34 53-mIoU network coverage 0.2400    1.0000
+           35 MyFoodRepo Mask2Former inversion 0.0020    0.0400
+            35 MyFoodRepo Mask2Former coverage 0.0020    0.0400
+              37 NutritionVerse-Real inversion 0.2100    1.0000
+               37 NutritionVerse-Real coverage 0.9500    1.0000
+          44 MyFoodRepo SegFormer-B5 inversion 0.0020    0.0400
+           44 MyFoodRepo SegFormer-B5 coverage 0.0020    0.0400
+   49 FoodSeg103 models inversion (dish level) 0.0002    0.0054
+                 49 FoodSeg103 models coverage 0.0580    0.5220
+      57 D1 second seed inversion (dish level) 0.0010    0.0220
+  57 D2 depth estimator inversion (dish level) 0.0002    0.0054
+                57 D3 depth estimator coverage 0.1700    1.0000
+            66 C1 own change vs fwIoU (chains) 0.0002    0.0054
+             66 C2 SR28 EWAE vs fwIoU (chains) 0.0200    0.2000
+        66 C3 SR28 EWAE vs area error (chains) 0.0018    0.0378
+       68 P1 Swin-L EWAE vs fwIoU (dish level) 0.0002    0.0054
+               68 P2 Swin-L EWAE vs food fwIoU 0.3612    1.0000
+
+C_sibling_free
+--------------------------------------------------------------------------------------------------------------
+            set                 ranking reference  dishes  chains   lead      lo     hi  median_abs_b_pct_kept  median_abs_b_pct_other
+      N5k run 2 EWAE k=5, dish per-gram     fwIoU     555     522 3.4264  1.2638 5.5691                20.7453                 16.5785
+      N5k run 2          EWAE k=5, SR28     fwIoU     555     522 3.0851  0.9672 5.2382                20.7453                 16.5785
+      N5k run 2  estimator's own change     fwIoU     555     522 5.3992  3.1209 7.8256                20.7453                 16.5785
+  N5k new folds EWAE k=5, dish per-gram     fwIoU     543     516 2.9360  0.9155 4.8420                20.4588                 16.7394
+  N5k new folds          EWAE k=5, SR28     fwIoU     543     516 1.9585 -0.1732 3.9188                20.4588                 16.7394
+  N5k new folds  estimator's own change     fwIoU     543     516 4.9544  2.6250 7.1733                20.4588                 16.7394
+
+D_share_of_overestimates
+--------------------------------------------------------------------------------------------------------------
+            set                 ranking  share_pos  lead_neg  lead_pos  crossing_share_pos  crossing_lo  crossing_hi
+      N5k run 2 EWAE k=5, dish per-gram    50.6186   -3.8297    9.6067             28.5026      14.3958      39.6257
+      N5k run 2          EWAE k=5, SR28    50.6186   -3.9267    8.3914             31.8776      16.0007      43.7135
+  N5k new folds EWAE k=5, dish per-gram    49.5876   -4.4216    9.2261             32.3978      19.0084      43.7706
+  N5k new folds          EWAE k=5, SR28    49.5876   -5.6563    9.5782             37.1282      26.5188      47.3726
+             NV EWAE k=5, dish per-gram    57.9208   -3.7500    4.2815             46.6914      27.4433      63.8562
+             NV          EWAE k=5, SR28    57.9208   -5.0764    4.6672             52.0998      36.9402      66.9113
+
+E_ordering_controls
+--------------------------------------------------------------------------------------------------------------
+            set                                                control    EWAE   fwIoU   lead      lo     hi
+      N5k run 2                              SR28, five quantile bands 41.9568 44.2652 2.3084  0.6820 3.7822
+      N5k run 2                                          SR28 unbanded 41.5110 44.2652 2.7542  1.2504 4.1990
+      N5k run 2                                             SR28 ranks 42.2272 44.2652 2.0380  0.6014 3.4886
+      N5k run 2                           SR28, five equal-width bands 43.0524 44.2652 1.2128 -0.2857 2.6285
+      N5k run 2 fresh log-normal values in SR28 order (30), five bands     NaN 44.2652 2.0893  1.8495 2.2562
+      N5k run 2                      dish per-gram minus SR28 (paired)     NaN     NaN 0.6631 -0.0782 1.4351
+  N5k new folds                              SR28, five quantile bands 42.4199 44.3180 1.8981  0.3435 3.4726
+  N5k new folds                                          SR28 unbanded 42.5951 44.3180 1.7229  0.1121 3.2383
+  N5k new folds                                             SR28 ranks 42.5215 44.3180 1.7966  0.2400 3.3436
+  N5k new folds                           SR28, five equal-width bands 43.6370 44.3180 0.6810 -0.8572 2.1945
+  N5k new folds fresh log-normal values in SR28 order (30), five bands     NaN 44.3180 1.5453  1.2749 2.0892
+  N5k new folds                      dish per-gram minus SR28 (paired)     NaN     NaN 0.4478 -0.3697 1.2706
+
+F_model_level_tau
+--------------------------------------------------------------------------------------------------------------
+                set measure  models    tau      lo  hi
+   released (11), T    mIoU      11 0.8182  0.4582 1.0
+   released (11), T   fwIoU      11 0.8909  0.6444 1.0
+   released (11), T    EWAE      11 0.8545  0.4998 1.0
+        ours (8), T    mIoU       8 1.0000  1.0000 1.0
+        ours (8), T   fwIoU       8 0.8571  0.4286 1.0
+        ours (8), T    EWAE       8 1.0000  1.0000 1.0
+  MyFoodRepo (8), A    mIoU       8 1.0000  1.0000 1.0
+  MyFoodRepo (8), A   fwIoU       8 1.0000  1.0000 1.0
+  MyFoodRepo (8), A    EWAE       8 1.0000  1.0000 1.0
+   N5k run 2 (8), W    mIoU       8 0.7857  0.2500 1.0
+   N5k run 2 (8), W   fwIoU       8 0.7143  0.2174 1.0
+   N5k run 2 (8), W    EWAE       8 0.6429  0.1304 1.0
+          NV (8), W    mIoU       8 0.6429 -0.0447 1.0
+          NV (8), W   fwIoU       8 0.6429 -0.1206 1.0
+          NV (8), W    EWAE       8 0.7857  0.2500 1.0
+
+I_sr28_vs_dish_table
+--------------------------------------------------------------------------------------------------------------
+            category  sr28  dish_per_gram  ratio  matched
+      salad_prepared  14.0        77.5681 0.1805     True
+               bacon 238.0       541.0000 0.4399     True
+             dessert 207.0       422.8664 0.4895     True
+             peppers  20.0        39.7835 0.5027     True
+        leafy_greens  13.0        24.5155 0.5303     True
+      root_vegetable  24.5        40.9974 0.5976     True
+              yogurt  61.0        88.6522 0.6881     True
+         cruciferous  23.0        31.7961 0.7234     True
+               tuber  86.0       106.7534 0.8056     True
+     vegetable_other  19.0        22.2459 0.8541     True
+          fruit_tree  52.0        58.4612 0.8895     True
+         fruit_other  69.0        77.5681 0.8895     True
+                corn  96.0       105.6543 0.9086     True
+              tomato  18.0        19.7687 0.9105     True
+     alium_vegetable  40.0        42.2948 0.9457     True
+       legumes_other 150.0       157.3163 0.9535     True
+            meat_red 238.0       248.0565 0.9595     True
+               melon  32.0        32.8856 0.9731     True
+               pizza 266.0       268.2024 0.9918     True
+          nuts_seeds 573.0       576.6738 0.9936     True
+                herb  23.0        22.9532 1.0020     True
+                rice 130.0       129.5390 1.0036     True
+               berry  52.0        50.7741 1.0241     True
+         grain_other 134.0       130.0458 1.0304     True
+                 egg 155.0       149.0452 1.0400     True
+                tofu  78.0        73.0000 1.0685     True
+         fruit_fatty 137.5       125.4516 1.0960     True
+       legumes_green  35.0        31.7485 1.1024     True
+               bread 266.0       236.6175 1.1242     True
+             sausage 325.0       284.9818 1.1404     True
+      fruit_tropical  60.0        49.1598 1.2205     True
+               pasta 158.0       128.2650 1.2318     True
+             poultry 223.0       176.7867 1.2614     True
+     squash_eggplant  27.5        20.8019 1.3220     True
+            cucumber  15.0        10.0000 1.5000     True
+            mushroom  33.0        22.0000 1.5000     True
+                fish 206.0       115.9568 1.7765     True
+              cheese 404.0       162.9361 2.4795     True
+  condiment_dressing 101.0        40.5608 2.4901     True
+          egg_whites 155.0        52.0000 2.9808     True

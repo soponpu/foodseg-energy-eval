@@ -1,0 +1,264 @@
+rank,label,name_readable,is_drink,gt_pixels,cum_share,old_kcal,sr28_ndb_number,sr28_description,sr28_kcal,match_quality,note
+1,362,Water,True,1.3842461e+07,0.05646756,0,14411,"Beverages, water, tap, drinking",0,exact,"drinking tap water, 0 kcal"
+2,41,"Salad, leaf / salad, green",False,1.1605572e+07,0.10381017,15,11253,"Lettuce, green leaf, raw",15,exact,"green leaf lettuce, raw"
+3,221,"Bread, white",False,8.608889e+06,0.13892841,265,18069,"Bread, white, commercially prepared (includes soft bread crumbs)",266,exact,"white bread, commercially prepared"
+4,220,"Bread, wholemeal",False,4.712626e+06,0.15815262,247,18075,"Bread, whole-wheat, commercially prepared",252,exact,whole-wheat bread
+5,52,"Tomato, raw",False,3.900757e+06,0.17406498,18,11529,"Tomatoes, red, ripe, raw, year round average",18,exact,"red ripe tomato, raw"
+6,91,Apple,False,3.726757e+06,0.18926753,52,09003,"Apples, raw, with skin",52,exact,"apple, raw, with skin"
+7,184,Rice,False,3.438145e+06,0.20329276,130,20045,"Rice, white, long-grain, regular, enriched, cooked",130,exact,"white long-grain rice, cooked"
+8,37,Mixed salad (chopped without sauce),False,3.431079e+06,0.21728916,20,11253,"Lettuce, green leaf, raw",15,close,chopped mixed salad without dressing; leaf lettuce raw used (no tossed-salad entry in SR28)
+9,347,"Coffee, with caffeine",True,3.290489e+06,0.23071206,2,14209,"Beverages, coffee, brewed, prepared with tap water",1,exact,"brewed coffee, as drunk"
+10,57,"Carrot, raw",False,2.995543e+06,0.24293178,41,11124,"Carrots, raw",41,exact,"carrot, raw"
+11,35,Mixed vegetables,False,2.911158e+06,0.25480726,40,11584,"Vegetables, mixed, frozen, cooked, boiled, drained, without salt",65,close,"mixed vegetables, frozen, boiled, without salt"
+12,294,Egg,False,2.836122e+06,0.26637667,155,01129,"Egg, whole, cooked, hard-boiled",155,close,"egg, hard-boiled (cooked as served; raw 01123 = 143)"
+13,296,Butter,False,2.501242e+06,0.27657998,717,01145,"Butter, without salt",717,exact,"butter, without salt (Swiss butter is unsalted; salted 01001 also 717)"
+14,300,Jam,False,2.469925e+06,0.28665555,250,19297,Jams and preserves,278,exact,jams and preserves
+15,94,Banana,False,2.319904e+06,0.29611912,89,09040,"Bananas, raw",89,exact,"banana, raw"
+16,430,"Pizza, Margherita, baked",False,2.212281e+06,0.30514368,250,21299,"Fast Food, Pizza Chain, 14"" pizza, cheese topping, regular crust",266,close,"Margherita -> pizza chain cheese pizza, regular crust"
+17,30,"Chips, french fries",False,2.094663e+06,0.31368846,312,21138,"Fast foods, potato, french fried in vegetable oil",312,exact,"fast-food french fries, fried in vegetable oil"
+18,29,Potatoes steamed,False,2.075398e+06,0.32215464,80,11367,"Potatoes, boiled, cooked without skin, flesh, without salt",86,close,"potatoes boiled without skin, no salt (steamed)"
+19,99,Strawberries,False,2.071241e+06,0.33060384,32,09316,"Strawberries, raw",32,exact,"strawberries, raw"
+20,350,"White coffee, with caffeine",True,1.784674e+06,0.33788407,25,14179,"Beverages, coffee, ready to drink, milk based, sweetened",71,weak,no coffee-with-milk entry; milk-based ready-to-drink coffee (sweetened) used; brewed coffee 14209 = 1 kcal would underestimate
+21,159,Cheese,False,1.780543e+06,0.34514743,380,01009,"Cheese, cheddar",404,close,generic cheese -> cheddar (SR28 has no NFS cheese)
+22,214,"Bread, whole wheat",False,1.756829e+06,0.35231408,247,18075,"Bread, whole-wheat, commercially prepared",252,exact,whole-wheat bread
+23,231,Braided white loaf,False,1.717051e+06,0.35931844,300,18027,"Bread, egg",287,close,braided butter loaf (Zopf) -> egg bread
+24,198,"Pasta, spaghetti",False,1.709278e+06,0.3662911,158,20121,"Pasta, cooked, enriched, without added salt",158,exact,"pasta, cooked, enriched, without salt"
+25,103,Blueberries,False,1.623299e+06,0.372913,57,09050,"Blueberries, raw",57,exact,"blueberries, raw"
+26,190,Pasta,False,1.622103e+06,0.37953007,158,20121,"Pasta, cooked, enriched, without added salt",158,exact,"pasta, cooked, enriched, without salt"
+27,51,"Bell pepper, red, raw",False,1.507883e+06,0.38568115,31,11821,"Peppers, sweet, red, raw",31,exact,"red sweet pepper, raw"
+28,370,"Wine, red",True,1.490203e+06,0.39176014,85,14096,"Alcoholic beverage, wine, table, red",85,exact,red table wine
+29,48,Cucumber,False,1.41163e+06,0.3975186,15,11205,"Cucumber, with peel, raw",15,exact,"cucumber with peel, raw"
+30,112,Orange,False,1.392139e+06,0.40319756,47,09200,"Oranges, raw, all commercial varieties",47,exact,"orange, raw"
+31,45,Avocado,False,1.294909e+06,0.40847987,160,09037,"Avocados, raw, all commercial varieties",160,exact,"avocado, raw"
+32,322,"Cake, chocolate",False,1.245606e+06,0.41356108,371,18101,"Cake, chocolate, prepared from recipe without frosting",371,close,chocolate cake without frosting
+33,344,Tea,True,1.226861e+06,0.41856584,1,14355,"Beverages, tea, black, brewed, prepared with tap water",1,close,generic tea mapped to brewed black tea
+34,346,"Espresso, with caffeine",True,1.223093e+06,0.42355523,2,14210,"Beverages, coffee, brewed, espresso, restaurant-prepared",9,exact,"espresso, restaurant-prepared"
+35,209,"Bread, grain",False,1.213351e+06,0.42850485,250,28397,"Bread, multi-grain (includes whole-grain)",265,close,grain bread -> multi-grain bread
+36,363,"Water, mineral",True,1.207924e+06,0.43343234,0,14555,"Water, bottled, generic",0,close,generic bottled water (SR28 has no generic mineral water; branded Gerolsteiner 14082 also 0 kcal)
+37,135,Mixed nuts,False,1.152022e+06,0.43813178,607,12135,"Nuts, mixed nuts, dry roasted, with peanuts, without salt added",607,close,"mixed nuts, dry roasted, with peanuts, no salt"
+38,158,Hard cheese,False,1.141441e+06,0.44278806,400,01040,"Cheese, swiss",393,close,hard cheese -> Swiss (Emmental-type) cheese
+39,385,Tomato sauce,False,1.104156e+06,0.44729224,50,06931,"Sauce, pasta, spaghetti/marinara, ready-to-serve",50,close,"tomato sauce -> pasta sauce, spaghetti/marinara"
+40,196,"Pasta, penne",False,1.095603e+06,0.4517615,158,20121,"Pasta, cooked, enriched, without added salt",158,exact,"pasta, cooked, enriched, without salt"
+41,453,Glucose drink 50g,True,1.085068e+06,0.45618784,65,14150,"Beverages, carbonated, orange",48,weak,no glucose/OGTT drink entry; sugar-sweetened orange soft drink used as closest sugar beverage
+42,96,Pear,False,1.083275e+06,0.46060684,57,09252,"Pears, raw",57,exact,"pear, raw"
+43,40,"Salad, rocket",False,1.054302e+06,0.46490768,25,11959,"Arugula, raw",25,exact,"arugula (rocket), raw"
+44,331,Biscuits,False,1.046875e+06,0.46917817,450,18155,"Cookies, butter, commercially prepared, enriched",467,close,biscuits -> butter cookies
+45,446,"Salmon, smoked",False,1.031434e+06,0.4733857,117,15077,"Fish, salmon, chinook, smoked",117,exact,smoked chinook salmon
+46,195,"Pasta, noodles",False,1.02413e+06,0.4775634,158,20110,"Noodles, egg, enriched, cooked",138,close,"noodles -> egg noodles, cooked"
+47,304,Dark chocolate,False,1.015861e+06,0.48170742,546,19905,"Candies, chocolate, dark, NFS (45-59% cacao solids 90%; 60-69% cacao solids 5%; 70-85% cacao solids 5%)",550,exact,"dark chocolate, NFS"
+48,155,Gruyère,False,997426.0,0.48577622,413,01023,"Cheese, gruyere",413,exact,gruyere
+49,218,"Bread, toast",False,986101.0,0.48979884,265,18070,"Bread, white, commercially prepared, toasted",290,exact,"white bread, toasted"
+50,319,"Crêpe, plain",False,982763.0,0.49380782,200,18293,"Pancakes, plain, prepared from recipe",227,close,"no crepe entry; pancakes, plain, from recipe"
+51,460,"Birchermüesli, prepared, no sugar added",False,981943.0,0.49781346,120,21463,"Yogurt parfait, lowfat, with fruit and granola",84,weak,no Birchermuesli entry; lowfat yogurt parfait with fruit and granola (same yogurt+fruit+oat components; contains added sugar)
+52,371,"Wine, white",True,971132.0,0.50177497,82,14106,"Alcoholic beverage, wine, table, white",82,exact,white table wine
+53,60,Broccoli,False,968006.0,0.5057238,34,11091,"Broccoli, cooked, boiled, drained, without salt",35,close,"broccoli, boiled, without salt (normally eaten cooked)"
+54,215,"Bread, sourdough",False,963617.0,0.50965464,260,18029,"Bread, french or vienna (includes sourdough)",272,exact,French/vienna bread (includes sourdough)
+55,274,"Ham, raw",False,928604.0,0.5134427,250,10141,"Pork, cured, ham, center slice, country-style, separable lean only, raw",195,close,"raw (dry-cured) ham -> country-style cured ham, lean, raw"
+56,372,Beer,True,910494.0,0.5171569,43,14003,"Alcoholic beverage, beer, regular, all",43,exact,"regular beer, all"
+57,115,Grapes,False,908650.0,0.52086353,69,09132,"Grapes, red or green (European type, such as Thompson seedless), raw",69,exact,"grapes, raw"
+58,36,Ratatouille,False,903084.0,0.52454746,60,11584,"Vegetables, mixed, frozen, cooked, boiled, drained, without salt",65,weak,"no ratatouille entry; mixed vegetables, boiled (cooking oil not included)"
+59,161,Parmesan,False,891290.0,0.5281833,431,01033,"Cheese, parmesan, hard",392,exact,"parmesan, hard"
+60,230,Lye pretzel (soft),False,885645.0,0.5317961,290,43109,"Pretzels, soft",338,close,lye pretzel -> soft pretzel
+61,287,Salmon,False,880547.0,0.5353881,208,15237,"Fish, salmon, Atlantic, farmed, cooked, dry heat",206,exact,"Atlantic salmon, farmed, cooked, dry heat"
+62,488,"Yaourt, yahourt, yogourt ou yoghourt, natural",False,879499.0,0.53897583,61,01116,"Yogurt, plain, whole milk, 8 grams protein per 8 ounce",61,exact,plain whole-milk yogurt
+63,228,Croissant,False,858859.0,0.5424794,406,18239,"Croissants, butter",406,exact,butter croissant
+64,267,Dried meat,False,846423.0,0.54593223,230,13350,"Beef, cured, dried",153,close,dried meat (Buendnerfleisch) -> dried cured beef
+65,141,Milk,True,845703.0,0.54938203,64,01077,"Milk, whole, 3.25% milkfat, with added vitamin D",61,close,whole milk 3.25% (Swiss whole milk 3.5%)
+66,126,Almonds,False,837216.0,0.5527973,579,12061,"Nuts, almonds",579,exact,almonds
+67,203,"Bread, French (white flour)",False,821638.0,0.556149,270,18029,"Bread, french or vienna (includes sourdough)",272,exact,French/vienna bread
+68,77,Fennel,False,812945.0,0.5594652,31,11957,"Fennel, bulb, raw",31,close,"fennel bulb, raw (no cooked fennel entry in SR28)"
+69,338,"Juice, orange",True,810718.0,0.5627724,45,09209,"Orange juice, chilled, includes from concentrate",49,exact,"orange juice, chilled (incl. from concentrate), as typically bought"
+70,53,Zucchini,False,808612.0,0.566071,17,11478,"Squash, summer, zucchini, includes skin, cooked, boiled, drained, without salt",15,close,"zucchini, boiled, without salt (normally eaten cooked)"
+71,204,Bread,False,808184.0,0.56936777,260,18069,"Bread, white, commercially prepared (includes soft bread crumbs)",266,close,generic bread -> white bread
+72,107,Kiwi,False,783751.0,0.5725649,61,09148,"Kiwifruit, green, raw",61,exact,"kiwifruit, green, raw"
+73,110,Sugar Melon,False,765162.0,0.5756862,34,09181,"Melons, cantaloupe, raw",34,close,"sugar melon -> cantaloupe, raw"
+74,27,Country fries,False,762186.0,0.57879543,150,11410,"USDA Commodity, Potato wedges, frozen",123,close,"country fries -> potato wedges, frozen (USDA Commodity)"
+75,406,"Soup, vegetable",False,760057.0,0.58189595,35,06468,"Soup, vegetarian vegetable, canned, prepared with equal volume water",28,close,"vegetable soup -> vegetarian vegetable soup, prepared with water"
+76,384,Bolognaise sauce,False,751634.0,0.5849621,130,06931,"Sauce, pasta, spaghetti/marinara, ready-to-serve",50,weak,no Bolognese (meat sauce) entry; marinara pasta sauce (meat not included)
+77,59,Cauliflower,False,739419.0,0.5879784,25,11136,"Cauliflower, cooked, boiled, drained, without salt",23,close,"cauliflower, boiled, without salt"
+78,239,Müesli,False,738695.0,0.5909918,360,08286,"Cereals ready-to-eat, KELLOGG, KELLOGG'S MUESLIX",355,close,"only muesli entry is branded (KELLOGG MUESLIX), dry"
+79,426,"Hamburger (Bread, meat, ketchup)",False,728613.0,0.593964,250,21108,"Fast foods, hamburger; single, regular patty; with condiments",263,close,"hamburger, single regular patty, with condiments"
+80,44,Eggplant,False,723077.0,0.59691364,25,11210,"Eggplant, cooked, boiled, drained, without salt",35,close,"eggplant, boiled, without salt"
+81,15,"Pizza, with vegetables, baked",False,721724.0,0.59985775,220,21304,"Fast Food, Pizza Chain, 14"" pizza, meat and vegetable topping, regular crust",244,close,"vegetable pizza -> pizza chain meat and vegetable pizza, regular crust (no meatless vegetable pizza entry)"
+82,345,Cappuccino,True,716416.0,0.6027802,40,14179,"Beverages, coffee, ready to drink, milk based, sweetened",71,weak,no cappuccino entry; milk-based ready-to-drink coffee (sweetened) used as closest coffee+milk beverage
+83,46,French beans,False,715931.0,0.60570073,31,11053,"Beans, snap, green, cooked, boiled, drained, without salt",35,close,"green snap beans, boiled, without salt"
+84,199,"Pasta, twist",False,713500.0,0.60861135,158,20121,"Pasta, cooked, enriched, without added salt",158,exact,"pasta, cooked, enriched, without salt"
+85,450,"Egg, scrambled, prepared",False,703092.0,0.61147946,150,01132,"Egg, whole, cooked, scrambled",149,exact,scrambled egg
+86,42,"Salad, lambs' ear",False,696800.0,0.6143219,21,11253,"Lettuce, green leaf, raw",15,close,"no lamb's lettuce (corn salad) entry; green leaf lettuce, raw"
+87,256,Chicken,False,694066.0,0.6171532,220,05009,"Chicken, broilers or fryers, meat and skin, cooked, roasted",239,close,"chicken, meat and skin, roasted"
+88,108,Mandarine,False,682090.0,0.6199357,53,09218,"Tangerines, (mandarin oranges), raw",53,exact,"tangerine (mandarin), raw"
+89,114,Plums,False,679236.0,0.6227065,46,09279,"Plums, raw",46,exact,"plums, raw"
+90,163,Cheese for raclette,False,676419.0,0.62546575,357,01041,"Cheese, tilsit",340,close,no raclette entry; tilsit (semi-hard washed-rind cow cheese)
+91,358,Herbal tea,True,670358.0,0.62820035,1,14381,"Beverages, tea, herb, other than chamomile, brewed",1,exact,brewed herb tea (other than chamomile)
+92,273,"Ham, cooked",False,668514.0,0.6309274,120,07029,"Ham, sliced, regular (approximately 11% fat)",163,close,"cooked ham -> sliced ham, regular (~11% fat)"
+93,330,Cookies,False,661430.0,0.63362557,480,18155,"Cookies, butter, commercially prepared, enriched",467,close,cookies -> butter cookies
+94,201,"Pasta, wholemeal",False,655841.0,0.6363009,150,20125,"Pasta, whole-wheat, cooked",149,exact,"whole-wheat pasta, cooked"
+95,223,"Roll of half-white or white flour, with large void",False,644665.0,0.63893074,270,18353,"Rolls, hard (includes kaiser)",293,close,white roll with large void (Buerli) -> hard roll
+96,175,Dairy ice cream,False,641740.0,0.6415486,207,19095,"Ice creams, vanilla",207,exact,vanilla ice cream
+97,185,"Rice, Basmati",False,639934.0,0.6441591,130,20045,"Rice, white, long-grain, regular, enriched, cooked",130,close,"basmati -> white long-grain rice, cooked"
+98,76,Onion,False,636798.0,0.64675677,40,11283,"Onions, cooked, boiled, drained, without salt",44,close,"onion, boiled, without salt (onions in plated meals are mostly cooked; raw 11282 = 40)"
+99,12,"Watermelon, fresh",False,633615.0,0.6493415,30,09326,"Watermelon, raw",30,exact,"watermelon, raw"
+100,428,"Lasagne, meat, prepared",False,633487.0,0.6519257,150,22977,"Lasagna with meat sauce, frozen, prepared",135,close,"meat lasagna, frozen, prepared"
+101,104,Raspberries,False,621685.0,0.6544617,52,09302,"Raspberries, raw",52,exact,"raspberries, raw"
+102,182,"Grits, polenta, maize flour",False,615873.0,0.656974,85,08164,"Cereals, corn grits, yellow, regular and quick, enriched, cooked with water, without salt",65,close,"polenta -> yellow corn grits, cooked with water, no salt"
+103,93,Apricots,False,615041.0,0.65948296,48,09021,"Apricots, raw",48,exact,"apricots, raw"
+104,498,Baked potato,False,607372.0,0.66196066,93,11674,"Potatoes, baked, flesh and skin, without salt",93,exact,"baked potato, flesh and skin, no salt"
+105,177,"Flakes, oat",False,601926.0,0.6644161,372,08120,"Cereals, oats, regular and quick, not fortified, dry",379,exact,"rolled oats, dry (eaten as flakes)"
+106,183,Quinoa,False,601687.0,0.6668705,120,20137,"Quinoa, cooked",120,exact,"quinoa, cooked"
+107,1,"Beetroot, steamed, without addition of salt",False,599302.0,0.66931516,44,11081,"Beets, cooked, boiled, drained",44,exact,"beets, boiled, drained (steamed, no salt)"
+108,435,Hummus,False,598342.0,0.67175597,166,16158,"Hummus, commercial",166,exact,"hummus, commercial"
+109,461,Fajita (bread only),False,593565.0,0.67417735,300,18364,"Tortillas, ready-to-bake or -fry, flour, refrigerated",306,close,"fajita bread -> flour tortilla, refrigerated"
+110,301,Honey,False,593419.0,0.6765981,304,19296,Honey,304,exact,honey
+111,226,"White bread with butter, eggs and milk",False,593312.0,0.6790184,300,18027,"Bread, egg",287,close,"white bread with butter, eggs and milk (Zopf-type) -> egg bread"
+112,284,Tofu,False,593293.0,0.6814386,120,16426,"Tofu, raw, firm, prepared with calcium sulfate",144,close,"tofu, raw, firm, calcium sulfate (standard firm tofu; nigari-firm 16126 = 78, regular 16427 = 76)"
+113,432,Sushi,False,590820.0,0.68384874,150,20053,"Rice, white, short-grain, enriched, cooked",130,weak,"no sushi entry; white short-grain rice, cooked (fish/nori not included)"
+114,327,Tart,False,572145.0,0.6861827,300,18301,"Pie, apple, commercially prepared, enriched flour",237,close,generic fruit tart -> apple pie
+115,219,"Bread, wholemeal toast",False,572122.0,0.68851656,250,18076,"Bread, whole-wheat, commercially prepared, toasted",306,exact,"whole-wheat bread, toasted"
+116,445,"Risotto, without cheese, cooked",False,549704.0,0.690759,130,20053,"Rice, white, short-grain, enriched, cooked",130,weak,"no risotto entry; white short-grain rice, cooked (butter/broth not included)"
+117,389,French salad dressing,False,538083.0,0.692954,400,04120,"Salad dressing, french dressing, commercial, regular",457,exact,"French dressing, commercial, regular"
+118,436,Greek salad,False,536349.0,0.6951419,100,11529,"Tomatoes, red, ripe, raw, year round average",18,weak,"no Greek-salad entry; tomato, raw (dominant ingredient by mass; feta, olives, oil not included)"
+119,409,"Soup, pumpkin",False,532742.0,0.6973151,50,06201,"Soup, cream of asparagus, canned, prepared with equal volume milk",65,weak,"no pumpkin soup entry; cream of asparagus soup, prepared with milk"
+120,88,Chickpeas,False,530218.0,0.69947803,164,16057,"Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",164,exact,"chickpeas, boiled, without salt"
+121,105,Kaki,False,508768.0,0.70155346,70,09263,"Persimmons, japanese, raw",70,exact,"Japanese persimmon (kaki), raw"
+122,421,Popcorn salted,False,507040.0,0.70362186,400,19807,"Snacks, popcorn, oil-popped, white popcorn, salt added",500,exact,"popcorn, oil-popped, salt added"
+123,189,Spaetzle,False,506401.0,0.7056876,150,20110,"Noodles, egg, enriched, cooked",138,close,"no Spaetzle entry; egg noodles, cooked (same egg-flour dough, boiled)"
+124,336,"Juice, apple",True,498052.0,0.70771927,46,09016,"Apple juice, canned or bottled, unsweetened, without added ascorbic acid",46,exact,"apple juice, bottled, unsweetened"
+125,315,Apple pie,False,494253.0,0.7097355,237,18301,"Pie, apple, commercially prepared, enriched flour",237,exact,"apple pie, commercially prepared"
+126,68,Mushroom,False,489733.0,0.7117333,22,11261,"Mushrooms, white, cooked, boiled, drained, without salt",28,close,"white mushrooms, boiled, without salt (normally eaten cooked)"
+127,238,Crunch Müesli,False,489649.0,0.7137307,430,08037,"Cereals ready-to-eat, granola, homemade",489,close,"crunchy muesli -> granola, homemade"
+128,422,Croque monsieur,False,485758.0,0.71571225,270,22537,"HOT POCKETS Ham 'N Cheese Stuffed Sandwich, frozen",241,weak,"no croque monsieur entry; ham and cheese stuffed sandwich (HOT POCKETS, branded)"
+129,74,Leek,False,485099.0,0.7176911,61,11247,"Leeks, (bulb and lower leaf-portion), cooked, boiled, drained, without salt",31,close,"leeks, boiled, without salt"
+130,278,"Bacon, frying",False,474924.0,0.7196285,450,10862,"Pork, cured, bacon, pre-sliced, cooked, pan-fried",468,exact,"bacon, pan-fried"
+131,257,"Chicken, breast",False,474354.0,0.7215635,165,05064,"Chicken, broilers or fryers, breast, meat only, cooked, roasted",165,close,"chicken breast, meat only, roasted"
+132,38,Leaf spinach,False,473698.0,0.72349584,23,11458,"Spinach, cooked, boiled, drained, without salt",23,close,"spinach, boiled, without salt"
+133,285,Fish,False,473519.0,0.7254275,130,15016,"Fish, cod, Atlantic, cooked, dry heat",105,close,"generic fish -> Atlantic cod, cooked, dry heat"
+134,407,"Soup, cream of vegetables",False,469710.0,0.7273436,70,06201,"Soup, cream of asparagus, canned, prepared with equal volume milk",65,close,"cream of vegetable soup -> cream of asparagus, prepared with milk"
+135,64,Brussel sprouts,False,465748.0,0.7292435,43,11099,"Brussels sprouts, cooked, boiled, drained, without salt",36,close,"Brussels sprouts, boiled, without salt"
+136,129,Cashew nut,False,462301.0,0.7311294,553,12087,"Nuts, cashew nuts, raw",553,exact,"cashew nuts, raw"
+137,153,Fondue,False,461064.0,0.73301023,230,06930,"Sauce, cheese, ready-to-serve",174,weak,"no fondue entry; cheese sauce, ready-to-serve (wine/kirsch not included)"
+138,467,Water with lemon juice,True,460791.0,0.7348899,2,14411,"Beverages, water, tap, drinking",0,close,"water; the small amount of lemon juice (09152, 22 kcal) is negligible"
+139,381,"Sauce, cream",False,455498.0,0.73674804,160,06166,"Sauce, homemade, white, medium",147,close,"cream sauce -> white sauce, homemade, medium"
+140,270,Salami,False,453546.0,0.7385982,400,07072,"Salami, dry or hard, pork, beef",378,exact,"dry/hard salami, pork and beef"
+141,187,"Rice, whole-grain",False,452633.0,0.74044466,123,20037,"Rice, brown, long-grain, cooked",123,exact,"brown long-grain rice, cooked"
+142,128,Walnut,False,450669.0,0.7422831,654,12155,"Nuts, walnuts, english",654,exact,English walnuts
+143,212,"Bread, pita",False,442494.0,0.7440882,275,18041,"Bread, pita, white, enriched",275,exact,"pita, white"
+144,420,Crisps,False,441017.0,0.7458872,536,19411,"Snacks, potato chips, plain, salted",532,exact,"potato chips, plain, salted"
+145,39,Witloof chicory,False,439381.0,0.7476796,17,11151,"Chicory, witloof, raw",17,exact,"witloof chicory, raw"
+146,193,"Pasta, linguini, parpadelle, Tagliatelle",False,437763.0,0.74946535,158,20121,"Pasta, cooked, enriched, without added salt",158,exact,"pasta, cooked, enriched, without salt"
+147,227,Focaccia,False,437414.0,0.7512497,270,18973,"Focaccia, Italian flatbread, plain",249,exact,"focaccia, plain"
+148,310,"Hazelnut-chocolate spread(Nutella, Ovomaltine, Caotina)",False,434827.0,0.7530235,539,19125,Chocolate-flavored hazelnut spread,541,exact,chocolate-flavored hazelnut spread
+149,109,Mango,False,430825.0,0.75478095,60,09176,"Mangos, raw",60,exact,"mango, raw"
+150,180,Couscous,False,429994.0,0.75653505,112,20029,"Couscous, cooked",112,exact,"couscous, cooked"
+151,476,"Lasagne, vegetable, prepared",False,426707.0,0.75827575,120,22956,"Lasagna, Vegetable, frozen, baked",139,exact,"vegetable lasagna, frozen, baked"
+152,225,Roll with pieces of chocolate,False,422314.0,0.7599985,380,28348,"Rolls, dinner, sweet",321,weak,no chocolate-chip roll entry; sweet dinner roll (chocolate not included)
+153,343,"Syrup (diluted, ready to drink)",True,419630.0,0.7617103,30,14269,"Beverages, Fruit punch drink, frozen concentrate, prepared with water",46,close,"fruit-punch drink from frozen concentrate, prepared with water (diluted syrup analogue)"
+154,101,Fruit salad,False,419526.0,0.76342165,55,09103,"Fruit salad, (peach and pear and apricot and pineapple and cherry), canned, juice pack, solids and liquids",50,close,"fruit salad; SR28 has only canned fruit salad, juice pack used (no syrup)"
+155,111,Nectarine,False,417924.0,0.76512647,44,09191,"Nectarines, raw",44,exact,"nectarine, raw"
+156,369,"Wine, rosé",True,413561.0,0.7668135,71,14253,"Alcoholic beverages, wine, rose",83,exact,rose wine
+157,414,Falafel (balls),False,412407.0,0.76849586,333,16138,"Falafel, home-prepared",333,exact,falafel
+158,329,Croissant with chocolate filling,False,411384.0,0.770174,420,18239,"Croissants, butter",406,close,no chocolate croissant entry; butter croissant
+159,289,Tuna,False,410078.0,0.7718469,130,15121,"Fish, tuna, light, canned in water, drained solids",86,close,"tuna -> light tuna canned in water, drained (most common form)"
+160,146,Cottage cheese,False,408579.0,0.77351356,98,01012,"Cheese, cottage, creamed, large or small curd",98,exact,"cottage cheese, creamed"
+161,457,"Pie, plum, baked, with cake dough",False,405790.0,0.7751689,220,18323,"Pie, peach",224,close,plum tart -> peach pie (stone fruit pie)
+162,487,Milk Chocolate with hazelnuts,False,405459.0,0.7768229,550,19132,"Candies, milk chocolate, with almonds",526,close,milk chocolate with almonds (no hazelnut version)
+163,168,Soft cheese,False,404663.0,0.7784736,320,01006,"Cheese, brie",334,close,soft cheese -> brie
+164,305,Milk chocolate,False,402721.0,0.78011644,535,19120,"Candies, milk chocolate",535,exact,milk chocolate
+165,326,Black Forest Tart,False,396973.0,0.78173584,280,18096,"Cake, chocolate, commercially prepared with chocolate frosting, in-store bakery",389,close,Black Forest cake -> chocolate cake with chocolate frosting (cream/cherry layers differ)
+166,425,"Salt cake (vegetables, filled)",False,395025.0,0.78334725,250,18317,"Pie, egg custard, commercially prepared",210,weak,no savoury vegetable tart entry; egg custard pie (pastry + egg custard)
+167,80,Green asparagus,False,383891.0,0.78491324,20,11012,"Asparagus, cooked, boiled, drained",22,close,"asparagus, boiled"
+168,352,"Tea, green",True,376774.0,0.7864502,1,14278,"Beverages, tea, green, brewed, regular",1,exact,brewed green tea
+169,418,Crackers,False,375436.0,0.7879817,450,18229,"Crackers, standard snack-type, regular",510,close,"crackers, standard snack-type"
+170,160,Mozzarella,False,372835.0,0.7895026,280,01026,"Cheese, mozzarella, whole milk",300,exact,"mozzarella, whole milk"
+171,113,Peach,False,372433.0,0.7910219,39,09236,"Peaches, yellow, raw",39,exact,"yellow peach, raw"
+172,323,Muffin,False,370280.0,0.7925324,380,18274,"Muffins, blueberry, commercially prepared (Includes mini-muffins)",375,close,"muffin -> blueberry muffin, commercially prepared (only commercial muffin entry)"
+173,54,Red radish,False,367873.0,0.79403305,16,11429,"Radishes, raw",16,exact,"radishes, raw"
+174,388,Balsamic salad dressing,False,364771.0,0.795521,250,04135,"Salad dressing, home recipe, vinegar and oil",449,close,"balsamic dressing -> vinegar and oil dressing, home recipe"
+175,106,Cherries,False,362662.0,0.7970004,63,09070,"Cherries, sweet, raw",63,exact,"sweet cherries, raw"
+176,89,Lentils,False,361310.0,0.7984743,116,16070,"Lentils, mature seeds, cooked, boiled, without salt",116,exact,"lentils, boiled, without salt"
+177,47,"Cucumber, pickled",False,357907.0,0.7999343,12,11937,"Pickles, cucumber, dill or kosher dill",12,exact,dill pickles (pickled cucumber)
+178,290,Shrimp / prawn (small),False,356363.0,0.8013881,99,15151,"Crustaceans, shrimp, mixed species, cooked, moist heat (may have been previously frozen)",119,exact,"shrimp, cooked, moist heat"
+179,429,"Mashed potatoes, prepared, with full fat milk, with butter",False,355675.0,0.802839,110,11934,"Potatoes, mashed, home-prepared, whole milk and butter added",113,exact,"mashed potatoes, home-prepared, whole milk and butter"
+180,463,"Lentils green (du Puy, du Berry)",False,355246.0,0.80428815,116,16070,"Lentils, mature seeds, cooked, boiled, without salt",116,close,"green lentils -> lentils, boiled, without salt"
+181,26,Sweet potato,False,353404.0,0.8057298,86,11508,"Sweet potato, cooked, baked in skin, flesh, without salt",90,close,"sweet potato, baked in skin, without salt"
+182,318,Lemon Cake,False,349880.0,0.80715704,380,18121,"Cake, pound, commercially prepared, other than all butter, enriched",389,close,lemon cake (loaf) -> pound cake
+183,325,Carrot cake,False,349686.0,0.8085835,400,18141,"Cake, yellow, commercially prepared, with vanilla frosting",391,weak,no prepared carrot cake entry; yellow cake with vanilla frosting
+184,217,"Bread, Ticino",False,349022.0,0.8100073,270,18033,"Bread, italian",271,close,Ticino bread (white Italian-style loaf) -> Italian bread
+185,171,Tiramisu,False,339311.0,0.8113914,283,18147,Cheesecake commercially prepared,321,weak,no tiramisu entry; cheesecake (cream-cheese dessert on biscuit base)
+186,351,"Ristretto, with caffeine",True,335439.0,0.81275976,2,14210,"Beverages, coffee, brewed, espresso, restaurant-prepared",9,close,ristretto = short espresso; espresso entry used
+187,317,Cake (oblong),False,334399.0,0.81412387,400,18120,"Cake, pound, commercially prepared, butter (includes fresh and frozen)",353,close,oblong (loaf) cake -> butter pound cake
+188,14,"Pizza, with ham, baked",False,329223.0,0.8154669,240,21302,"Fast Food, Pizza Chain, 14"" pizza, pepperoni topping, regular crust",282,close,"ham pizza -> pizza chain pepperoni pizza, regular crust"
+189,17,"Applesauce, unsweetened, canned",False,326854.0,0.8168002,42,09019,"Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity)",42,exact,"applesauce, canned, unsweetened"
+190,132,Coconut,False,326360.0,0.81813145,354,12104,"Nuts, coconut meat, raw",354,exact,"coconut meat, raw"
+191,353,"Tea, black",True,325662.0,0.81946,1,14355,"Beverages, tea, black, brewed, prepared with tap water",1,exact,brewed black tea
+192,178,Rice noodles/vermicelli,False,325362.0,0.8207872,109,20134,"Rice noodles, cooked",108,exact,"rice noodles, cooked"
+193,490,Banana cake,False,323886.0,0.82210845,330,18019,"Bread, banana, prepared from recipe, made with margarine",326,close,banana cake -> banana bread
+194,458,"Potatoes au gratin, dauphinois, prepared",False,323411.0,0.8234277,140,11373,"Potatoes, au gratin, home-prepared from recipe using butter",132,exact,"potatoes au gratin, home recipe with butter"
+195,269,"Processed meat, Charcuterie",False,322409.0,0.8247429,300,07090,"Luncheon sausage, pork and beef",260,weak,"heterogeneous charcuterie class; luncheon sausage, pork and beef used as representative"
+196,50,Pumpkin,False,315336.0,0.82602924,26,11423,"Pumpkin, cooked, boiled, drained, without salt",20,close,"pumpkin, boiled, without salt"
+197,393,Mayonnaise,False,314997.0,0.8273142,680,04025,"Salad dressing, mayonnaise, regular",680,exact,"mayonnaise, regular"
+198,365,Cocktail,True,312473.0,0.8285889,150,14010,"Alcoholic beverage, daiquiri, prepared-from-recipe",186,weak,"generic ""cocktail"" has no SR28 entry; daiquiri (rum, lime, sugar) prepared from recipe used as representative mixed drink"
+199,2,"Carrot, steamed, without addition of salt",False,312305.0,0.8298629,35,11125,"Carrots, cooked, boiled, drained, without salt",35,exact,"carrot, boiled, without salt (steamed)"
+200,441,Caprese salad (Tomato Mozzarella),False,311365.0,0.831133,150,01026,"Cheese, mozzarella, whole milk",300,weak,"no Caprese entry; mozzarella, whole milk (energy-carrying component; tomato and oil not included)"
+201,95,Berries,False,311075.0,0.832402,50,09316,"Strawberries, raw",32,close,"generic berries -> strawberries, raw (most consumed berry)"
+202,335,Chocolate cookies,False,309813.0,0.8336658,490,18159,"Cookies, chocolate chip, commercially prepared, regular, higher fat, enriched",492,close,"chocolate cookies -> chocolate chip cookies, commercial"
+203,61,Chinese cabbage,False,308006.0,0.8349222,13,11120,"Cabbage, chinese (pe-tsai), cooked, boiled, drained, without salt",14,close,"Chinese cabbage (pe-tsai), boiled, without salt"
+204,478,"French pizza from Alsace, baked",False,306920.0,0.83617425,260,21301,"Fast Food, Pizza Chain, 14"" pizza, cheese topping, thin crust",302,weak,"no tarte flambee entry; pizza chain cheese pizza, thin crust"
+205,246,"Beef, sirloin steak",False,304330.0,0.8374157,210,13451,"Beef, top sirloin, steak, separable lean and fat, trimmed to 0"" fat, all grades, cooked, broiled",212,exact,"top sirloin steak, lean and fat, 0"" trim, all grades, broiled"
+206,211,"Bread, olive",False,303622.0,0.8386543,270,18033,"Bread, italian",271,close,olive bread -> Italian bread (olives not included)
+207,259,"Chicken, cut into stripes (only meat)",False,301551.0,0.8398844,150,05063,"Chicken, broilers or fryers, breast, meat only, cooked, fried",187,close,"chicken strips -> breast meat only, fried"
+208,427,"Cordon bleu, from pork schnitzel, fried",False,301071.0,0.84111255,280,17096,"Veal, leg (top round), separable lean and fat, cooked, pan-fried, breaded",238,weak,"no cordon bleu entry; breaded pan-fried veal leg (ham/cheese filling not included, veal not pork)"
+209,19,"Quiche, with spinach, baked, with cake dough",False,300625.0,0.84233886,250,18317,"Pie, egg custard, commercially prepared",210,weak,"no quiche entry; egg custard pie (pastry + egg custard; sweet, no spinach)"
+210,143,Coconut milk,True,300416.0,0.8435644,230,12118,"Nuts, coconut milk, canned (liquid expressed from grated meat and water)",197,close,"coconut milk, canned"
+211,378,"Sauce, curry",False,299385.0,0.8447857,120,06618,"Sauce, peanut, made from coconut, water, sugar, peanuts",179,weak,"no curry sauce entry; coconut-peanut sauce (coconut, water, sugar, peanuts)"
+212,423,Spring roll (fried),False,294967.0,0.8459889,250,22955,"Egg rolls, vegetable, frozen, prepared",214,close,"spring roll -> vegetable egg rolls, frozen, prepared"
+213,208,"Bread, half white",False,291772.0,0.8471792,250,18064,"Bread, wheat",267,close,"half-white bread -> ""Bread, wheat"" (blend of white and whole flour)"
+214,483,"(bread, meat substitute, lettuce, sauce)",False,291165.0,0.8483669,220,21109,"Fast foods, hamburger; single, regular patty; with condiments and vegetables",254,weak,veggie-burger sandwich: no entry; hamburger with condiments and vegetables (meat patty instead of substitute)
+215,65,Red cabbage,False,289761.0,0.84954894,31,11113,"Cabbage, red, cooked, boiled, drained, without salt",29,close,"red cabbage, boiled, without salt"
+216,281,"Meat terrine, paté",False,289282.0,0.850729,320,07055,"Pate, liver, not specified, canned",319,close,"meat terrine/pate -> liver pate, not specified"
+217,465,"Butter, spread, puree almond",False,289142.0,0.85190845,614,12195,"Nuts, almond butter, plain, without salt added",614,exact,"almond butter, plain"
+218,78,Swiss chard,False,288168.0,0.85308397,19,11148,"Chard, swiss, cooked, boiled, drained, without salt",20,close,"Swiss chard, boiled, without salt"
+219,392,Guacamole,False,284971.0,0.85424644,160,09037,"Avocados, raw, all commercial varieties",160,close,"no guacamole entry; avocado, raw (main ingredient)"
+220,62,Kolhrabi,False,283479.0,0.8554028,27,11242,"Kohlrabi, cooked, boiled, drained, without salt",29,close,"kohlrabi, boiled, without salt"
+221,234,Rice waffels,False,281843.0,0.85655254,387,19816,"Snacks, rice cakes, brown rice, plain, unsalted",387,close,"rice waffles -> plain brown rice cakes, unsalted"
+222,374,Sauce (savoury),False,281289.0,0.85770005,100,06116,"Gravy, beef, canned, ready-to-serve",53,weak,"generic savoury sauce -> beef gravy, canned, ready-to-serve"
+223,131,Hazelnut,False,281289.0,0.8588475,628,12120,"Nuts, hazelnuts or filberts",628,exact,hazelnuts
+224,447,"Pie, apricot, baked, with cake dough",False,279924.0,0.8599894,230,18323,"Pie, peach",224,close,apricot tart -> peach pie (stone fruit pie)
+225,154,Fresh cheese,False,277526.0,0.8611215,200,01017,"Cheese, cream",350,close,fresh cheese -> cream cheese
+226,261,Frying sausage,False,275951.0,0.86224717,300,07013,"Bratwurst, pork, cooked",333,close,"frying sausage -> pork bratwurst, cooked"
+227,152,Feta,False,274829.0,0.8633683,264,01019,"Cheese, feta",264,exact,feta
+228,192,"Pasta in butterfly form, farfalle",False,273779.0,0.8644851,158,20121,"Pasta, cooked, enriched, without added salt",158,exact,"pasta, cooked, enriched, without salt"
+229,92,Pomegranate,False,271693.0,0.86559343,83,09286,"Pomegranates, raw",83,exact,"pomegranate, raw"
+230,474,"Fig, dried",False,271267.0,0.8667,249,09094,"Figs, dried, uncooked",249,exact,"figs, dried, uncooked"
+231,81,White asparagus,False,269524.0,0.86779946,20,11012,"Asparagus, cooked, boiled, drained",22,close,"SR28 has no white-asparagus entry; green asparagus, boiled"
+232,233,Breadcrumbs (unspiced),False,268617.0,0.86889523,395,18079,"Bread crumbs, dry, grated, plain",395,exact,"dry bread crumbs, plain"
+233,205,"Bread, 5-grain",False,268242.0,0.8699895,250,28397,"Bread, multi-grain (includes whole-grain)",265,close,5-grain bread -> multi-grain bread
+234,222,Brioche,False,267367.0,0.87108016,350,28348,"Rolls, dinner, sweet",321,close,brioche -> sweet dinner rolls
+235,293,Fish fingers (breaded),False,264848.0,0.87216055,230,15027,"Fish, fish sticks, frozen, prepared",277,exact,"fish sticks, frozen, prepared"
+236,387,Salad dressing,False,263710.0,0.8732363,300,04114,"Salad dressing, italian dressing, commercial, regular",240,close,"generic salad dressing -> Italian dressing, commercial, regular"
+237,299,Praline,False,262288.0,0.87430626,530,19138,"Candies, truffles, prepared-from-recipe",510,close,praline (filled chocolate) -> chocolate truffles
+238,448,Eggplant caviar,False,260419.0,0.87536854,100,11210,"Eggplant, cooked, boiled, drained, without salt",35,weak,"no eggplant-caviar/baba ghanoush entry; eggplant, boiled (oil not included)"
+239,34,Vegetables,False,260071.0,0.87642944,30,11584,"Vegetables, mixed, frozen, cooked, boiled, drained, without salt",65,close,"generic vegetables -> mixed vegetables, boiled, without salt"
+240,156,Semi-hard cheese,False,259462.0,0.87748784,360,01022,"Cheese, gouda",356,close,semi-hard cheese -> gouda
+241,71,Corn,False,259310.0,0.87854564,86,11168,"Corn, sweet, yellow, cooked, boiled, drained, without salt",96,close,"sweet yellow corn, boiled, without salt"
+242,311,M&M's,False,252810.0,0.879577,492,19141,"Candies, MARS SNACKFOOD US, M&M's Milk Chocolate Candies",492,exact,M&M's milk chocolate candies
+243,272,Ham,False,252597.0,0.88060737,145,07029,"Ham, sliced, regular (approximately 11% fat)",163,close,"ham -> sliced ham, regular (~11% fat)"
+244,464,Naan (indien bread),False,252092.0,0.8816357,290,28307,"Bread, naan, plain, commercially prepared, refrigerated",291,exact,"naan, plain"
+245,411,"Soup, tomato",False,250613.0,0.88265806,40,06559,"Soup, tomato, canned, prepared with equal volume water, commercial",32,close,"tomato soup, canned, prepared with water"
+246,140,Black olives,False,250542.0,0.8836801,115,09193,"Olives, ripe, canned (small-extra large)",115,exact,"ripe olives, canned"
+247,197,"Pasta, ravioli, stuffing",False,249450.0,0.8846977,200,36055,"Restaurant, Italian, cheese ravioli with marinara sauce",154,weak,no plain stuffed-ravioli entry; restaurant cheese ravioli with marinara sauce
+248,260,"Chicken, leg",False,246647.0,0.8857038,210,05078,"Chicken, broilers or fryers, leg, meat and skin, cooked, roasted",184,close,"chicken leg, meat and skin, roasted"
+249,471,"Greek Yaourt, yahourt, yogourt ou yoghourt",False,245531.0,0.8867054,120,01293,"Yogurt, Greek, plain, whole milk",97,exact,"Greek yogurt, plain, whole milk"
+250,248,"Beef, minced (only meat)",False,245459.0,0.8877067,250,23570,"Beef, ground, 85% lean meat / 15% fat, crumbles, cooked, pan-browned",256,close,"minced beef, 85% lean, pan-browned crumbles"
+251,434,Pancakes,False,243074.0,0.8886983,227,18293,"Pancakes, plain, prepared from recipe",227,exact,"pancakes, plain, from recipe"
+252,342,Ice tea,True,239845.0,0.88967663,28,14199,"Beverages, tea, black, ready-to-drink, lemon, sweetened",45,close,"ready-to-drink black tea, lemon, sweetened (iced tea)"
+253,66,Sauerkraut,False,239415.0,0.89065325,19,11439,"Sauerkraut, canned, solids and liquids",19,exact,"sauerkraut, canned"
+254,244,Beef,False,237586.0,0.8916224,200,13361,"Beef, composite of trimmed retail cuts, separable lean and fat, trimmed to 0"" fat, all grades, cooked",230,close,"beef composite of retail cuts, lean and fat, 0"" trim, all grades, cooked"
+255,21,"Potato salad, with mayonnaise yogurt dressing",False,236988.0,0.8925892,150,11414,"Potato salad, home-prepared",143,close,"potato salad, home-prepared (mayonnaise-type dressing)"
+256,102,"Grapefruit, pomelo",False,236835.0,0.89355534,42,09111,"Grapefruit, raw, pink and red and white, all areas",32,exact,"grapefruit, raw, all types"
+257,207,"Bread, fruit",False,236826.0,0.8945214,280,18047,"Bread, raisin, enriched",274,close,fruit bread -> raisin bread
+258,142,Kefir drink,True,234985.0,0.89548004,60,01289,"Kefir, lowfat, plain, LIFEWAY",41,close,only plain kefir entry is branded lowfat (LIFEWAY)
+259,69,Mushrooms,False,234699.0,0.89643747,22,11261,"Mushrooms, white, cooked, boiled, drained, without salt",28,close,"white mushrooms, boiled, without salt (normally eaten cooked)"
+260,359,"Tea, peppermint",True,234559.0,0.8973943,1,14381,"Beverages, tea, herb, other than chamomile, brewed",1,close,"peppermint tea = herb tea, brewed"
+261,456,Chicken curry (cream/coconut milk. curry spices/paste)),False,234203.0,0.8983497,150,22989,"KASHI, Red Curry Chicken, Frozen Entree",110,weak,no generic chicken curry entry; branded frozen red curry chicken entree (KASHI)
+262,63,Romanesco,False,233757.0,0.89930326,31,11967,"Cauliflower, green, cooked, no salt added",32,close,"no romanesco entry; green cauliflower, cooked, no salt"
+263,130,Peanut,False,232802.0,0.90025294,567,16390,"Peanuts, all types, dry-roasted, without salt",587,close,"peanuts, dry-roasted, without salt (as typically eaten)"

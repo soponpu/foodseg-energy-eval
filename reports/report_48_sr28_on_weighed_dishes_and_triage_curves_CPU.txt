@@ -1,0 +1,57 @@
+==============================================================================================================
+REPORT — 48_sr28_on_weighed_dishes_and_triage_curves_CPU
+==============================================================================================================
+generated : 2026-11-05T20:10:30
+data      : <FOODSEG_DATA>
+
+STATUS
+  weighed    OK
+  A          OK
+  B          OK
+  C          OK
+
+KEY NUMBERS
+  Nutrition5k: SR28 per-gram table vs the dishes' own, Spearman over categories: 0.899
+  NutritionVerse-Real: SR28 per-gram table vs the dishes' own, Spearman over categories: 0.798
+
+A_independent_table
+--------------------------------------------------------------------------------------------------------------
+                    set                     target                                       measure  inversion   fwIoU     gain       lo       hi  coverage  cov_fwIoU  cov_gain   cov_lo   cov_hi
+0           Nutrition5k                   physical                          EWAE k=5, SR28 table     0.4196  0.4427   2.3084   0.8658   3.7964   22.4758    22.6996   -0.2238  -2.3277   1.7850
+1           Nutrition5k                   physical                     EWAE unbanded, SR28 table     0.4151  0.4427   2.7542   1.3940   4.2237   23.0038    22.6996    0.3042  -1.6997   2.0699
+2           Nutrition5k                   physical  EWAE k=5, per-gram table of the weighed data     0.4129  0.4427   2.9715   1.5131   4.4295   22.1977    22.6996   -0.5019  -2.6603   1.9284
+3           Nutrition5k                   physical                         unweighted area error     0.4405  0.4427   0.2161  -0.8368   1.3414   20.8511    22.6996   -1.8485  -3.4986  -0.5580
+4           Nutrition5k  segmentation-attributable                          EWAE k=5, SR28 table     0.1303  0.2904  16.0117  14.7420  17.2471   45.9464    36.8687    9.0777   6.6315  12.2564
+5           Nutrition5k  segmentation-attributable                     EWAE unbanded, SR28 table     0.1255  0.2904  16.4869  15.2824  17.7145   45.0862    36.8687    8.2175   5.5802  11.6208
+6           Nutrition5k  segmentation-attributable  EWAE k=5, per-gram table of the weighed data     0.1416  0.2904  14.8772  13.7001  16.0867   44.5225    36.8687    7.6538   4.7396  11.1145
+7           Nutrition5k  segmentation-attributable                         unweighted area error     0.1957  0.2904   9.4622   8.4119  10.6205   39.1711    36.8687    2.3024   0.1337   5.0078
+8   NutritionVerse-Real                   physical                          EWAE k=5, SR28 table     0.4437  0.4494   0.5668  -0.8860   1.9509   19.1972    20.2613   -1.0641  -3.6573   1.2671
+9   NutritionVerse-Real                   physical                     EWAE unbanded, SR28 table     0.4405  0.4494   0.8865  -0.5150   2.3240   18.6851    20.2613   -1.5763  -4.2777   0.7230
+10  NutritionVerse-Real                   physical  EWAE k=5, per-gram table of the weighed data     0.4404  0.4494   0.9017  -0.5124   2.2704   20.4582    20.2613    0.1969  -2.6462   2.2359
+11  NutritionVerse-Real                   physical                         unweighted area error     0.4406  0.4494   0.8832   0.0593   1.6718   18.8611    20.2613   -1.4003  -3.1940   0.0311
+12  NutritionVerse-Real  segmentation-attributable                          EWAE k=5, SR28 table     0.2317  0.2426   1.0921  -0.5527   2.6756   37.4754    46.5387   -9.0633 -16.5065  -3.5709
+13  NutritionVerse-Real  segmentation-attributable                     EWAE unbanded, SR28 table     0.2253  0.2426   1.7318   0.0669   3.3264   36.2033    46.5387  -10.3354 -17.1264  -4.6949
+14  NutritionVerse-Real  segmentation-attributable  EWAE k=5, per-gram table of the weighed data     0.2035  0.2426   3.9075   2.5118   5.3711   46.2510    46.5387   -0.2877  -2.7769   2.3676
+15  NutritionVerse-Real  segmentation-attributable                         unweighted area error     0.2028  0.2426   3.9826   3.0661   4.9030   46.3206    46.5387   -0.2181  -3.1374   2.3419
+
+B_gain_curves
+--------------------------------------------------------------------------------------------------------------
+     family   measure       1%       5%      10%      20%
+0  released  EWAE k=5   7.9530  19.8939  30.9457  48.7147
+1  released  EWAE k=3   7.8664  23.2753  34.6804  50.7941
+2  released     fwIoU   4.9365  16.6489  27.6319  45.1758
+3  released      mIoU   3.9935  13.3283  21.4585  36.7655
+4  released    oracle  10.3848  30.9332  47.0601  66.9310
+5      ours  EWAE k=5   7.7059  19.3286  29.9482  47.3216
+6      ours  EWAE k=3   6.8371  21.4395  32.9022  49.4804
+7      ours     fwIoU   5.1262  15.6917  26.2588  43.1120
+8      ours      mIoU   4.5305  13.5362  21.3622  35.8191
+9      ours    oracle   9.9122  29.3090  44.7845  64.5833
+
+C_two_way_coverage
+--------------------------------------------------------------------------------------------------------------
+     family                     comparison    gain      lo       hi  resamples
+0  released  coverage EWAE k=5 minus fwIoU  3.3138  1.4023   5.3616       1000
+1  released   coverage EWAE k=5 minus mIoU  9.4872  7.1028  12.0489       1000
+2      ours  coverage EWAE k=5 minus fwIoU  3.6894  1.9065   5.7974       1000
+3      ours   coverage EWAE k=5 minus mIoU  8.5860  6.0679  11.3178       1000

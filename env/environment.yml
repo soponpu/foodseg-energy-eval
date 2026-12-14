@@ -1,0 +1,23 @@
+name: foodseg-energy
+channels:
+  - conda-forge
+dependencies:
+  - python=3.13
+  - numpy>=1.24
+  - pandas>=2.0
+  - scipy>=1.10
+  - scikit-learn>=1.2
+  - pytest>=7
+  - jupyterlab
+  - pip
+  - pip:
+      - opencv-python-headless>=4.8
+      - Pillow>=9
+      - datasets>=2.14
+      - torch>=2.0
+      - torchvision>=0.15
+      - transformers>=5.18
+      - segmentation-models-pytorch>=0.5
+      - pycocotools>=2.0
+      - kaggle>=1.6
+      - kagglehub>=0.2

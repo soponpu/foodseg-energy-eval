@@ -1,0 +1,320 @@
+==============================================================================================================
+REPORT — 25_cache_analyses_a_CPU
+==============================================================================================================
+generated : 2026-11-05T19:54:42
+purpose   : controls and robustness computed from the pixel-count cache (not specified in advance)
+
+0. STATUS
+--------------------------------------------------------------------------------------------------------------
+  data   OK · FoodSeg103 ours: 2135×8 · FoodSeg103 released: 2135×11 · MyFoodRepo: 3000×8
+  A      OK
+  B      OK
+  C      OK
+  D      OK
+  E      OK
+  F      OK
+  G      OK
+  H      OK
+  I      OK
+
+A. TRIAGE AGAINST A PREDICTION-FREE RANKING (coverage of the energy error, %)
+--------------------------------------------------------------------------------------------------------------
+               family        measure  cov@1  cov@5  cov@10  cov@20
+      FoodSeg103 ours         oracle   9.91  29.31   44.78   64.58
+      FoodSeg103 ours        NWAE_k5   7.71  19.33   29.95   47.32
+      FoodSeg103 ours        NWAE_k3   6.84  21.44   32.90   49.48
+      FoodSeg103 ours          fwIoU   5.13  15.69   26.26   43.11
+      FoodSeg103 ours     AbsAreaErr   5.20  15.03   24.58   41.15
+      FoodSeg103 ours    PlateEnergy   5.95  17.15   25.09   35.80
+      FoodSeg103 ours PlateEnergy_k5   3.97  13.15   21.10   34.92
+      FoodSeg103 ours        mIoU_gt   3.68  12.23   20.74   35.33
+      FoodSeg103 ours           mIoU   4.53  13.54   21.36   35.82
+  FoodSeg103 released         oracle  10.38  30.93   47.06   66.93
+  FoodSeg103 released        NWAE_k5   7.95  19.89   30.95   48.71
+  FoodSeg103 released        NWAE_k3   7.87  23.28   34.68   50.79
+  FoodSeg103 released          fwIoU   4.94  16.65   27.63   45.18
+  FoodSeg103 released     AbsAreaErr   4.66  16.02   26.37   43.63
+  FoodSeg103 released    PlateEnergy   5.26  16.86   24.82   35.63
+  FoodSeg103 released PlateEnergy_k5   3.54  12.79   20.86   34.72
+  FoodSeg103 released        mIoU_gt   3.43  12.18   21.01   36.03
+  FoodSeg103 released           mIoU   3.99  13.33   21.46   36.77
+           MyFoodRepo         oracle   9.29  29.87   46.60   68.48
+           MyFoodRepo        NWAE_k5   8.77  27.99   44.13   65.57
+           MyFoodRepo        NWAE_k3   7.80  25.57   40.94   62.22
+           MyFoodRepo          fwIoU   4.31  16.18   28.44   47.43
+           MyFoodRepo     AbsAreaErr   1.95   9.72   19.70   36.85
+           MyFoodRepo    PlateEnergy   4.00  15.34   25.45   45.33
+           MyFoodRepo PlateEnergy_k5   4.32  14.88   26.00   43.76
+           MyFoodRepo        mIoU_gt   3.87  13.05   23.45   42.05
+           MyFoodRepo           mIoU   3.89  13.57   23.29   41.86
+  paired bootstrap differences at the 10% budget:
+               family            comparison  diff    lo    hi
+      FoodSeg103 ours NWAE_k5 - PlateEnergy  5.09  2.86  7.81
+      FoodSeg103 ours       NWAE_k5 - fwIoU  3.77  2.00  5.59
+      FoodSeg103 ours        NWAE_k5 - mIoU  8.54  6.18 10.89
+      FoodSeg103 ours    PlateEnergy - mIoU  3.45  0.74  6.35
+  FoodSeg103 released NWAE_k5 - PlateEnergy  6.49  3.88  9.28
+  FoodSeg103 released       NWAE_k5 - fwIoU  3.32  1.58  4.97
+  FoodSeg103 released        NWAE_k5 - mIoU  9.50  7.16 12.07
+  FoodSeg103 released    PlateEnergy - mIoU  3.01  0.16  5.74
+           MyFoodRepo NWAE_k5 - PlateEnergy 18.63 16.67 20.52
+           MyFoodRepo       NWAE_k5 - fwIoU 15.81 14.35 17.36
+           MyFoodRepo        NWAE_k5 - mIoU 20.88 19.34 22.51
+           MyFoodRepo    PlateEnergy - mIoU  2.24 -0.12  4.61
+
+B1. FORM OF THE TARGET (inversion; coverage at 10%)
+--------------------------------------------------------------------------------------------------------------
+               family                      target  inv mIoU  inv mIoU_gt  inv fwIoU  inv AbsAreaErr  inv NWAE_k5  inv NWAEabs_k5  inv FoodArea_signed  cov fwIoU  cov NWAE_k5  cov NWAEabs_k5
+      FoodSeg103 ours signed energy (main target)    0.4273       0.3702     0.3552          0.3589       0.2610          0.3527               0.4359    26.2588      29.9482         26.2199
+      FoodSeg103 ours             unsigned energy    0.3412       0.2423     0.2074          0.1380       0.3278          0.0571               0.4612    26.7885      25.4179         32.1473
+      FoodSeg103 ours                    1 - mIoU    0.0000       0.2820     0.2909          0.3219       0.4225          0.3390               0.4414    12.7705      11.6148         11.8647
+  FoodSeg103 released signed energy (main target)    0.4029       0.3530     0.3393          0.3415       0.2470          0.3304               0.4302    27.6319      30.9457         27.4354
+  FoodSeg103 released             unsigned energy    0.3084       0.2188     0.1859          0.1303       0.3105          0.0547               0.4502    28.8483      27.1798         34.0931
+  FoodSeg103 released                    1 - mIoU    0.0000       0.2332     0.2500          0.2861       0.3991          0.3051               0.4343    13.6293      12.4093         12.6202
+           MyFoodRepo signed energy (main target)    0.3866       0.2986     0.2882          0.4061       0.1370          0.4168               0.2563    28.4446      44.1287         24.9177
+           MyFoodRepo             unsigned energy    0.3378       0.3591     0.3753          0.1236       0.4336          0.0491               0.4721    23.4660      26.1578         41.5446
+           MyFoodRepo                    1 - mIoU    0.0000       0.2086     0.2238          0.3541       0.3856          0.3402               0.3623    14.7775      13.8930         13.5942
+
+B2. TARGET FROM A TABLE THE BANDS WERE NOT BUILT FROM (mean over draws)
+--------------------------------------------------------------------------------------------------------------
+               family                          target  inv mIoU  inv mIoU_gt  inv fwIoU  inv AbsAreaErr  inv NWAE_k5  inv NWAEabs_k5  inv FoodArea_signed  k5 below fwIoU (draws)
+      FoodSeg103 ours rank-preserving resampled table    0.4236       0.3670     0.3507          0.3501       0.2544          0.3396               0.4389                      30
+      FoodSeg103 ours             within-band shuffle    0.4219       0.3546     0.3317          0.3242       0.1771          0.3026               0.4472                      30
+  FoodSeg103 released rank-preserving resampled table    0.4021       0.3485     0.3340          0.3341       0.2407          0.3182               0.4326                      30
+  FoodSeg103 released             within-band shuffle    0.3982       0.3354     0.3149          0.3097       0.1717          0.2836               0.4403                      30
+           MyFoodRepo rank-preserving resampled table    0.3818       0.3042     0.2964          0.3723       0.1653          0.3759               0.2634                      30
+           MyFoodRepo             within-band shuffle    0.3901       0.3078     0.2966          0.3661       0.1451          0.3772               0.2663                      30
+
+C. MODELS AS A SAMPLE (gap = reference inversion - five-band inversion; 95% intervals)
+--------------------------------------------------------------------------------------------------------------
+               family reference    gap  lomo_min  lomo_max  img_lo  img_hi  model_lo  model_hi  both_lo  both_hi pairs_won
+      FoodSeg103 ours      mIoU 0.1663    0.1611    0.1730  0.1563  0.1762    0.1506    0.1837   0.1459   0.1881     28/28
+      FoodSeg103 ours     fwIoU 0.0942    0.0904    0.0996  0.0851  0.1038    0.0824    0.1103   0.0777   0.1133     28/28
+  FoodSeg103 released      mIoU 0.1559    0.1527    0.1588  0.1460  0.1647    0.1466    0.1657   0.1415   0.1702     55/55
+  FoodSeg103 released     fwIoU 0.0923    0.0895    0.0971  0.0838  0.1010    0.0828    0.1056   0.0780   0.1089     55/55
+           MyFoodRepo      mIoU 0.2496    0.2398    0.2599  0.2401  0.2588    0.2245    0.2774   0.2230   0.2793     28/28
+           MyFoodRepo     fwIoU 0.1512    0.1491    0.1560  0.1430  0.1589    0.1428    0.1601   0.1375   0.1648     28/28
+
+D1. SPECIFICATION TABLE (inversion)
+--------------------------------------------------------------------------------------------------------------
+               family resolution   mIoU  mIoU_gt  mIoU_minarea  fwIoU  PixAcc  AbsAreaErr  RelAreaErr  NWAE_k3  NWAE_k5  NWAE_k10 best knowledge-free  gap k3  gap k5  gap k10
+      FoodSeg103 ours       crop 0.4273   0.3702        0.4036 0.3552  0.3594      0.3589      0.3589   0.2677   0.2610    0.1538               fwIoU  0.0875  0.0942   0.2013
+  FoodSeg103 released       crop 0.4029   0.3530        0.3813 0.3393  0.3436      0.3415      0.3415   0.2618   0.2470    0.1461               fwIoU  0.0775  0.0923   0.1932
+  FoodSeg103 released       full 0.4059   0.3546        0.3821 0.3415  0.3463      0.3443      0.3443   0.2584   0.2478    0.1473               fwIoU  0.0831  0.0937   0.1942
+           MyFoodRepo       crop 0.3866   0.2986        0.3762 0.2882  0.3700      0.4061      0.4061   0.1756   0.1370    0.0837               fwIoU  0.1126  0.1512   0.2045
+
+D2. COVERAGE AT 10% UNDER THE ABSOLUTE AND THE RELATIVE TARGET
+--------------------------------------------------------------------------------------------------------------
+               family resolution            measure  cov_abs  cov_rel
+      FoodSeg103 ours       crop               mIoU    21.36    19.74
+      FoodSeg103 ours       crop            mIoU_gt    20.74    18.19
+      FoodSeg103 ours       crop       mIoU_minarea    22.08    19.53
+      FoodSeg103 ours       crop              fwIoU    26.26    23.14
+      FoodSeg103 ours       crop             PixAcc    25.39    22.77
+      FoodSeg103 ours       crop         AbsAreaErr    24.58    21.92
+      FoodSeg103 ours       crop         RelAreaErr    24.82    28.67
+      FoodSeg103 ours       crop            NWAE_k5    29.95    25.55
+      FoodSeg103 ours       crop NWAE_k5 / plate_k5    25.35    40.84
+      FoodSeg103 ours       crop             oracle    44.78    49.57
+  FoodSeg103 released       crop               mIoU    21.46    20.39
+  FoodSeg103 released       crop            mIoU_gt    21.01    17.80
+  FoodSeg103 released       crop       mIoU_minarea    21.99    19.53
+  FoodSeg103 released       crop              fwIoU    27.63    26.23
+  FoodSeg103 released       crop             PixAcc    27.42    26.33
+  FoodSeg103 released       crop         AbsAreaErr    26.37    25.34
+  FoodSeg103 released       crop         RelAreaErr    26.76    33.41
+  FoodSeg103 released       crop            NWAE_k5    30.95    29.41
+  FoodSeg103 released       crop NWAE_k5 / plate_k5    27.17    44.52
+  FoodSeg103 released       crop             oracle    47.06    53.91
+  FoodSeg103 released       full               mIoU    20.38    20.44
+  FoodSeg103 released       full            mIoU_gt    19.99    18.14
+  FoodSeg103 released       full       mIoU_minarea    19.64    19.67
+  FoodSeg103 released       full              fwIoU    23.14    23.79
+  FoodSeg103 released       full             PixAcc    23.01    23.56
+  FoodSeg103 released       full         AbsAreaErr    43.40    19.83
+  FoodSeg103 released       full         RelAreaErr    23.73    32.92
+  FoodSeg103 released       full            NWAE_k5    43.40    26.12
+  FoodSeg103 released       full NWAE_k5 / plate_k5    23.85    44.07
+  FoodSeg103 released       full             oracle    57.77    53.46
+           MyFoodRepo       crop               mIoU    23.29     9.30
+           MyFoodRepo       crop            mIoU_gt    23.45     7.03
+           MyFoodRepo       crop       mIoU_minarea    22.93     9.42
+           MyFoodRepo       crop              fwIoU    28.44     6.79
+           MyFoodRepo       crop             PixAcc    25.03     7.74
+           MyFoodRepo       crop         AbsAreaErr    19.70     7.14
+           MyFoodRepo       crop         RelAreaErr     9.50    47.13
+           MyFoodRepo       crop            NWAE_k5    44.13    13.74
+           MyFoodRepo       crop NWAE_k5 / plate_k5    24.86    61.13
+           MyFoodRepo       crop             oracle    46.60    71.41
+
+E1. DATASET-LEVEL ORDERING
+--------------------------------------------------------------------------------------------------------------
+               family               measure  spearman  misordered_pairs
+      FoodSeg103 ours    mIoU (leaderboard)     1.000                 0
+      FoodSeg103 ours mIoU (mean per image)     0.571                 7
+      FoodSeg103 ours                 fwIoU     0.929                 2
+      FoodSeg103 ours            AbsAreaErr     0.929                 2
+      FoodSeg103 ours               NWAE_k3     1.000                 0
+      FoodSeg103 ours               NWAE_k5     1.000                 0
+  FoodSeg103 released    mIoU (leaderboard)     0.927                 5
+  FoodSeg103 released mIoU (mean per image)     0.909                 6
+  FoodSeg103 released                 fwIoU     0.964                 3
+  FoodSeg103 released            AbsAreaErr     0.927                 5
+  FoodSeg103 released               NWAE_k3     0.955                 4
+  FoodSeg103 released               NWAE_k5     0.936                 4
+           MyFoodRepo    mIoU (leaderboard)     1.000                 0
+           MyFoodRepo mIoU (mean per image)     0.405                 9
+           MyFoodRepo                 fwIoU     1.000                 0
+           MyFoodRepo            AbsAreaErr     0.976                 1
+           MyFoodRepo               NWAE_k3     1.000                 0
+           MyFoodRepo               NWAE_k5     1.000                 0
+
+E2. BEST-MEMBER SELECTION OVER ALL SUBSETS (%)
+--------------------------------------------------------------------------------------------------------------
+               family               measure  subsets  exact  within_1pct
+      FoodSeg103 ours    mIoU (leaderboard)      247 100.00       100.00
+      FoodSeg103 ours mIoU (mean per image)      247  72.87        72.87
+      FoodSeg103 ours                 fwIoU      247  80.57        80.57
+      FoodSeg103 ours            AbsAreaErr      247  80.57        80.57
+      FoodSeg103 ours               NWAE_k3      247 100.00       100.00
+      FoodSeg103 ours               NWAE_k5      247 100.00       100.00
+  FoodSeg103 released    mIoU (leaderboard)     2036  85.76        98.33
+  FoodSeg103 released mIoU (mean per image)     2036  92.04        92.83
+  FoodSeg103 released                 fwIoU     2036  95.19        95.19
+  FoodSeg103 released            AbsAreaErr     2036  74.75        87.33
+  FoodSeg103 released               NWAE_k3     2036  87.33        99.90
+  FoodSeg103 released               NWAE_k5     2036  74.85        87.43
+           MyFoodRepo    mIoU (leaderboard)      247 100.00       100.00
+           MyFoodRepo mIoU (mean per image)      247  62.75        62.75
+           MyFoodRepo                 fwIoU      247 100.00       100.00
+           MyFoodRepo            AbsAreaErr      247  99.19        99.19
+           MyFoodRepo               NWAE_k3      247 100.00       100.00
+           MyFoodRepo               NWAE_k5      247 100.00       100.00
+
+E3. MODEL SELECTION BY SPLITS (excess energy error, %)
+--------------------------------------------------------------------------------------------------------------
+               family     scenario               measure  excess_pct  excess_p95  picked_best_pct
+      FoodSeg103 ours          all    mIoU (leaderboard)       0.000       0.000           100.00
+      FoodSeg103 ours          all mIoU (mean per image)       0.000       0.000           100.00
+      FoodSeg103 ours          all                 fwIoU       0.000       0.000           100.00
+      FoodSeg103 ours          all            AbsAreaErr       0.000       0.000           100.00
+      FoodSeg103 ours          all               NWAE_k3       0.000       0.000           100.00
+      FoodSeg103 ours          all               NWAE_k5       0.000       0.000           100.00
+      FoodSeg103 ours without best    mIoU (leaderboard)       1.901       5.461            27.45
+      FoodSeg103 ours without best mIoU (mean per image)       2.184       5.516            17.05
+      FoodSeg103 ours without best                 fwIoU       2.184       5.516            17.05
+      FoodSeg103 ours without best            AbsAreaErr       2.185       5.516            17.00
+      FoodSeg103 ours without best               NWAE_k3       1.261       5.401            49.90
+      FoodSeg103 ours without best               NWAE_k5       1.904       5.897            33.85
+  FoodSeg103 released          all    mIoU (leaderboard)       1.626       7.558            68.50
+  FoodSeg103 released          all mIoU (mean per image)       1.803       7.804            65.05
+  FoodSeg103 released          all                 fwIoU       0.027       0.000            97.30
+  FoodSeg103 released          all            AbsAreaErr       0.108       0.000            96.60
+  FoodSeg103 released          all               NWAE_k3       0.277       0.336            94.30
+  FoodSeg103 released          all               NWAE_k5       1.604      12.001            82.70
+  FoodSeg103 released without best    mIoU (leaderboard)       0.256       1.717            81.00
+  FoodSeg103 released without best mIoU (mean per image)       0.227       1.654            81.45
+  FoodSeg103 released without best                 fwIoU       0.264       1.709            81.00
+  FoodSeg103 released without best            AbsAreaErr       2.807       8.084            34.15
+  FoodSeg103 released without best               NWAE_k3       1.041       7.318            70.35
+  FoodSeg103 released without best               NWAE_k5       3.680       8.512            22.15
+           MyFoodRepo          all    mIoU (leaderboard)       0.000       0.000           100.00
+           MyFoodRepo          all mIoU (mean per image)       0.000       0.000           100.00
+           MyFoodRepo          all                 fwIoU       0.000       0.000           100.00
+           MyFoodRepo          all            AbsAreaErr       0.000       0.000           100.00
+           MyFoodRepo          all               NWAE_k3       0.000       0.000           100.00
+           MyFoodRepo          all               NWAE_k5       0.000       0.000           100.00
+           MyFoodRepo without best    mIoU (leaderboard)       0.000       0.000           100.00
+           MyFoodRepo without best mIoU (mean per image)      22.747      26.265             0.00
+           MyFoodRepo without best                 fwIoU       0.000       0.000           100.00
+           MyFoodRepo without best            AbsAreaErr       0.000       0.000           100.00
+           MyFoodRepo without best               NWAE_k3       0.004       0.000            99.95
+           MyFoodRepo without best               NWAE_k5       0.000       0.000           100.00
+
+F1. TIES IN THE MEASURE AMONG COMPARISONS WHERE THE TARGET DIFFERS
+--------------------------------------------------------------------------------------------------------------
+               family    measure  comparisons_with_target_difference  ties_in_measure
+      FoodSeg103 ours       mIoU                               59780                0
+      FoodSeg103 ours    mIoU_gt                               59780                0
+      FoodSeg103 ours      fwIoU                               59780                0
+      FoodSeg103 ours     PixAcc                               59780                5
+      FoodSeg103 ours AbsAreaErr                               59780                6
+      FoodSeg103 ours RelAreaErr                               59780                6
+      FoodSeg103 ours    NWAE_k2                               59780                1
+      FoodSeg103 ours    NWAE_k3                               59780                1
+      FoodSeg103 ours    NWAE_k5                               59780                0
+      FoodSeg103 ours NWAEabs_k5                               59780                0
+  FoodSeg103 released       mIoU                              117425                0
+  FoodSeg103 released    mIoU_gt                              117425                0
+  FoodSeg103 released      fwIoU                              117425                0
+  FoodSeg103 released     PixAcc                              117425                9
+  FoodSeg103 released AbsAreaErr                              117425               16
+  FoodSeg103 released RelAreaErr                              117425               16
+  FoodSeg103 released    NWAE_k2                              117425               10
+  FoodSeg103 released    NWAE_k3                              117425                2
+  FoodSeg103 released    NWAE_k5                              117425                0
+  FoodSeg103 released NWAEabs_k5                              117425                0
+           MyFoodRepo       mIoU                               78048                0
+           MyFoodRepo    mIoU_gt                               78048                0
+           MyFoodRepo      fwIoU                               78048                0
+           MyFoodRepo     PixAcc                               78048             2577
+           MyFoodRepo AbsAreaErr                               78048                6
+           MyFoodRepo RelAreaErr                               78048                6
+           MyFoodRepo    NWAE_k2                               78048                8
+           MyFoodRepo    NWAE_k3                               78048                6
+           MyFoodRepo    NWAE_k5                               78048                3
+           MyFoodRepo NWAEabs_k5                               78048                1
+
+F2. CANCELLATION RATIO
+--------------------------------------------------------------------------------------------------------------
+               family  kappa_mean_of_ratios  kappa_pooled  per_model_min  per_model_max
+      FoodSeg103 ours                0.2804        0.1883         0.2225         0.3244
+  FoodSeg103 released                0.3037        0.1865         0.2094         0.3430
+           MyFoodRepo                0.5565        0.3501         0.5060         0.5830
+
+G. ARITHMETIC AGREEMENT AND CLOSE CALLS
+--------------------------------------------------------------------------------------------------------------
+               family         measure  share_arithmetic  inv_arithmetic  inv_rest  inv_close_quarter
+      FoodSeg103 ours            mIoU            0.0000          0.0000    0.4273             0.4908
+      FoodSeg103 ours           fwIoU            0.0000          0.0000    0.3552             0.4463
+      FoodSeg103 ours         NWAE_k5            0.0000          0.0000    0.2610             0.3356
+      FoodSeg103 ours FoodArea_signed            0.0000          0.0000    0.4359             0.4766
+  FoodSeg103 released            mIoU            0.0000          0.0000    0.4029             0.4821
+  FoodSeg103 released           fwIoU            0.0000          0.0000    0.3393             0.4448
+  FoodSeg103 released         NWAE_k5            0.0000          0.0000    0.2470             0.3323
+  FoodSeg103 released FoodArea_signed            0.0000          0.0000    0.4302             0.4680
+           MyFoodRepo            mIoU            0.1219          0.1926    0.4135             0.4716
+           MyFoodRepo           fwIoU            0.1219          0.1909    0.3017             0.3618
+           MyFoodRepo         NWAE_k5            0.1219          0.0000    0.1560             0.1737
+           MyFoodRepo FoodArea_signed            0.1219          0.0000    0.2918             0.2987
+
+H1. CLASS-LEVEL BIAS IN THE TARGET
+--------------------------------------------------------------------------------------------------------------
+               family  sigma  draws  mean mIoU  mean fwIoU  mean AbsAreaErr  mean NWAE_k3  mean NWAE_k5  k5_sd  k5_below_fwIoU
+      FoodSeg103 ours    0.3    200     0.4236      0.3393           0.3353        0.3263        0.2789 0.0326             199
+      FoodSeg103 ours    0.6    200     0.4192      0.3322           0.3222        0.3683        0.3199 0.0275             124
+  FoodSeg103 released    0.3    200     0.4007      0.3230           0.3193        0.3154        0.2698 0.0275             199
+  FoodSeg103 released    0.6    200     0.3966      0.3174           0.3095        0.3539        0.3014 0.0248             150
+
+H2. PARTIAL PERMUTATION OF THE FIVE-BAND MAP
+--------------------------------------------------------------------------------------------------------------
+               family  fraction  draws   mean     sd  share_worse_than_fwIoU  fwIoU
+      FoodSeg103 ours       0.1    100 0.2896 0.0182                    0.00 0.3552
+      FoodSeg103 ours       0.2    100 0.3146 0.0194                    0.01 0.3552
+      FoodSeg103 ours       0.3    100 0.3373 0.0172                    0.14 0.3552
+      FoodSeg103 ours       0.5    100 0.3671 0.0160                    0.79 0.3552
+  FoodSeg103 released       0.1    100 0.2760 0.0157                    0.00 0.3393
+  FoodSeg103 released       0.2    100 0.3023 0.0169                    0.01 0.3393
+  FoodSeg103 released       0.3    100 0.3219 0.0190                    0.24 0.3393
+  FoodSeg103 released       0.5    100 0.3523 0.0175                    0.75 0.3393
+
+I. TEN BANDS: BANDING RULE AND REPRESENTATIVE
+--------------------------------------------------------------------------------------------------------------
+               family                               rule                         sizes  inv median  cov median  inv index  cov index  inv geometric mean  cov geometric mean
+      FoodSeg103 ours quantile cut points (banding rule)  10/11/7/13/10/11/10/10/10/11      0.1538     42.5113     0.2359    35.7905              0.1680             42.0478
+      FoodSeg103 ours          equal-count (array_split) 11/11/11/10/10/10/10/10/10/10      0.1323     42.6031     0.2313    36.5336              0.1356             42.6005
+  FoodSeg103 released quantile cut points (banding rule)  10/11/7/13/10/11/10/10/10/11      0.1461     44.5201     0.2245    37.8535              0.1605             43.6502
+  FoodSeg103 released          equal-count (array_split) 11/11/11/10/10/10/10/10/10/10      0.1272     44.7779     0.2197    38.6064              0.1312             44.6522
+
+NOTES
+--------------------------------------------------------------------------------------------------------------

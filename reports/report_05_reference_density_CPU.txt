@@ -1,0 +1,114 @@
+
+============================================================================================
+REPORT — 05_reference_density_CPU
+============================================================================================
+generated : 2026-11-06T05:24:14
+purpose   : matched-budget simulation with the reference kcal/100g values
+
+============================================================================================
+0. OUTPUT / ENVIRONMENT
+============================================================================================
+  out_dir : <FOODSEG_DATA>   (local)
+  python      : 3.13.18
+  platform    : Linux-6.6.159+-x86_64-with-glibc2.39
+  numpy       : 2.4.6
+  pandas      : 2.2.3
+  opencv      : 4.14.0
+  scipy       : 1.16.3
+  timestamp   : 2026-11-06T05:24:14
+
+============================================================================================
+1. CONFIG
+============================================================================================
+  ann_dir             = <FOODSEG_DATA>/ann_dir_test
+  n_masks             = 300
+  min_region_px       = 200
+  max_pairs_per_mask  = 6
+  beta_grid           = [-1.5, -0.75, 0.0, 0.75, 1.5]
+  attributes          = ['log_area', 'log_density']
+  base_shift          = 2.0
+  n_trials            = 20
+  kcal_err_sigmas     = [0.0, 0.25, 0.5]
+  thickness_sigmas    = [0.0, 0.3, 0.6]
+  coarse_levels       = [2, 3, 5]
+  budget_tol          = 0.02
+  bisect_iters        = 40
+  random_seed         = 42
+  project_dir         = <FOODSEG_DATA>
+  save_csv            = True
+
+============================================================================================
+2. CLASS NAMES  [uncertainty layer 1]
+============================================================================================
+  source  : builtin table — FoodSeg103 class list
+  classes : 103
+  self-check: missing ids none | duplicate names none
+
+============================================================================================
+3. ENERGY DENSITY TABLE  [uncertainty layer 2]
+============================================================================================
+  matched : 103 classes   missing: 0
+  kcal/100g  min=1  median=66  max=654   ratio=654x
+  log-sigma of the reference values = 1.218
+
+  highest: [(654.0, 'walnut'), (579.0, 'almond'), (567.0, 'peanut'), (553.0, 'cashew'), (535.0, 'chocolate')]
+  lowest : [(1.0, 'coffee'), (1.0, 'tea'), (12.0, 'bamboo shoots'), (12.0, 'rape'), (14.0, 'lettuce')]
+
+============================================================================================
+4. DATA
+============================================================================================
+  scenes=1611  classes=84  covered=84
+  budget spread max = 0.108%
+
+============================================================================================
+5. RESULTS — inversion rate  [rows = measure, columns = thickness_sigma]
+============================================================================================
+  0.5 = chance ; NWAE_oracle uses the exact densities: reference ceiling only
+    thickness_sigma     0.0     0.3     0.6
+    metric                                 
+    NWAE_oracle      0.0133  0.0115  0.0112
+    NWAE_err0.25     0.0142  0.0162  0.0172
+    NWAE_coarse5     0.0167  0.0223  0.0365
+    NWAE_err0.5      0.0298  0.0262  0.0348
+    NWAE_coarse3     0.0567  0.0343  0.0405
+    NWAE_coarse2     0.0600  0.0462  0.0463
+    d_AbsAreaErr     0.2943  0.3117  0.3579
+    d_RelAreaErr     0.5600  0.5678  0.5603
+    d_fwIoU          0.5600  0.5680  0.5603
+    d_mDice          0.5933  0.6070  0.6022
+    d_mIoU           0.5933  0.6077  0.6020
+    d_PixAcc         0.6000  0.6038  0.5900
+
+============================================================================================
+6. RESULTS — top-1 accuracy
+============================================================================================
+    thickness_sigma  0.0  0.3   0.6
+    metric                         
+    NWAE_coarse2     1.0  1.0  0.70
+    NWAE_coarse3     1.0  1.0  0.75
+    NWAE_coarse5     1.0  1.0  0.75
+    NWAE_err0.25     1.0  1.0  0.80
+    NWAE_err0.5      1.0  1.0  0.70
+    NWAE_oracle      1.0  1.0  0.80
+    d_AbsAreaErr     1.0  1.0  0.70
+    d_PixAcc         0.0  0.0  0.00
+    d_RelAreaErr     0.0  0.0  0.00
+    d_fwIoU          0.0  0.0  0.00
+    d_mDice          0.0  0.0  0.00
+    d_mIoU           0.0  0.0  0.00
+
+============================================================================================
+7. FLAGS
+============================================================================================
+  [OK] all 103 class names present and verified (builtin table — FoodSeg103 class list)
+  [KCAL-CONF] 10 classes have highly uncertain kcal values (sauce/soup/etc) -> see rows NWAE_err0.25, NWAE_err0.5 for robustness
+  [BASELINE] thickness=0: mIoU inversion=59.3%  AbsAreaErr=29.4%
+  [COARSE2] inversion=6.0% (recovered 83.4%)
+  [COARSE3] inversion=5.7% (recovered 84.6%)
+  [COARSE5] inversion=1.7% (recovered 98.8%)
+  [THICKNESS] at sigma=0.6: mIoU=60.2%  best coarse NWAE=3.6%
+              mIoU - best coarse >= 0.15: YES
+
+============================================================================================
+END OF REPORT
+============================================================================================

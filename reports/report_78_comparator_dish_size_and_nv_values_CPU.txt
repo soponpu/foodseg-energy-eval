@@ -1,0 +1,613 @@
+==============================================================================================================
+REPORT — 78_comparator_dish_size_and_nv_values_CPU
+==============================================================================================================
+generated : 2026-12-12T09:41:10
+config    : {'table': 'energy_density_table_sr28.csv', 'n_boot': 2000, 'seed': 42, 'budget': 0.1}
+
+STATUS
+  A: OK
+  B: OK
+  C: OK
+  D: OK
+  E: OK
+  F: OK
+  G: OK
+  H: OK
+  I: OK
+  J: OK
+  K: OK
+
+KEY
+  A N5k run 2, EWAE k=5, dish per-gram: zero crossings of the lead over AbsAreaErr: 0.759
+  A N5k run 2, EWAE k=5, dish per-gram: minimum lead over AbsAreaErr in 0.60-1.50: -0.56 at scale 0.60
+  A N5k run 2, EWAE k=5, SR28: zero crossings of the lead over AbsAreaErr: 0.626, 0.696, 0.703
+  A N5k run 2, EWAE k=5, SR28: minimum lead over AbsAreaErr in 0.60-1.50: -0.10 at scale 0.60
+  A N5k new folds, EWAE k=5, dish per-gram: zero crossings of the lead over AbsAreaErr: 0.617
+  A N5k new folds, EWAE k=5, dish per-gram: minimum lead over AbsAreaErr in 0.60-1.50: -0.02 at scale 0.60
+  A N5k new folds, EWAE k=5, SR28: zero crossings of the lead over AbsAreaErr: 0.807
+  A N5k new folds, EWAE k=5, SR28: minimum lead over AbsAreaErr in 0.60-1.50: -0.54 at scale 0.60
+  C replaced NutritionVerse-Real values: near-whole-chicken: 480 -> SR28 05009 Chicken, broilers or fryers, meat and skin, cooked, roasted, 239; costco-egg: 48 -> SR28 01129 Egg, whole, cooked, hard-boiled, 155
+  C SD of log per-gram values over NV groups, released / replaced: 0.758 / 0.709
+  D N5k run 2, weighed energy W: lowest minus highest quartile, dish per-gram over fwIoU: +8.67 [4.45, 12.92]
+  D N5k run 2, estimated energy with true masks: lowest minus highest quartile, dish per-gram over fwIoU: +6.19 [1.92, 10.58]
+  D N5k run 2, visible food area: lowest minus highest quartile, dish per-gram over fwIoU: -2.43 [-6.62, 1.79]
+  D N5k run 2: share of W energy in the lowest W quartile: 2.7%
+  D N5k run 2: share of W energy in the lowest quartile of estimated energy: 3.6%
+  D N5k new folds, weighed energy W: lowest minus highest quartile, dish per-gram over fwIoU: +12.20 [8.04, 16.48]
+  D N5k new folds, estimated energy with true masks: lowest minus highest quartile, dish per-gram over fwIoU: +9.64 [5.49, 14.15]
+  D N5k new folds, visible food area: lowest minus highest quartile, dish per-gram over fwIoU: +0.06 [-4.09, 4.36]
+  D N5k new folds: share of W energy in the lowest W quartile: 2.7%
+  D N5k new folds: share of W energy in the lowest quartile of estimated energy: 3.6%
+  D NV, weighed energy W: lowest minus highest quartile, dish per-gram over fwIoU: +3.18 [-0.75, 7.21]
+  D NV, estimated energy with true masks: lowest minus highest quartile, dish per-gram over fwIoU: -0.02 [-4.03, 3.93]
+  D NV, visible food area: lowest minus highest quartile, dish per-gram over fwIoU: -4.23 [-8.34, -0.33]
+  D NV: share of W energy in the lowest W quartile: 5.4%
+  D NV: share of W energy in the lowest quartile of estimated energy: 7.5%
+  E N5k run 2: signed weighted form equals the released EWAE: True
+  E N5k run 2: background share of ground-truth pixels: 83.0%
+  E N5k new folds: signed weighted form equals the released EWAE: True
+  E N5k new folds: background share of ground-truth pixels: 83.0%
+  E NV: signed weighted form equals the released EWAE: True
+  E NV: background share of ground-truth pixels: 88.1%
+  J unmasked energy on the evaluated Nutrition5k dishes (dish total minus annotated), share of total energy / share of it from fat (9 kcal per g): 11.4% / 73.3%
+
+A_sign_split_two_references
+--------------------------------------------------------------------------------------------------------------
+            set  reference                 ranking  n_neg  n_pos        lead_all        lead_b_neg       lead_b_pos
+      N5k run 2      fwIoU EWAE k=5, dish per-gram    479    491 +3.0 [1.4, 4.5] -3.8 [-6.1, -1.8] +9.6 [7.6, 11.7]
+      N5k run 2      fwIoU          EWAE k=5, SR28    479    491 +2.3 [0.8, 3.8] -3.9 [-6.2, -1.7] +8.4 [6.3, 10.5]
+      N5k run 2      fwIoU  estimator's own change    479    491 +4.0 [2.2, 5.7]  -1.6 [-4.2, 1.0] +9.4 [7.0, 11.8]
+      N5k run 2 AbsAreaErr EWAE k=5, dish per-gram    479    491 +2.8 [1.5, 3.9]  +0.2 [-1.7, 1.8]  +5.2 [3.6, 6.9]
+      N5k run 2 AbsAreaErr          EWAE k=5, SR28    479    491 +2.1 [0.9, 3.3]  +0.1 [-1.6, 1.8]  +4.0 [2.4, 5.7]
+      N5k run 2 AbsAreaErr  estimator's own change    479    491 +3.7 [2.3, 5.2]   +2.5 [0.3, 4.5]  +5.0 [3.2, 6.9]
+  N5k new folds      fwIoU EWAE k=5, dish per-gram    489    481 +2.3 [0.7, 3.9] -4.4 [-6.5, -2.3] +9.2 [7.1, 11.3]
+  N5k new folds      fwIoU          EWAE k=5, SR28    489    481 +1.9 [0.3, 3.5] -5.7 [-7.8, -3.5] +9.6 [7.4, 11.7]
+  N5k new folds      fwIoU  estimator's own change    489    481 +3.8 [2.0, 5.6]  -2.2 [-4.6, 0.3] +9.9 [7.4, 12.3]
+  N5k new folds AbsAreaErr EWAE k=5, dish per-gram    489    481 +2.4 [1.1, 3.6]  +1.0 [-0.8, 2.8]  +3.7 [2.2, 5.3]
+  N5k new folds AbsAreaErr          EWAE k=5, SR28    489    481 +1.9 [0.7, 3.1]  -0.2 [-2.1, 1.5]  +4.1 [2.5, 5.7]
+  N5k new folds AbsAreaErr  estimator's own change    489    481 +3.8 [2.4, 5.3]   +3.2 [1.1, 5.4]  +4.4 [2.4, 6.4]
+
+A_scale_over_AbsAreaErr
+--------------------------------------------------------------------------------------------------------------
+            set  scale  share_overestimated   fwIoU  AbsAreaErr  EWAE k=5, dish per-gram over AbsAreaErr  EWAE k=5, SR28 over AbsAreaErr  estimator's own change over AbsAreaErr
+      N5k run 2   0.60               6.7010 44.6335     48.3331                                  -0.5599                         -0.1031                                  1.6851
+      N5k run 2   0.65              10.0000 44.3867     47.3865                                  -0.3315                          0.0958                                  1.9651
+      N5k run 2   0.70              13.9175 44.4236     46.9297                                  -0.2137                         -0.0074                                  1.8840
+      N5k run 2   0.75              18.2474 44.0700     46.3550                                  -0.0516                          0.1031                                  2.0019
+      N5k run 2   0.80              22.5773 44.0147     45.9093                                   0.2284                          0.3168                                  2.2892
+      N5k run 2   0.85              28.9691 43.5396     45.0805                                   0.7883                          0.7367                                  2.9669
+      N5k run 2   0.90              35.8763 43.7127     44.4653                                   1.5029                          1.3703                                  3.2910
+      N5k run 2   0.95              42.7835 44.2873     44.6937                                   2.3575                          1.7682                                  3.5931
+      N5k run 2   1.00              50.6186 44.2652     44.0491                                   2.7554                          2.0923                                  3.7441
+      N5k run 2   1.05              58.8660 44.7514     43.7838                                   2.6817                          2.0186                                  3.8030
+      N5k run 2   1.10              65.2577 45.1750     43.6254                                   3.0795                          2.4901                                  4.1050
+      N5k run 2   1.15              70.0000 45.8048     43.9680                                   3.4405                          2.8732                                  4.5544
+      N5k run 2   1.20              75.1546 46.2541     43.8280                                   3.3816                          2.9174                                  4.3924
+      N5k run 2   1.25              79.7938 46.9208     44.2959                                   3.6689                          3.2858                                  4.5987
+      N5k run 2   1.30              82.4742 47.5985     44.7784                                   3.6689                          3.1606                                  4.4882
+      N5k run 2   1.35              85.9794 48.0074     44.7305                                   3.6689                          3.3153                                  4.4661
+      N5k run 2   1.40              88.6598 48.5562     45.2426                                   3.7500                          3.2637                                  4.0020
+      N5k run 2   1.45              90.1031 49.1308     45.6993                                   3.9710                          3.3890                                  3.8473
+      N5k run 2   1.50              90.8247 49.6722     46.1819                                   4.0152                          3.4258                                  3.5894
+  N5k new folds   0.60               6.5979 41.7771     47.3054                                  -0.0223                         -0.5399                                  1.7635
+  N5k new folds   0.65               9.1753 41.7035     46.4287                                   0.0439                         -0.4148                                  1.9180
+  N5k new folds   0.70              13.7113 41.7403     45.7509                                   0.1176                         -0.4664                                  1.8736
+  N5k new folds   0.75              17.9381 41.9686     44.9958                                   0.3606                         -0.2971                                  2.3338
+  N5k new folds   0.80              22.5773 42.3148     44.9442                                   0.4711                         -0.0908                                  2.3927
+  N5k new folds   0.85              28.5567 42.9592     45.0437                                   1.0126                          0.5648                                  2.7021
+  N5k new folds   0.90              35.4639 42.9040     44.2075                                   1.5134                          0.8889                                  3.2543
+  N5k new folds   0.95              42.3711 43.6736     44.6642                                   1.9150                          1.4524                                  3.7074
+  N5k new folds   1.00              49.5876 44.3180     44.3290                                   2.3569                          1.9091                                  3.8105
+  N5k new folds   1.05              57.0103 44.9698     44.3106                                   3.1526                          2.5279                                  4.3555
+  N5k new folds   1.10              63.6082 45.6105     44.0970                                   3.5135                          2.8668                                  4.7974
+  N5k new folds   1.15              68.4536 46.3581     44.4358                                   3.9445                          3.3640                                  5.1989
+  N5k new folds   1.20              74.7423 47.4223     44.8963                                   4.2245                          3.7324                                  5.4126
+  N5k new folds   1.25              79.4845 48.2987     45.4415                                   4.5044                          3.8798                                  5.5601
+  N5k new folds   1.30              82.2680 48.9505     45.6662                                   4.4971                          3.9461                                  5.3981
+  N5k new folds   1.35              85.5670 49.6686     45.9719                                   4.2908                          3.9019                                  5.1256
+  N5k new folds   1.40              88.2474 50.4272     46.1487                                   4.3498                          4.0272                                  4.9194
+  N5k new folds   1.45              89.8969 51.1379     46.6645                                   4.0588                          3.8394                                  4.2235
+  N5k new folds   1.50              90.7216 51.6902     46.9297                                   3.8452                          3.7437                                  3.8700
+
+A_scale_over_AbsAreaErr_ci
+--------------------------------------------------------------------------------------------------------------
+            set  scale                 ranking lead_over_AbsAreaErr
+      N5k run 2    0.8 EWAE k=5, dish per-gram  +0.23 [-0.96, 1.55]
+      N5k run 2    0.8          EWAE k=5, SR28  +0.32 [-0.97, 1.64]
+      N5k run 2    0.8  estimator's own change   +2.29 [0.79, 3.89]
+      N5k run 2    0.9 EWAE k=5, dish per-gram   +1.50 [0.33, 2.75]
+      N5k run 2    0.9          EWAE k=5, SR28   +1.37 [0.15, 2.63]
+      N5k run 2    0.9  estimator's own change   +3.29 [1.85, 4.76]
+      N5k run 2    1.0 EWAE k=5, dish per-gram   +2.76 [1.56, 4.01]
+      N5k run 2    1.0          EWAE k=5, SR28   +2.09 [0.89, 3.24]
+      N5k run 2    1.0  estimator's own change   +3.74 [2.38, 5.18]
+      N5k run 2    1.1 EWAE k=5, dish per-gram   +3.08 [1.91, 4.24]
+      N5k run 2    1.1          EWAE k=5, SR28   +2.49 [1.28, 3.68]
+      N5k run 2    1.1  estimator's own change   +4.11 [2.72, 5.44]
+      N5k run 2    1.2 EWAE k=5, dish per-gram   +3.38 [2.19, 4.57]
+      N5k run 2    1.2          EWAE k=5, SR28   +2.92 [1.70, 4.13]
+      N5k run 2    1.2  estimator's own change   +4.39 [2.97, 5.73]
+  N5k new folds    0.8 EWAE k=5, dish per-gram  +0.47 [-0.70, 1.78]
+  N5k new folds    0.8          EWAE k=5, SR28  -0.09 [-1.31, 1.18]
+  N5k new folds    0.8  estimator's own change   +2.39 [0.84, 3.99]
+  N5k new folds    0.9 EWAE k=5, dish per-gram   +1.51 [0.33, 2.71]
+  N5k new folds    0.9          EWAE k=5, SR28  +0.89 [-0.31, 2.09]
+  N5k new folds    0.9  estimator's own change   +3.25 [1.78, 4.76]
+  N5k new folds    1.0 EWAE k=5, dish per-gram   +2.36 [1.15, 3.54]
+  N5k new folds    1.0          EWAE k=5, SR28   +1.91 [0.70, 3.09]
+  N5k new folds    1.0  estimator's own change   +3.81 [2.44, 5.22]
+  N5k new folds    1.1 EWAE k=5, dish per-gram   +3.51 [2.24, 4.75]
+  N5k new folds    1.1          EWAE k=5, SR28   +2.87 [1.64, 4.06]
+  N5k new folds    1.1  estimator's own change   +4.80 [3.29, 6.25]
+  N5k new folds    1.2 EWAE k=5, dish per-gram   +4.22 [2.94, 5.46]
+  N5k new folds    1.2          EWAE k=5, SR28   +3.73 [2.42, 4.98]
+  N5k new folds    1.2  estimator's own change   +5.41 [3.91, 6.92]
+
+B_lead_by_dish_energy
+--------------------------------------------------------------------------------------------------------------
+            set  quartile kcal_range  dishes  median_b_pct  reference                 ranking    lead      lo      hi
+      N5k run 2         1       1-50     243       17.5925      fwIoU EWAE k=5, dish per-gram  8.6858  5.4340 11.8753
+      N5k run 2         1       1-50     243       17.5925      fwIoU          EWAE k=5, SR28  8.5387  5.2889 11.8006
+      N5k run 2         1       1-50     243       17.5925 AbsAreaErr EWAE k=5, dish per-gram  4.6625  2.3774  7.1609
+      N5k run 2         1       1-50     243       17.5925 AbsAreaErr          EWAE k=5, SR28  4.5154  2.3351  7.0468
+      N5k run 2         2     50-154     242        8.0716      fwIoU EWAE k=5, dish per-gram  2.4247 -0.3280  5.1724
+      N5k run 2         2     50-154     242        8.0716      fwIoU          EWAE k=5, SR28  2.4099 -0.2937  5.2547
+      N5k run 2         2     50-154     242        8.0716 AbsAreaErr EWAE k=5, dish per-gram  3.0585  0.9480  5.1165
+      N5k run 2         2     50-154     242        8.0716 AbsAreaErr          EWAE k=5, SR28  3.0437  0.8931  5.1973
+      N5k run 2         3    155-306     242       -1.4122      fwIoU EWAE k=5, dish per-gram  0.7527 -2.4189  3.7119
+      N5k run 2         3    155-306     242       -1.4122      fwIoU          EWAE k=5, SR28 -0.2361 -3.1445  2.4923
+      N5k run 2         3    155-306     242       -1.4122 AbsAreaErr EWAE k=5, dish per-gram  1.5791 -0.9463  4.1771
+      N5k run 2         3    155-306     242       -1.4122 AbsAreaErr          EWAE k=5, SR28  0.5903 -1.7407  2.9388
+      N5k run 2         4   307-1148     243      -11.9611      fwIoU EWAE k=5, dish per-gram  0.0147 -2.9867  2.9636
+      N5k run 2         4   307-1148     243      -11.9611      fwIoU          EWAE k=5, SR28 -1.4844 -4.5456  1.6626
+      N5k run 2         4   307-1148     243      -11.9611 AbsAreaErr EWAE k=5, dish per-gram  1.7196 -0.7206  4.3081
+      N5k run 2         4   307-1148     243      -11.9611 AbsAreaErr          EWAE k=5, SR28  0.2205 -2.2082  2.8051
+  N5k new folds         1       1-50     243       17.1140      fwIoU EWAE k=5, dish per-gram  9.7982  6.6101 12.9238
+  N5k new folds         1       1-50     243       17.1140      fwIoU          EWAE k=5, SR28  9.2299  5.8118 12.5113
+  N5k new folds         1       1-50     243       17.1140 AbsAreaErr EWAE k=5, dish per-gram  4.4065  1.8858  7.1605
+  N5k new folds         1       1-50     243       17.1140 AbsAreaErr          EWAE k=5, SR28  3.8382  1.2109  6.7083
+  N5k new folds         2     50-154     242        6.0535      fwIoU EWAE k=5, dish per-gram  1.7058 -1.2713  4.7659
+  N5k new folds         2     50-154     242        6.0535      fwIoU          EWAE k=5, SR28  2.0306 -0.9370  4.9845
+  N5k new folds         2     50-154     242        6.0535 AbsAreaErr EWAE k=5, dish per-gram  1.9619 -0.0255  3.9580
+  N5k new folds         2     50-154     242        6.0535 AbsAreaErr          EWAE k=5, SR28  2.2867  0.3820  4.2205
+  N5k new folds         3    155-306     242       -1.4103      fwIoU EWAE k=5, dish per-gram  0.2740 -2.4054  3.0820
+  N5k new folds         3    155-306     242       -1.4103      fwIoU          EWAE k=5, SR28  0.2445 -2.6185  3.0253
+  N5k new folds         3    155-306     242       -1.4103 AbsAreaErr EWAE k=5, dish per-gram  2.4282  0.1409  4.7417
+  N5k new folds         3    155-306     242       -1.4103 AbsAreaErr          EWAE k=5, SR28  2.3987  0.0699  4.6882
+  N5k new folds         4   307-1148     243      -12.1289      fwIoU EWAE k=5, dish per-gram -2.4023 -5.4997  0.6172
+  N5k new folds         4   307-1148     243      -12.1289      fwIoU          EWAE k=5, SR28 -3.9163 -7.0968 -0.7539
+  N5k new folds         4   307-1148     243      -12.1289 AbsAreaErr EWAE k=5, dish per-gram  0.6321 -2.0262  3.4166
+  N5k new folds         4   307-1148     243      -12.1289 AbsAreaErr          EWAE k=5, SR28 -0.8820 -3.4486  1.7586
+             NV         1     23-339     199       24.7702      fwIoU EWAE k=5, dish per-gram  1.7232 -1.2513  4.9244
+             NV         1     23-339     199       24.7702      fwIoU          EWAE k=5, SR28  1.9413 -1.4792  5.5286
+             NV         1     23-339     199       24.7702 AbsAreaErr EWAE k=5, dish per-gram -0.6670 -3.1595  1.9212
+             NV         1     23-339     199       24.7702 AbsAreaErr          EWAE k=5, SR28 -0.4489 -3.3363  2.4513
+             NV         2    340-576     203       16.8258      fwIoU EWAE k=5, dish per-gram  2.8677 -0.2736  6.0799
+             NV         2    340-576     203       16.8258      fwIoU          EWAE k=5, SR28  1.1452 -1.7373  3.9978
+             NV         2    340-576     203       16.8258 AbsAreaErr EWAE k=5, dish per-gram  2.0569 -0.7776  4.9498
+             NV         2    340-576     203       16.8258 AbsAreaErr          EWAE k=5, SR28  0.3344 -2.2855  2.7742
+             NV         3    576-882     203       11.3036      fwIoU EWAE k=5, dish per-gram  0.4926 -1.8608  2.6884
+             NV         3    576-882     203       11.3036      fwIoU          EWAE k=5, SR28 -0.2639 -3.1364  2.6279
+             NV         3    576-882     203       11.3036 AbsAreaErr EWAE k=5, dish per-gram  0.0958 -2.3765  2.5936
+             NV         3    576-882     203       11.3036 AbsAreaErr          EWAE k=5, SR28 -0.6607 -3.6601  2.4209
+             NV         4   891-3724     203       -5.4593      fwIoU EWAE k=5, dish per-gram -1.4602 -3.9977  0.9550
+             NV         4   891-3724     203       -5.4593      fwIoU          EWAE k=5, SR28 -0.5278 -3.1972  1.9257
+             NV         4   891-3724     203       -5.4593 AbsAreaErr EWAE k=5, dish per-gram -1.4251 -3.7919  0.8679
+             NV         4   891-3724     203       -5.4593 AbsAreaErr          EWAE k=5, SR28 -0.4926 -2.7534  1.7088
+
+B_error_sizes_kcal
+--------------------------------------------------------------------------------------------------------------
+            set  median_dish_kcal  median_abs_b_kcal  median_abs_s_kcal  ratio_kcal_medians  ratio_kcal_means  ratio_relative_medians
+      N5k run 2          154.7119            20.2510             4.2828              4.7285            2.4279                  6.1194
+  N5k new folds          154.7119            21.0562             4.2018              5.0113            2.4072                  6.1059
+             NV          575.9500           196.1384            19.7915              9.9102            3.0340                 10.9096
+
+C_nv_item_values
+--------------------------------------------------------------------------------------------------------------
+                            item   n  kcal_per_100g  energy_share
+                  cucumber-piece  34           16.0           0.1
+                          carrot  58           41.0           0.1
+                      asian-pear  26           42.0           1.8
+          half-shrimp-salad-roll  22           45.0           0.2
+               shrimp-salad-roll  16           45.0           0.4
+                      costco-egg  29           48.0           0.4
+                red-yellow-apple   7           57.0           0.4
+                       red-apple  28           59.0           1.2
+               stack-of-tofu-4pc  30           76.0           1.0
+                         lobster  16           89.0           0.6
+                            corn  13          106.0           0.5
+    costco-cucumber-sushi-roll-1  22          117.0           0.2
+       costco-salad-sushi-roll-1  30          117.0           0.5
+                         lasagna  17          130.0           3.3
+             salad-chicken-strip  18          151.0           0.4
+                        meatball  25          160.0           0.7
+           costco-tuna-rice-ball  21          160.0           0.7
+                     tuna-nigiri   2          160.0           0.1
+                   salmon-nigiri   2          160.0           0.1
+                   shrimp-nigiri   2          160.0           0.0
+      costco-shrimp-sushi-roll-1  37          160.0           0.8
+  costco-california-sushi-roll-1  27          160.0           0.5
+                salad-beef-strip  23          172.4           0.2
+                  chicken-breast  28          184.0           1.2
+                     chicken-leg  29          184.0           3.0
+       toast-with-strawberry-jam  17          187.6           0.8
+                      lamb-shank  33          195.0           6.2
+                 crispy-pork-rib  17          224.0           0.5
+                veal-kebab-piece  45          231.0           1.1
+                        meatloaf  23          233.0          18.0
+                       pork-feet  39          238.0           2.0
+              half-minced-shrimp  25          242.0           1.2
+                     steak-piece  12          245.0           0.3
+                           steak  27          245.0           4.9
+                             rib  31          248.0           4.9
+                 half-bread-loaf  32          261.0           1.7
+                       hamburger  11          263.0           4.1
+                chicken-sandwich  12          276.0           4.0
+                     plain-toast  21          288.0           1.2
+                    chicken-wing 105          310.0           6.7
+                      french-fry 110          312.0           0.8
+           chocolate-granola-bar  14          397.0           1.0
+      captain-crunch-granola-bar  13          480.0           0.7
+       nature-valley-granola-bar  18          480.0           0.8
+              near-whole-chicken  17          480.0          20.6
+
+C_nv_test2_with_replaced_values
+--------------------------------------------------------------------------------------------------------------
+                     values  changed_images  mean_dish_kcal  ratio_b_s   fwIoU  EWAE_dish EWAE k=5, dish per-gram over fwIoU EWAE k=5, SR28 over fwIoU EWAE k=5, dish per-gram over AbsAreaErr EWAE k=5, SR28 over AbsAreaErr
+                   released               0        849.9812    10.9096 44.9410    44.0393                +0.90 [-0.47, 2.31]       +0.57 [-0.95, 2.05]                     +0.02 [-1.25, 1.30]            -0.32 [-1.67, 0.98]
+  chicken and egg from SR28             101        769.3224    11.1123 45.5068    44.3904                +1.12 [-0.11, 2.47]       +0.91 [-0.54, 2.37]                     +0.17 [-1.02, 1.42]            -0.03 [-1.35, 1.24]
+
+D_lead_by_dish_size
+--------------------------------------------------------------------------------------------------------------
+            set                            split  quartile        range  dishes  share_overestimated  reference                 ranking    lead      lo      hi  lead_sign_balanced    lo_b    hi_b
+      N5k run 2                 weighed energy W         1         1-50     243              67.4897      fwIoU EWAE k=5, dish per-gram  8.6858  5.5281 11.8542              5.6622  2.3931  8.9925
+      N5k run 2                 weighed energy W         1         1-50     243              67.4897      fwIoU          EWAE k=5, SR28  8.5387  5.1779 11.7288              5.4127  2.0851  8.8071
+      N5k run 2                 weighed energy W         1         1-50     243              67.4897 AbsAreaErr EWAE k=5, dish per-gram  4.6625  2.4507  6.9040              3.8882  1.5697  6.1559
+      N5k run 2                 weighed energy W         1         1-50     243              67.4897 AbsAreaErr          EWAE k=5, SR28  4.5154  2.3116  6.7359              3.6386  1.3275  5.8773
+      N5k run 2                 weighed energy W         2       50-154     242              59.0909      fwIoU EWAE k=5, dish per-gram  2.4247 -0.3518  5.2141              1.7476 -1.1072  4.4883
+      N5k run 2                 weighed energy W         2       50-154     242              59.0909      fwIoU          EWAE k=5, SR28  2.4099 -0.5832  5.2556              1.7574 -1.2036  4.5971
+      N5k run 2                 weighed energy W         2       50-154     242              59.0909 AbsAreaErr EWAE k=5, dish per-gram  3.0585  0.8618  5.2459              2.9881  0.8387  5.1466
+      N5k run 2                 weighed energy W         2       50-154     242              59.0909 AbsAreaErr          EWAE k=5, SR28  3.0437  0.9045  5.3041              2.9979  0.8552  5.2201
+      N5k run 2                 weighed energy W         3      155-306     242              47.9339      fwIoU EWAE k=5, dish per-gram  0.7527 -2.1709  3.6381              1.0478 -1.6600  3.7597
+      N5k run 2                 weighed energy W         3      155-306     242              47.9339      fwIoU          EWAE k=5, SR28 -0.2361 -3.0244  2.6522             -0.0032 -2.6006  2.7317
+      N5k run 2                 weighed energy W         3      155-306     242              47.9339 AbsAreaErr EWAE k=5, dish per-gram  1.5791 -0.9622  4.0639              1.7461 -0.6969  4.1855
+      N5k run 2                 weighed energy W         3      155-306     242              47.9339 AbsAreaErr          EWAE k=5, SR28  0.5903 -1.7939  3.0678              0.6952 -1.6717  3.1551
+      N5k run 2                 weighed energy W         4     307-1148     243              27.9835      fwIoU EWAE k=5, dish per-gram  0.0147 -2.9841  2.9862              2.8843  0.1011  5.7362
+      N5k run 2                 weighed energy W         4     307-1148     243              27.9835      fwIoU          EWAE k=5, SR28 -1.4844 -4.6418  1.7707              0.5429 -2.5300  3.7186
+      N5k run 2                 weighed energy W         4     307-1148     243              27.9835 AbsAreaErr EWAE k=5, dish per-gram  1.7196 -0.8517  4.2598              3.0885  0.2861  5.8209
+      N5k run 2                 weighed energy W         4     307-1148     243              27.9835 AbsAreaErr          EWAE k=5, SR28  0.2205 -2.3964  2.7996              0.7471 -2.2535  3.6815
+      N5k run 2 estimated energy with true masks         1         1-55     243              58.4362      fwIoU EWAE k=5, dish per-gram  7.8487  4.6191 11.0103              6.3589  3.3706  9.4546
+      N5k run 2 estimated energy with true masks         1         1-55     243              58.4362      fwIoU          EWAE k=5, SR28  7.9370  4.4680 11.2107              6.2813  3.0937  9.4634
+      N5k run 2 estimated energy with true masks         1         1-55     243              58.4362 AbsAreaErr EWAE k=5, dish per-gram  4.5749  2.2584  6.9110              4.1906  1.8707  6.4955
+      N5k run 2 estimated energy with true masks         1         1-55     243              58.4362 AbsAreaErr          EWAE k=5, SR28  4.6631  2.2359  6.9983              4.1129  1.6799  6.4840
+      N5k run 2 estimated energy with true masks         2       55-160     242              52.4793      fwIoU EWAE k=5, dish per-gram  2.4535 -0.3535  5.1304              2.2860 -0.4704  4.9441
+      N5k run 2 estimated energy with true masks         2       55-160     242              52.4793      fwIoU          EWAE k=5, SR28  1.9365 -0.8542  4.7231              1.7936 -0.9601  4.5272
+      N5k run 2 estimated energy with true masks         2       55-160     242              52.4793 AbsAreaErr EWAE k=5, dish per-gram  3.5451  1.3497  5.7107              3.5761  1.3924  5.7516
+      N5k run 2 estimated energy with true masks         2       55-160     242              52.4793 AbsAreaErr          EWAE k=5, SR28  3.0281  0.9682  5.3404              3.0837  0.9899  5.4102
+      N5k run 2 estimated energy with true masks         3      161-293     242              43.8017      fwIoU EWAE k=5, dish per-gram -0.0886 -2.8166  2.7778              0.5390 -2.2701  3.4074
+      N5k run 2 estimated energy with true masks         3      161-293     242              43.8017      fwIoU          EWAE k=5, SR28 -0.5461 -3.4213  2.3448             -0.0988 -2.9984  2.7705
+      N5k run 2 estimated energy with true masks         3      161-293     242              43.8017 AbsAreaErr EWAE k=5, dish per-gram  0.6347 -1.7558  2.9590              1.0484 -1.3249  3.2810
+      N5k run 2 estimated energy with true masks         3      161-293     242              43.8017 AbsAreaErr          EWAE k=5, SR28  0.1771 -2.2652  2.6010              0.4106 -2.0415  2.7729
+      N5k run 2 estimated energy with true masks         4      293-987     243              47.7366      fwIoU EWAE k=5, dish per-gram  1.6608 -1.5051  4.8367              2.0555 -0.7879  4.8801
+      N5k run 2 estimated energy with true masks         4      293-987     243              47.7366      fwIoU          EWAE k=5, SR28 -0.1029 -3.1286  2.8918              0.2269 -2.5358  3.0227
+      N5k run 2 estimated energy with true masks         4      293-987     243              47.7366 AbsAreaErr EWAE k=5, dish per-gram  2.2634 -0.3717  4.8975              2.4707 -0.0007  4.9276
+      N5k run 2 estimated energy with true masks         4      293-987     243              47.7366 AbsAreaErr          EWAE k=5, SR28  0.4997 -1.8806  2.9763              0.6421 -1.7546  3.0400
+      N5k run 2                visible food area         1   3362-23055     243              52.6749      fwIoU EWAE k=5, dish per-gram  1.1288 -2.0426  4.0847              0.6510 -2.2638  3.5595
+      N5k run 2                visible food area         1   3362-23055     243              52.6749      fwIoU          EWAE k=5, SR28  1.1141 -2.2279  4.2090              0.6545 -2.3030  3.7035
+      N5k run 2                visible food area         1   3362-23055     243              52.6749 AbsAreaErr EWAE k=5, dish per-gram  0.5299 -0.9500  1.9523              0.4381 -1.0137  1.8241
+      N5k run 2                visible food area         1   3362-23055     243              52.6749 AbsAreaErr          EWAE k=5, SR28  0.5152 -1.0648  1.9462              0.4415 -1.1206  1.8592
+      N5k run 2                visible food area         2  23088-46288     242              53.7190      fwIoU EWAE k=5, dish per-gram  1.9489 -1.3439  5.2651              1.3886 -1.8572  4.5230
+      N5k run 2                visible food area         2  23088-46288     242              53.7190      fwIoU          EWAE k=5, SR28  2.5395 -0.7303  5.8680              1.9472 -1.2236  5.0138
+      N5k run 2                visible food area         2  23088-46288     242              53.7190 AbsAreaErr EWAE k=5, dish per-gram  2.5986  0.3167  4.9839              2.4542  0.1069  4.8562
+      N5k run 2                visible food area         2  23088-46288     242              53.7190 AbsAreaErr          EWAE k=5, SR28  3.1891  1.0967  5.4583              3.0128  0.9063  5.3041
+      N5k run 2                visible food area         3  46432-73828     242              48.7603      fwIoU EWAE k=5, dish per-gram  5.2538  2.5151  7.8538              5.3435  2.6392  7.9037
+      N5k run 2                visible food area         3  46432-73828     242              48.7603      fwIoU          EWAE k=5, SR28  3.8223  1.1902  6.4260              3.9166  1.3691  6.4329
+      N5k run 2                visible food area         3  46432-73828     242              48.7603 AbsAreaErr EWAE k=5, dish per-gram  4.6045  1.8081  7.3154              4.6308  1.9233  7.3404
+      N5k run 2                visible food area         3  46432-73828     242              48.7603 AbsAreaErr          EWAE k=5, SR28  3.1730  0.4016  5.9524              3.2038  0.3895  6.0271
+      N5k run 2                visible food area         4 73843-141612     243              47.3251      fwIoU EWAE k=5, dish per-gram  3.5567  0.5520  6.4964              3.9391  1.2141  6.7522
+      N5k run 2                visible food area         4 73843-141612     243              47.3251      fwIoU          EWAE k=5, SR28  1.7637 -1.2911  4.7974              2.0006 -0.9409  4.9478
+      N5k run 2                visible food area         4 73843-141612     243              47.3251 AbsAreaErr EWAE k=5, dish per-gram  3.2922  0.3929  6.1566              3.5918  0.8751  6.1793
+      N5k run 2                visible food area         4 73843-141612     243              47.3251 AbsAreaErr          EWAE k=5, SR28  1.4991 -1.3086  4.2053              1.6532 -1.0270  4.2684
+  N5k new folds                 weighed energy W         1         1-50     243              68.3128      fwIoU EWAE k=5, dish per-gram  9.7982  6.7311 12.9400              6.3840  3.2951  9.5729
+  N5k new folds                 weighed energy W         1         1-50     243              68.3128      fwIoU          EWAE k=5, SR28  9.2299  6.0255 12.4935              5.2837  1.7624  8.8594
+  N5k new folds                 weighed energy W         1         1-50     243              68.3128 AbsAreaErr EWAE k=5, dish per-gram  4.4065  2.2212  6.9608              3.8849  1.4748  6.5512
+  N5k new folds                 weighed energy W         1         1-50     243              68.3128 AbsAreaErr          EWAE k=5, SR28  3.8382  1.4952  6.5192              2.7846  0.0744  5.6629
+  N5k new folds                 weighed energy W         2       50-154     242              57.0248      fwIoU EWAE k=5, dish per-gram  1.7058 -1.1425  4.8182              0.9149 -1.8425  3.8581
+  N5k new folds                 weighed energy W         2       50-154     242              57.0248      fwIoU          EWAE k=5, SR28  2.0306 -0.9730  5.0282              1.0896 -1.8339  4.0004
+  N5k new folds                 weighed energy W         2       50-154     242              57.0248 AbsAreaErr EWAE k=5, dish per-gram  1.9619 -0.0556  4.0653              1.9971 -0.0607  4.1792
+  N5k new folds                 weighed energy W         2       50-154     242              57.0248 AbsAreaErr          EWAE k=5, SR28  2.2867  0.3405  4.2602              2.1718  0.2230  4.1783
+  N5k new folds                 weighed energy W         3      155-306     242              46.2810      fwIoU EWAE k=5, dish per-gram  0.2740 -2.5545  3.0873              0.6461 -2.0251  3.3812
+  N5k new folds                 weighed energy W         3      155-306     242              46.2810      fwIoU          EWAE k=5, SR28  0.2445 -2.5084  2.8718              0.6473 -2.0200  3.2214
+  N5k new folds                 weighed energy W         3      155-306     242              46.2810 AbsAreaErr EWAE k=5, dish per-gram  2.4282  0.1990  4.8510              2.4829  0.3203  4.7951
+  N5k new folds                 weighed energy W         3      155-306     242              46.2810 AbsAreaErr          EWAE k=5, SR28  2.3987  0.0376  4.7633              2.4841  0.1634  4.8154
+  N5k new folds                 weighed energy W         4     307-1148     243              26.7490      fwIoU EWAE k=5, dish per-gram -2.4023 -5.3957  0.5690             -0.1923 -3.3978  3.0328
+  N5k new folds                 weighed energy W         4     307-1148     243              26.7490      fwIoU          EWAE k=5, SR28 -3.9163 -6.9682 -0.9554             -1.7490 -5.0097  1.7121
+  N5k new folds                 weighed energy W         4     307-1148     243              26.7490 AbsAreaErr EWAE k=5, dish per-gram  0.6321 -2.0254  3.2856              1.9312 -0.8598  4.8516
+  N5k new folds                 weighed energy W         4     307-1148     243              26.7490 AbsAreaErr          EWAE k=5, SR28 -0.8820 -3.5156  1.6381              0.3745 -2.5440  3.4739
+  N5k new folds estimated energy with true masks         1         1-55     243              59.2593      fwIoU EWAE k=5, dish per-gram  9.0621  5.8906 12.0959              7.3515  4.4163 10.3089
+  N5k new folds estimated energy with true masks         1         1-55     243              59.2593      fwIoU          EWAE k=5, SR28  8.0381  4.5687 11.3475              5.9570  2.6775  9.0103
+  N5k new folds estimated energy with true masks         1         1-55     243              59.2593 AbsAreaErr EWAE k=5, dish per-gram  5.1411  2.6793  7.8021              5.0263  2.4237  7.8145
+  N5k new folds estimated energy with true masks         1         1-55     243              59.2593 AbsAreaErr          EWAE k=5, SR28  4.1170  1.4925  6.7824              3.6318  0.9091  6.4548
+  N5k new folds estimated energy with true masks         2       55-159     242              49.1736      fwIoU EWAE k=5, dish per-gram  1.5585 -1.5303  4.6601              1.6451 -1.3626  4.7686
+  N5k new folds estimated energy with true masks         2       55-159     242              49.1736      fwIoU          EWAE k=5, SR28  1.9719 -1.0138  4.9380              2.0734 -0.8349  5.0647
+  N5k new folds estimated energy with true masks         2       55-159     242              49.1736 AbsAreaErr EWAE k=5, dish per-gram  2.4119  0.1220  4.9790              2.3982  0.1311  4.8834
+  N5k new folds estimated energy with true masks         2       55-159     242              49.1736 AbsAreaErr          EWAE k=5, SR28  2.8253  0.8374  4.9713              2.8265  0.8644  4.9195
+  N5k new folds estimated energy with true masks         3      159-289     242              42.9752      fwIoU EWAE k=5, dish per-gram -0.6771 -3.2006  2.0674              0.0835 -2.4948  2.7264
+  N5k new folds estimated energy with true masks         3      159-289     242              42.9752      fwIoU          EWAE k=5, SR28 -0.3670 -3.1551  2.2191              0.3174 -2.3234  2.9465
+  N5k new folds estimated energy with true masks         3      159-289     242              42.9752 AbsAreaErr EWAE k=5, dish per-gram  0.6645 -1.2191  2.6043              1.0054 -0.8407  2.8999
+  N5k new folds estimated energy with true masks         3      159-289     242              42.9752 AbsAreaErr          EWAE k=5, SR28  0.9746 -1.2497  3.0741              1.2393 -0.9573  3.3172
+  N5k new folds estimated energy with true masks         4      289-967     243              46.9136      fwIoU EWAE k=5, dish per-gram -0.5732 -3.4584  2.2146             -0.2047 -3.0210  2.5147
+  N5k new folds estimated energy with true masks         4      289-967     243              46.9136      fwIoU          EWAE k=5, SR28 -2.0576 -5.1820  0.8592             -1.6247 -4.4809  1.2487
+  N5k new folds estimated energy with true masks         4      289-967     243              46.9136 AbsAreaErr EWAE k=5, dish per-gram  1.2052 -1.3302  3.7834              1.3555 -1.1635  3.8749
+  N5k new folds estimated energy with true masks         4      289-967     243              46.9136 AbsAreaErr          EWAE k=5, SR28 -0.2792 -2.7810  2.2267             -0.0645 -2.6171  2.4468
+  N5k new folds                visible food area         1   3362-23055     243              51.0288      fwIoU EWAE k=5, dish per-gram  1.9373 -1.2182  5.2247              1.7173 -1.1873  4.8437
+  N5k new folds                visible food area         1   3362-23055     243              51.0288      fwIoU          EWAE k=5, SR28  1.8404 -1.3277  5.0640              1.6073 -1.2866  4.5449
+  N5k new folds                visible food area         1   3362-23055     243              51.0288 AbsAreaErr EWAE k=5, dish per-gram  1.3386 -0.2058  2.9140              1.3132 -0.2323  2.8570
+  N5k new folds                visible food area         1   3362-23055     243              51.0288 AbsAreaErr          EWAE k=5, SR28  1.2418 -0.3794  2.7538              1.2032 -0.3721  2.7339
+  N5k new folds                visible food area         2  23088-46288     242              54.1322      fwIoU EWAE k=5, dish per-gram  1.9148 -1.2841  5.0424              1.2852 -1.7538  4.2699
+  N5k new folds                visible food area         2  23088-46288     242              54.1322      fwIoU          EWAE k=5, SR28  1.8262 -1.2841  4.8517              1.1491 -1.9653  4.0932
+  N5k new folds                visible food area         2  23088-46288     242              54.1322 AbsAreaErr EWAE k=5, dish per-gram  2.2298 -0.1759  4.6482              2.1724 -0.3541  4.7391
+  N5k new folds                visible food area         2  23088-46288     242              54.1322 AbsAreaErr          EWAE k=5, SR28  2.1412 -0.1575  4.3270              2.0363 -0.3358  4.3300
+  N5k new folds                visible food area         3  46432-73828     242              48.7603      fwIoU EWAE k=5, dish per-gram  3.6600  0.8521  6.4048              3.7647  0.9845  6.4852
+  N5k new folds                visible food area         3  46432-73828     242              48.7603      fwIoU          EWAE k=5, SR28  3.4829  0.5034  6.3989              3.6366  0.7725  6.4446
+  N5k new folds                visible food area         3  46432-73828     242              48.7603 AbsAreaErr EWAE k=5, dish per-gram  3.1857  0.3445  5.9725              3.1777  0.3004  5.9755
+  N5k new folds                visible food area         3  46432-73828     242              48.7603 AbsAreaErr          EWAE k=5, SR28  3.0086  0.1039  5.8578              3.0495  0.1195  5.8964
+  N5k new folds                visible food area         4 73843-141612     243              44.4444      fwIoU EWAE k=5, dish per-gram  1.8748 -0.9586  4.6807              2.4136 -0.3467  5.0728
+  N5k new folds                visible food area         4 73843-141612     243              44.4444      fwIoU          EWAE k=5, SR28  0.4490 -2.4876  3.3889              0.9715 -1.9522  3.8445
+  N5k new folds                visible food area         4 73843-141612     243              44.4444 AbsAreaErr EWAE k=5, dish per-gram  2.6753  0.2562  5.2356              3.1129  0.6462  5.6300
+  N5k new folds                visible food area         4 73843-141612     243              44.4444 AbsAreaErr          EWAE k=5, SR28  1.2494 -1.2819  3.8516              1.6709 -0.7529  4.2970
+             NV                 weighed energy W         1       23-339     199              67.8392      fwIoU EWAE k=5, dish per-gram  1.7232 -1.2600  4.8965              0.4633 -2.5723  3.7440
+             NV                 weighed energy W         1       23-339     199              67.8392      fwIoU          EWAE k=5, SR28  1.9413 -1.5577  5.5104              0.0458 -3.3098  3.4802
+             NV                 weighed energy W         1       23-339     199              67.8392 AbsAreaErr EWAE k=5, dish per-gram -0.6670 -3.1829  1.9850             -0.7503 -3.3584  2.2464
+             NV                 weighed energy W         1       23-339     199              67.8392 AbsAreaErr          EWAE k=5, SR28 -0.4489 -3.2550  2.6020             -1.1678 -4.1521  1.9574
+             NV                 weighed energy W         2      340-576     203              60.0985      fwIoU EWAE k=5, dish per-gram  2.8677 -0.6497  6.1514              2.1636 -1.3476  5.3315
+             NV                 weighed energy W         2      340-576     203              60.0985      fwIoU          EWAE k=5, SR28  1.1452 -1.9510  3.8656              0.1533 -2.9958  2.9059
+             NV                 weighed energy W         2      340-576     203              60.0985 AbsAreaErr EWAE k=5, dish per-gram  2.0569 -0.9315  4.8675              2.2925 -0.6774  4.9656
+             NV                 weighed energy W         2      340-576     203              60.0985 AbsAreaErr          EWAE k=5, SR28  0.3344 -2.3921  2.5389              0.2822 -2.4106  2.5224
+             NV                 weighed energy W         3      576-882     203              56.1576      fwIoU EWAE k=5, dish per-gram  0.4926 -1.9886  2.8282              0.0602 -2.3561  2.3745
+             NV                 weighed energy W         3      576-882     203              56.1576      fwIoU          EWAE k=5, SR28 -0.2639 -3.2339  2.4468             -0.7762 -3.6338  1.8586
+             NV                 weighed energy W         3      576-882     203              56.1576 AbsAreaErr EWAE k=5, dish per-gram  0.0958 -2.4854  2.6484              0.1834 -2.3911  2.6822
+             NV                 weighed energy W         3      576-882     203              56.1576 AbsAreaErr          EWAE k=5, SR28 -0.6607 -3.5841  2.1327             -0.6530 -3.4957  2.1351
+             NV                 weighed energy W         4     891-3724     203              47.7833      fwIoU EWAE k=5, dish per-gram -1.4602 -3.8342  1.1300             -1.2373 -3.5884  1.1245
+             NV                 weighed energy W         4     891-3724     203              47.7833      fwIoU          EWAE k=5, SR28 -0.5278 -3.1678  1.9907             -0.3053 -2.6497  1.9969
+             NV                 weighed energy W         4     891-3724     203              47.7833 AbsAreaErr EWAE k=5, dish per-gram -1.4251 -3.5912  0.9037             -1.3302 -3.5688  1.0369
+             NV                 weighed energy W         4     891-3724     203              47.7833 AbsAreaErr          EWAE k=5, SR28 -0.4926 -2.6846  1.6810             -0.3982 -2.5667  1.7629
+             NV estimated energy with true masks         1       27-339     202              40.0990      fwIoU EWAE k=5, dish per-gram  0.8311 -2.1241  3.6402              1.4015 -1.6044  4.3002
+             NV estimated energy with true masks         1       27-339     202              40.0990      fwIoU          EWAE k=5, SR28 -1.0686 -4.2540  1.8989             -0.1550 -3.4873  3.0249
+             NV estimated energy with true masks         1       27-339     202              40.0990 AbsAreaErr EWAE k=5, dish per-gram  0.4109 -2.0443  3.0657              0.0394 -2.2950  2.3828
+             NV estimated energy with true masks         1       27-339     202              40.0990 AbsAreaErr          EWAE k=5, SR28 -1.4888 -4.0738  1.0026             -1.5171 -4.0691  0.8943
+             NV estimated energy with true masks         2      341-626     202              47.5248      fwIoU EWAE k=5, dish per-gram -0.2122 -2.7804  2.2521             -0.0337 -2.6354  2.4353
+             NV estimated energy with true masks         2      341-626     202              47.5248      fwIoU          EWAE k=5, SR28 -0.1287 -2.9703  2.6408              0.0749 -2.7284  2.8182
+             NV estimated energy with true masks         2      341-626     202              47.5248 AbsAreaErr EWAE k=5, dish per-gram  0.4850 -1.8915  2.8058              0.4516 -1.9274  2.7276
+             NV estimated energy with true masks         2      341-626     202              47.5248 AbsAreaErr          EWAE k=5, SR28  0.5685 -1.9827  3.0992              0.5602 -1.9864  3.1208
+             NV estimated energy with true masks         3     626-1173     202              68.8119      fwIoU EWAE k=5, dish per-gram  2.1393 -0.8883  5.0598              0.1597 -2.8815  3.0162
+             NV estimated energy with true masks         3     626-1173     202              68.8119      fwIoU          EWAE k=5, SR28  2.1393 -0.8335  4.8174             -0.1038 -2.8705  2.5103
+             NV estimated energy with true masks         3     626-1173     202              68.8119 AbsAreaErr EWAE k=5, dish per-gram -0.1519 -2.8075  2.5708             -0.8848 -3.8490  2.1583
+             NV estimated energy with true masks         3     626-1173     202              68.8119 AbsAreaErr          EWAE k=5, SR28 -0.1519 -2.7685  2.2126             -1.1482 -3.8812  1.4261
+             NV estimated energy with true masks         4    1181-9407     202              75.2475      fwIoU EWAE k=5, dish per-gram  0.8487 -1.6691  3.5203             -2.0484 -5.0072  0.8579
+             NV estimated energy with true masks         4    1181-9407     202              75.2475      fwIoU          EWAE k=5, SR28  1.3260 -1.6250  4.0253             -1.3957 -5.3118  2.2935
+             NV estimated energy with true masks         4    1181-9407     202              75.2475 AbsAreaErr EWAE k=5, dish per-gram -0.6719 -3.1998  2.0232             -2.0761 -4.6635  0.4100
+             NV estimated energy with true masks         4    1181-9407     202              75.2475 AbsAreaErr          EWAE k=5, SR28 -0.1945 -2.9655  2.3811             -1.4234 -4.7214  1.8534
+             NV                visible food area         1   2305-19828     202              32.1782      fwIoU EWAE k=5, dish per-gram -0.5659 -3.9193  2.4043              0.9993 -2.4701  4.1992
+             NV                visible food area         1   2305-19828     202              32.1782      fwIoU          EWAE k=5, SR28 -1.7229 -5.5263  1.9388              0.4934 -3.4877  4.4473
+             NV                visible food area         1   2305-19828     202              32.1782 AbsAreaErr EWAE k=5, dish per-gram  0.9169 -1.3933  3.2348              0.9861 -1.1287  3.0978
+             NV                visible food area         1   2305-19828     202              32.1782 AbsAreaErr          EWAE k=5, SR28 -0.2401 -2.9490  2.3258              0.4801 -2.4356  3.2237
+             NV                visible food area         2  19842-32647     202              43.0693      fwIoU EWAE k=5, dish per-gram -0.8663 -3.7307  1.6942             -0.2811 -3.1436  2.4306
+             NV                visible food area         2  19842-32647     202              43.0693      fwIoU          EWAE k=5, SR28 -0.1217 -2.8616  2.4399              0.6573 -2.0903  3.1904
+             NV                visible food area         2  19842-32647     202              43.0693 AbsAreaErr EWAE k=5, dish per-gram -1.0553 -3.7945  1.5835             -1.1295 -3.8510  1.4757
+             NV                visible food area         2  19842-32647     202              43.0693 AbsAreaErr          EWAE k=5, SR28 -0.3106 -2.8477  2.1450             -0.1910 -2.8346  2.3606
+             NV                visible food area         3  32959-48575     202              70.2970      fwIoU EWAE k=5, dish per-gram  1.3791 -1.3764  4.3494             -0.2050 -2.9683  2.7047
+             NV                visible food area         3  32959-48575     202              70.2970      fwIoU          EWAE k=5, SR28  2.0612 -0.6817  4.9651             -0.1152 -3.0975  3.1125
+             NV                visible food area         3  32959-48575     202              70.2970 AbsAreaErr EWAE k=5, dish per-gram -0.4950 -2.9467  1.9825             -0.9193 -3.4571  1.7164
+             NV                visible food area         3  32959-48575     202              70.2970 AbsAreaErr          EWAE k=5, SR28  0.1870 -2.1267  2.6145             -0.8295 -3.5395  1.9895
+             NV                visible food area         4 48632-126066     202              86.1386      fwIoU EWAE k=5, dish per-gram  3.6598  1.1844  6.1173              1.4287 -2.7508  4.7510
+             NV                visible food area         4 48632-126066     202              86.1386      fwIoU          EWAE k=5, SR28  2.0509 -0.3913  4.3410              0.5483 -2.8976  3.4067
+             NV                visible food area         4 48632-126066     202              86.1386 AbsAreaErr EWAE k=5, dish per-gram  0.7072 -1.8431  3.2713              0.5175 -3.9167  4.7323
+             NV                visible food area         4 48632-126066     202              86.1386 AbsAreaErr          EWAE k=5, SR28 -0.9017 -3.3668  1.3948             -0.3629 -4.1753  2.7979
+
+E_sign_and_weight
+--------------------------------------------------------------------------------------------------------------
+            set                            ranking  inversion      lead_over_fwIoU
+      N5k run 2                              fwIoU    44.2652   +0.00 [0.00, 0.00]
+      N5k run 2  AbsAreaErr (unsigned, unweighted)    44.0491  +0.22 [-0.86, 1.31]
+      N5k run 2 net food area (signed, unweighted)    46.0756 -1.81 [-3.29, -0.31]
+      N5k run 2 unsigned EWAE (unsigned, weighted)    44.3143  -0.05 [-1.24, 1.22]
+      N5k run 2            EWAE (signed, weighted)    41.2937   +2.97 [1.45, 4.54]
+  N5k new folds                              fwIoU    44.3180   +0.00 [0.00, 0.00]
+  N5k new folds  AbsAreaErr (unsigned, unweighted)    44.3290  -0.01 [-1.15, 1.18]
+  N5k new folds net food area (signed, unweighted)    46.2777 -1.96 [-3.33, -0.43]
+  N5k new folds unsigned EWAE (unsigned, weighted)    44.6687  -0.35 [-1.62, 0.96]
+  N5k new folds            EWAE (signed, weighted)    41.9721   +2.35 [0.81, 3.87]
+             NV                              fwIoU    44.9410   +0.00 [0.00, 0.00]
+             NV  AbsAreaErr (unsigned, unweighted)    44.0578   +0.88 [0.07, 1.72]
+             NV net food area (signed, unweighted)    45.5941  -0.65 [-2.21, 0.94]
+             NV unsigned EWAE (unsigned, weighted)    44.0923  +0.85 [-0.11, 1.78]
+             NV            EWAE (signed, weighted)    44.0393  +0.90 [-0.45, 2.33]
+
+F_zero_crossing_of_scaled_lead
+--------------------------------------------------------------------------------------------------------------
+            set                 ranking  crossing     lo     hi  resamples_without_crossing_in_grid  largest_scale_with_interval_including_zero
+      N5k run 2 EWAE k=5, dish per-gram    0.8684 0.8056 0.9264                                   0                                       0.925
+      N5k run 2          EWAE k=5, SR28    0.8722 0.7995 0.9566                                   0                                       0.950
+  N5k new folds EWAE k=5, dish per-gram    0.8949 0.8239 0.9684                                   0                                       0.950
+  N5k new folds          EWAE k=5, SR28    0.9288 0.8512 0.9881                                   0                                       0.975
+
+F_scaled_lead_over_fwIoU
+--------------------------------------------------------------------------------------------------------------
+            set                 ranking  scale  lead_over_fwIoU      lo      hi
+      N5k run 2 EWAE k=5, dish per-gram  0.750          -2.3366 -3.8772 -0.7760
+      N5k run 2 EWAE k=5, dish per-gram  0.775          -2.1009 -3.6623 -0.5457
+      N5k run 2 EWAE k=5, dish per-gram  0.800          -1.6662 -3.2191 -0.1249
+      N5k run 2 EWAE k=5, dish per-gram  0.825          -1.0326 -2.5898  0.5224
+      N5k run 2 EWAE k=5, dish per-gram  0.850          -0.7526 -2.2234  0.7623
+      N5k run 2 EWAE k=5, dish per-gram  0.875           0.2714 -1.2392  1.7800
+      N5k run 2 EWAE k=5, dish per-gram  0.900           0.7503 -0.7898  2.2491
+      N5k run 2 EWAE k=5, dish per-gram  0.925           1.4870 -0.0274  3.0069
+      N5k run 2 EWAE k=5, dish per-gram  0.950           1.9511  0.4070  3.5114
+      N5k run 2 EWAE k=5, dish per-gram  0.975           2.5442  1.0010  4.1159
+      N5k run 2 EWAE k=5, dish per-gram  1.000           2.9715  1.4515  4.5367
+      N5k run 2 EWAE k=5, dish per-gram  1.025           3.3988  1.8962  4.8672
+      N5k run 2 EWAE k=5, dish per-gram  1.050           3.6492  2.2316  5.1110
+      N5k run 2          EWAE k=5, SR28  0.750          -2.1819 -3.7931 -0.6195
+      N5k run 2          EWAE k=5, SR28  0.775          -1.9461 -3.5240 -0.3216
+      N5k run 2          EWAE k=5, SR28  0.800          -1.5778 -3.2286  0.0113
+      N5k run 2          EWAE k=5, SR28  0.825          -1.0694 -2.6684  0.5197
+      N5k run 2          EWAE k=5, SR28  0.850          -0.8042 -2.4252  0.7681
+      N5k run 2          EWAE k=5, SR28  0.875           0.1020 -1.4584  1.6905
+      N5k run 2          EWAE k=5, SR28  0.900           0.6177 -0.9029  2.1429
+      N5k run 2          EWAE k=5, SR28  0.925           1.0450 -0.5096  2.5792
+      N5k run 2          EWAE k=5, SR28  0.950           1.3617 -0.1743  2.9203
+      N5k run 2          EWAE k=5, SR28  0.975           1.9916  0.4728  3.5298
+      N5k run 2          EWAE k=5, SR28  1.000           2.3084  0.8211  3.8190
+      N5k run 2          EWAE k=5, SR28  1.025           2.6842  1.1987  4.1664
+      N5k run 2          EWAE k=5, SR28  1.050           2.9862  1.5528  4.4844
+  N5k new folds EWAE k=5, dish per-gram  0.750          -2.6665 -4.2598 -1.0640
+  N5k new folds EWAE k=5, dish per-gram  0.775          -2.4235 -3.9700 -0.7388
+  N5k new folds EWAE k=5, dish per-gram  0.800          -2.1583 -3.6829 -0.4967
+  N5k new folds EWAE k=5, dish per-gram  0.825          -1.6538 -3.2049  0.0332
+  N5k new folds EWAE k=5, dish per-gram  0.850          -1.0719 -2.5603  0.5627
+  N5k new folds EWAE k=5, dish per-gram  0.875          -0.8287 -2.3554  0.8057
+  N5k new folds EWAE k=5, dish per-gram  0.900           0.2099 -1.3082  1.8074
+  N5k new folds EWAE k=5, dish per-gram  0.925           0.4677 -1.0618  2.0440
+  N5k new folds EWAE k=5, dish per-gram  0.950           0.9243 -0.5842  2.4556
+  N5k new folds EWAE k=5, dish per-gram  0.975           1.7124  0.1803  3.2531
+  N5k new folds EWAE k=5, dish per-gram  1.000           2.3459  0.8126  3.8705
+  N5k new folds EWAE k=5, dish per-gram  1.025           3.0973  1.5781  4.6196
+  N5k new folds EWAE k=5, dish per-gram  1.050           3.8118  2.2336  5.3509
+  N5k new folds          EWAE k=5, SR28  0.750          -3.3242 -4.9461 -1.7164
+  N5k new folds          EWAE k=5, SR28  0.775          -3.0075 -4.5860 -1.3320
+  N5k new folds          EWAE k=5, SR28  0.800          -2.7202 -4.2750 -1.0867
+  N5k new folds          EWAE k=5, SR28  0.825          -2.1825 -3.7539 -0.5251
+  N5k new folds          EWAE k=5, SR28  0.850          -1.5196 -3.0311  0.0552
+  N5k new folds          EWAE k=5, SR28  0.875          -1.4017 -2.9415  0.2150
+  N5k new folds          EWAE k=5, SR28  0.900          -0.4146 -1.9396  1.1280
+  N5k new folds          EWAE k=5, SR28  0.925          -0.0832 -1.6031  1.5446
+  N5k new folds          EWAE k=5, SR28  0.950           0.4618 -1.0718  2.0471
+  N5k new folds          EWAE k=5, SR28  0.975           1.0952 -0.4427  2.6827
+  N5k new folds          EWAE k=5, SR28  1.000           1.8981  0.3402  3.4675
+  N5k new folds          EWAE k=5, SR28  1.025           2.5979  1.0415  4.1236
+  N5k new folds          EWAE k=5, SR28  1.050           3.1871  1.5835  4.7844
+
+G_lead_by_fold
+--------------------------------------------------------------------------------------------------------------
+            set                 ranking  fold  dishes  lead_over_fwIoU      lo     hi  estimate_over_weighed_total
+      N5k run 2 EWAE k=5, dish per-gram     0     193           5.6461  2.1841 9.0952                       1.0091
+      N5k run 2 EWAE k=5, dish per-gram     1     198           5.6520  2.5257 8.7893                       0.9362
+      N5k run 2 EWAE k=5, dish per-gram     2     197           2.4232 -0.9332 5.8393                       0.9597
+      N5k run 2 EWAE k=5, dish per-gram     3     194           2.2840 -1.2698 5.8198                       0.9538
+      N5k run 2 EWAE k=5, dish per-gram     4     188          -1.3108 -4.8116 2.2013                       0.9168
+      N5k run 2          EWAE k=5, SR28     0     193           5.5350  2.1550 9.0978                       1.0091
+      N5k run 2          EWAE k=5, SR28     1     198           4.4968  1.1593 7.8225                       0.9362
+      N5k run 2          EWAE k=5, SR28     2     197           2.0241 -1.2713 5.3263                       0.9597
+      N5k run 2          EWAE k=5, SR28     3     194           0.8841 -2.9042 4.1934                       0.9538
+      N5k run 2          EWAE k=5, SR28     4     188          -1.5388 -5.1292 2.1747                       0.9168
+  N5k new folds EWAE k=5, dish per-gram     0     193           5.0484  1.5482 8.3510                       0.9110
+  N5k new folds EWAE k=5, dish per-gram     1     197          -1.3319 -4.6686 1.7590                       0.8959
+  N5k new folds EWAE k=5, dish per-gram     2     198           1.9304 -1.4401 5.2428                       0.9818
+  N5k new folds EWAE k=5, dish per-gram     3     188           2.3962 -1.2262 5.8881                       0.9685
+  N5k new folds EWAE k=5, dish per-gram     4     194           3.7664  0.2975 7.0990                       0.9863
+  N5k new folds          EWAE k=5, SR28     0     193           4.9816  1.3536 8.3696                       0.9110
+  N5k new folds          EWAE k=5, SR28     1     197          -2.2207 -5.9729 1.1799                       0.8959
+  N5k new folds          EWAE k=5, SR28     2     198           0.7397 -2.6937 4.0080                       0.9818
+  N5k new folds          EWAE k=5, SR28     3     188           2.3011 -1.4263 5.7701                       0.9685
+  N5k new folds          EWAE k=5, SR28     4     194           3.8032  0.3481 7.1804                       0.9863
+
+G_heterogeneity_between_folds
+--------------------------------------------------------------------------------------------------------------
+            set                 ranking       Q  df      p     I2
+      N5k run 2 EWAE k=5, dish per-gram 10.5533   4 0.0321 0.6210
+      N5k run 2          EWAE k=5, SR28  9.9758   4 0.0408 0.5990
+  N5k new folds EWAE k=5, dish per-gram  7.9121   4 0.0949 0.4944
+  N5k new folds          EWAE k=5, SR28  9.7261   4 0.0453 0.5887
+
+H_heterogeneity_between_energy_quarters
+--------------------------------------------------------------------------------------------------------------
+            set                 ranking  Q_between_quarters  df      p  lead_outside_lowest_quarter      lo     hi
+      N5k run 2 EWAE k=5, dish per-gram             13.8007   3 0.0032                       1.3422 -0.3076 2.9536
+      N5k run 2          EWAE k=5, SR28             16.9831   3 0.0007                       0.4281 -1.1469 2.0765
+  N5k new folds EWAE k=5, dish per-gram             25.9401   3 0.0000                       0.1016 -1.5553 1.6970
+  N5k new folds          EWAE k=5, SR28             21.7374   3 0.0001                      -0.1540 -1.8928 1.4569
+
+H_random_effects_over_folds
+--------------------------------------------------------------------------------------------------------------
+            set                 ranking  random_effects_lead      lo     hi    tau
+      N5k run 2 EWAE k=5, dish per-gram               2.9868  0.4569 5.5167 2.3055
+      N5k run 2          EWAE k=5, SR28               2.3296 -0.0994 4.7585 2.1365
+  N5k new folds EWAE k=5, dish per-gram               2.3192  0.1579 4.4805 1.7618
+  N5k new folds          EWAE k=5, SR28               1.9319 -0.5049 4.3688 2.1354
+
+I_ratio_by_network
+--------------------------------------------------------------------------------------------------------------
+            set                       network  median_b_pct  median_s_pct  ratio
+      N5k run 2                 Unet_resnet18       18.6518        2.9666 6.2872
+      N5k run 2                 Unet_resnet50       18.6518        2.2342 8.3483
+      N5k run 2                  FPN_resnet34       18.6518        2.0904 8.9225
+      N5k run 2        DeepLabV3Plus_resnet50       18.6518        2.0813 8.9616
+      N5k run 2               PSPNet_resnet34       18.6518        4.6337 4.0252
+      N5k run 2              Linknet_resnet34       18.6518       19.1324 0.9749
+      N5k run 2              FPN_mobilenet_v2       18.6518        2.4293 7.6779
+      N5k run 2 DeepLabV3Plus_efficientnet-b3       18.6518        2.3071 8.0845
+  N5k new folds                 Unet_resnet18       18.6981        3.5173 5.3161
+  N5k new folds                 Unet_resnet50       18.6981        2.4953 7.4934
+  N5k new folds                  FPN_resnet34       18.6981        2.0874 8.9577
+  N5k new folds        DeepLabV3Plus_resnet50       18.6981        2.0226 9.2445
+  N5k new folds               PSPNet_resnet34       18.6981        4.5035 4.1519
+  N5k new folds              Linknet_resnet34       18.6981       14.4556 1.2935
+  N5k new folds              FPN_mobilenet_v2       18.6981        2.1973 8.5096
+  N5k new folds DeepLabV3Plus_efficientnet-b3       18.6981        2.4666 7.5804
+
+J_random_effects_hksj
+--------------------------------------------------------------------------------------------------------------
+            set                 ranking  random_effects_lead  hksj_lo  hksj_hi
+      N5k run 2 EWAE k=5, dish per-gram               2.9868  -0.6001   6.5737
+      N5k run 2          EWAE k=5, SR28               2.3296  -1.1562   5.8153
+  N5k new folds EWAE k=5, dish per-gram               2.3192  -0.7425   5.3808
+  N5k new folds          EWAE k=5, SR28               1.9319  -1.5423   5.4062
+
+J_ratio_without_plate_siblings
+--------------------------------------------------------------------------------------------------------------
+            set                                                  dishes   n  median_b_pct  median_s_pct  ratio     lo     hi
+      N5k run 2                                              all dishes 970       18.6518        3.0480 6.1194 5.5250 6.8231
+      N5k run 2 dishes without a scan of the same plate in another fold 555       20.7453        3.7486 5.5341 4.6783 6.4227
+  N5k new folds                                              all dishes 970       18.6981        3.0623 6.1059 5.4975 6.8144
+  N5k new folds dishes without a scan of the same plate in another fold 543       20.4588        3.7762 5.4178 4.6341 6.2403
+
+J_network_pairs_within_5_miou_points
+--------------------------------------------------------------------------------------------------------------
+            set  close_network_pairs  comparisons   fwIoU  AbsAreaErr  EWAE k=5, dish per-gram  EWAE k=5, SR28 EWAE k=5, dish per-gram over fwIoU EWAE k=5, SR28 over fwIoU
+      N5k run 2                    6         5818 48.9343     48.4354                  45.6327         46.2689                    +3.3 [0.9, 5.7]           +2.7 [0.2, 5.2]
+  N5k new folds                    6         5819 48.8744     48.3328                  46.3389         46.3733                    +2.5 [0.1, 5.0]          +2.5 [-0.0, 4.9]
+
+J_sign_balanced_lead_over_fwIoU_by_scale
+--------------------------------------------------------------------------------------------------------------
+            set  scale  share_overestimated EWAE k=5, dish per-gram, signs weighted equally EWAE k=5, SR28, signs weighted equally
+      N5k run 2   0.80              22.5773                                 +2.8 [1.0, 4.5]                        +2.7 [0.9, 4.6]
+      N5k run 2   0.85              28.9691                                 +2.1 [0.5, 3.6]                        +1.8 [0.2, 3.5]
+      N5k run 2   0.90              35.8763                                 +2.6 [1.1, 4.1]                        +2.4 [0.8, 3.9]
+      N5k run 2   0.95              42.7835                                 +3.0 [1.6, 4.4]                        +2.3 [0.9, 3.8]
+      N5k run 2   1.00              50.6186                                 +2.9 [1.4, 4.4]                        +2.2 [0.7, 3.7]
+      N5k run 2   1.10              65.2577                                 +2.8 [1.3, 4.3]                        +2.5 [0.9, 4.1]
+      N5k run 2   1.20              75.1546                                 +2.9 [1.1, 4.6]                        +2.8 [1.1, 4.5]
+  N5k new folds   0.80              22.5773                                 +2.2 [0.4, 4.1]                        +1.9 [0.1, 3.9]
+  N5k new folds   0.85              28.5567                                 +2.3 [0.6, 4.0]                        +2.1 [0.5, 3.8]
+  N5k new folds   0.90              35.4639                                 +2.3 [0.8, 3.9]                        +1.8 [0.2, 3.4]
+  N5k new folds   0.95              42.3711                                 +2.0 [0.5, 3.5]                        +1.6 [0.0, 3.2]
+  N5k new folds   1.00              49.5876                                 +2.4 [0.9, 3.9]                        +2.0 [0.5, 3.4]
+  N5k new folds   1.10              63.6082                                 +3.4 [1.9, 4.9]                        +2.5 [1.0, 4.0]
+  N5k new folds   1.20              74.7423                                 +3.7 [2.1, 5.4]                        +3.0 [1.3, 4.7]
+
+K_accurate_pairs_food_only
+--------------------------------------------------------------------------------------------------------------
+            set                      pairs  comparisons   fwIoU  AbsAreaErr  EWAE k=5, dish per-gram  EWAE k=5, SR28 EWAE k=5, dish per-gram over fwIoU EWAE k=5, SR28 over fwIoU
+      N5k run 2                        all        27150 44.2652     44.0491                  41.2937         41.9568                    +3.0 [1.5, 4.5]           +2.3 [0.7, 3.9]
+      N5k run 2           both fwIoU > 0.9        21070 46.2269     45.7683                  43.4661         43.8696                    +2.8 [1.1, 4.6]           +2.4 [0.6, 4.2]
+      N5k run 2 both food-only fwIoU > 0.8        15677 48.9316     48.2264                  45.7956         46.2741                    +3.1 [1.0, 5.3]           +2.7 [0.5, 4.8]
+      N5k run 2 both food-only fwIoU > 0.9        10790 49.8981     49.1239                  47.3996         47.7241                   +2.5 [-0.3, 5.2]          +2.2 [-0.7, 4.9]
+  N5k new folds                        all        27156 44.3180     44.3290                  41.9721         42.4199                    +2.3 [0.8, 3.9]           +1.9 [0.3, 3.5]
+  N5k new folds           both fwIoU > 0.9        20908 45.9489     45.8156                  43.7922         43.5796                    +2.2 [0.3, 4.1]           +2.4 [0.6, 4.3]
+  N5k new folds both food-only fwIoU > 0.8        15491 48.6799     48.1010                  46.5483         46.1966                   +2.1 [-0.1, 4.4]           +2.5 [0.3, 4.8]
+  N5k new folds both food-only fwIoU > 0.9        10614 48.9919     48.2651                  47.4503         47.6482                   +1.5 [-1.2, 4.3]          +1.3 [-1.4, 4.2]
+             NV                        all        22623 44.9410     44.0578                  44.0393         44.3742                   +0.9 [-0.6, 2.3]          +0.6 [-0.9, 2.1]
+             NV           both fwIoU > 0.9        18988 45.6657     44.7927                  44.5176         44.7745                   +1.1 [-0.4, 2.7]          +0.9 [-0.8, 2.6]
+             NV both food-only fwIoU > 0.8        10737 50.9267     48.9657                  47.6204         47.1586                    +3.3 [1.2, 5.4]           +3.8 [1.6, 5.9]
+             NV both food-only fwIoU > 0.9         6940 52.2622     48.8610                  46.5994         47.1241                    +5.7 [3.0, 8.5]           +5.1 [2.4, 7.9]

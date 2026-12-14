@@ -1,0 +1,63 @@
+==============================================================================================================
+REPORT — 49_foodseg103_models_on_weighed_dishes_A100
+==============================================================================================================
+generated : 2026-10-26T06:10:02
+torch     : 2.14.1+cu130
+gpu       : none
+hand_commit: 0997586b5c177fa8f2c0a61eb7f958ab18605362
+config    : table=energy_density_table_sr28.csv short_side=512 folds=5 n_boot=2000 smoke=False
+
+0. STATUS
+--------------------------------------------------------------------------------------------------------------
+  setup     OK · 1056 dishes · 40 categories · table energy_density_table_sr28.csv · GPU none
+  data      OK · 5 folds · 75 FoodSeg103 classes mapped to a category, 28 to 'unmatched'
+  inference OK · cached counts <FOODSEG_DATA>/cache/foodseg_on_n5k_counts.npz
+  analysis  OK
+  posthoc   OK (post hoc, not a criterion)
+  [TABLE] energy_density_table_sr28.csv not found in the data folder; using the copy embedded in this notebook
+  [CACHE] pixel counts read from <FOODSEG_DATA>/cache/foodseg_on_n5k_counts.npz; images are not downloaded and the models are not run
+  [ORACLE] perfect masks: median |Ê(G) − E| / E = 18.7% over 970 dishes
+  [CHECK] 1056 dishes, 970 with complete nutrition (notebook 30: 1,053 and 970)
+
+1. VERDICTS
+--------------------------------------------------------------------------------------------------------------
+  primary (inversion vs fwIoU, weighed target): PASS +5.7 points [4.2, 7.3] · secondary (coverage at 10%): INCONCLUSIVE +2.6 [-0.2, 5.4]
+
+models
+--------------------------------------------------------------------------------------------------------------
+                model  dataset_mIoU_categories  unmatched_share checkpoint
+         fcn_resnet50                     20.4            0.116          ?
+   deeplabv3_resnet50                     16.8            0.086          ?
+         segformer_b0                     15.9            0.084          ?
+        fcn_resnet101                     20.0            0.125          ?
+  deeplabv3_resnet101                     19.0            0.091          ?
+  deeplabv3_mobilenet                     13.0            0.045          ?
+     lraspp_mobilenet                     11.1            0.054          ?
+         segformer_b2                     21.0            0.090          ?
+
+inversion_and_coverage
+--------------------------------------------------------------------------------------------------------------
+               target                              measure  comparisons  inversion  inv_gain_vs_fwIoU    lo95    hi95  coverage  cov_gain_vs_fwIoU  cov_lo95  cov_hi95
+              weighed                                 mIoU        27148     0.4383            -0.0202 -0.0295 -0.0105   15.6348            -4.3865   -6.9137   -1.9184
+              weighed                                fwIoU        27148     0.4181             0.0000  0.0000  0.0000   20.0214             0.0000    0.0000    0.0000
+              weighed                unweighted area error        27147     0.4108             0.0073 -0.0041  0.0184   20.0196            -0.0018   -0.9142    1.2496
+              weighed      EWAE k=5, FoodSeg103 SR28 table        27148     0.3612             0.0568  0.0418  0.0731   22.6394             2.6180   -0.1851    5.3906
+              weighed EWAE unbanded, FoodSeg103 SR28 table        27148     0.3584             0.0596  0.0439  0.0754   25.9667             5.9453    3.2113    8.5974
+  segmentation-caused                                 mIoU        27148     0.4113            -0.0320 -0.0410 -0.0226   19.1662            -3.5816   -6.0396   -0.8962
+  segmentation-caused                                fwIoU        27148     0.3793             0.0000  0.0000  0.0000   22.7479             0.0000    0.0000    0.0000
+  segmentation-caused                unweighted area error        27147     0.3635             0.0158  0.0041  0.0275   23.5743             0.8265   -0.4536    2.5370
+  segmentation-caused      EWAE k=5, FoodSeg103 SR28 table        27148     0.3174             0.0618  0.0468  0.0768   28.6367             5.8888    3.0959    8.7535
+  segmentation-caused EWAE unbanded, FoodSeg103 SR28 table        27148     0.3075             0.0718  0.0561  0.0871   30.9692             8.2214    5.4232   10.7064
+
+posthoc_dish_total
+--------------------------------------------------------------------------------------------------------------
+                                                          target  dishes                              measure  inversion  fwIoU  inv_gain_vs_fwIoU    lo95   hi95  cov_gain_vs_fwIoU  cov_lo95  cov_hi95
+                                          dish total, all dishes     970                unweighted area error     0.4178 0.4203             0.0025 -0.0092 0.0145            -0.2459   -1.2205    0.6797
+                                          dish total, all dishes     970      EWAE k=5, FoodSeg103 SR28 table     0.3649 0.4203             0.0554  0.0395 0.0718             0.7031   -1.5725    2.8708
+                                          dish total, all dishes     970 EWAE unbanded, FoodSeg103 SR28 table     0.3791 0.4203             0.0411  0.0245 0.0574             1.7309   -0.6118    3.7953
+                             dish total, unannotated energy > 5%     420                unweighted area error     0.4519 0.4525             0.0006 -0.0164 0.0183            -0.3446   -2.3281    1.1980
+                             dish total, unannotated energy > 5%     420      EWAE k=5, FoodSeg103 SR28 table     0.4007 0.4525             0.0518  0.0286 0.0762            -1.2291   -4.0079    1.4268
+                             dish total, unannotated energy > 5%     420 EWAE unbanded, FoodSeg103 SR28 table     0.4224 0.4525             0.0300  0.0043 0.0567            -0.4051   -3.3275    1.8929
+  weighed, dishes with < 5% unmatched pixels in every prediction     355                unweighted area error     0.3715 0.3872             0.0157 -0.0021 0.0341            -3.5790   -6.0923   -0.3630
+  weighed, dishes with < 5% unmatched pixels in every prediction     355      EWAE k=5, FoodSeg103 SR28 table     0.3365 0.3872             0.0507  0.0238 0.0769             9.4111    2.7032   17.0033
+  weighed, dishes with < 5% unmatched pixels in every prediction     355 EWAE unbanded, FoodSeg103 SR28 table     0.3439 0.3872             0.0433  0.0165 0.0713            11.2855    4.7975   19.3036

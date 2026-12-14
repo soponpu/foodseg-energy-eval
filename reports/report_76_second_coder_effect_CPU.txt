@@ -1,0 +1,67 @@
+==============================================================================================================
+REPORT — 76_second_coder_effect_CPU
+==============================================================================================================
+generated : 2026-12-07T13:14:33
+data      : <FOODSEG_DATA>
+
+STATUS
+  effect: ok
+
+round1_two_plus_bands
+--------------------------------------------------------------------------------------------------------------
+    class_name  released_kcal  coder_kcal
+           soy            172        45.0
+     raspberry             52       342.0
+          soup             33       377.0
+  bean sprouts             30       103.0
+         salad             14       141.0
+
+round2_two_plus_bands
+--------------------------------------------------------------------------------------------------------------
+    class_name  released_kcal  coder_kcal
+        coffee              1        60.0
+  French beans             35       129.0
+         salad             14       141.0
+
+round3_two_plus_bands
+--------------------------------------------------------------------------------------------------------------
+  class_name  released_kcal  coder_kcal
+        tofu             78       270.0
+
+round4_two_plus_bands
+--------------------------------------------------------------------------------------------------------------
+        class_name  released_kcal  coder_kcal
+  wonton dumplings            136        32.0
+              tofu             78       270.0
+
+agreement
+--------------------------------------------------------------------------------------------------------------
+   round  coded  exact_pct  within10_pct  spearman  kappa5  kappa5_unweighted  same_band_pct  two_plus_bands
+       1    102    24.5098       49.0196    0.8598  0.8475             0.4730        57.8431               5
+       2    102    26.4706       52.9412    0.9198  0.8900             0.6201        69.6078               3
+       3    102    40.1961       65.6863    0.9792  0.9519             0.7916        83.3333               1
+       4    102    43.1373       68.6275    0.9717  0.9519             0.8284        86.2745               2
+
+effect
+--------------------------------------------------------------------------------------------------------------
+    table                                 set                                      scenario  ewae_k5   fwIoU    lead    lo95   hi95  coder_round
+  Table 7                released models (11)            released SR28 (target and measure)  24.7026 33.9306  9.2280     NaN    NaN            1
+  Table 7                released models (11)             second coder (target and measure)  21.1907 32.7247 11.5340     NaN    NaN            1
+  Table 7                released models (11) second coder target, released bands (crossed)  27.1382 32.7247  5.5865     NaN    NaN            1
+  Table 7                           our eight            released SR28 (target and measure)  26.0990 35.5169  9.4179     NaN    NaN            1
+  Table 7                           our eight             second coder (target and measure)  21.8970 34.3058 12.4088     NaN    NaN            1
+  Table 7                           our eight second coder target, released bands (crossed)  28.7922 34.3058  5.5135     NaN    NaN            1
+  Table 4                   Nutrition5k run 2                                 released SR28  41.9568 44.2652  2.3084  0.8189 3.8088            1
+  Table 4                   Nutrition5k run 2                                  second coder  42.3214 44.2652  1.9438  0.4497 3.2957            1
+  Table 4 Nutrition5k new folds (notebook 66)                                 released SR28  42.4199 44.3180  1.8981  0.2689 3.4141            1
+  Table 4 Nutrition5k new folds (notebook 66)                                  second coder  42.9224 44.3180  1.3956 -0.1091 2.8632            1
+  Table 7                released models (11)            released SR28 (target and measure)  24.7026 33.9306  9.2280     NaN    NaN            4
+  Table 7                released models (11)             second coder (target and measure)  21.1064 33.1088 12.0024     NaN    NaN            4
+  Table 7                released models (11) second coder target, released bands (crossed)  25.9025 33.1088  7.2063     NaN    NaN            4
+  Table 7                           our eight            released SR28 (target and measure)  26.0990 35.5169  9.4179     NaN    NaN            4
+  Table 7                           our eight             second coder (target and measure)  22.2901 34.4379 12.1479     NaN    NaN            4
+  Table 7                           our eight second coder target, released bands (crossed)  26.9605 34.4379  7.4774     NaN    NaN            4
+  Table 4                   Nutrition5k run 2                                 released SR28  41.9568 44.2652  2.3084  0.8189 3.8088            4
+  Table 4                   Nutrition5k run 2                                  second coder  41.5737 44.2652  2.6915  1.1900 4.1998            4
+  Table 4 Nutrition5k new folds (notebook 66)                                 released SR28  42.4199 44.3180  1.8981  0.2689 3.4141            4
+  Table 4 Nutrition5k new folds (notebook 66)                                  second coder  41.7038 44.3180  2.6142  1.0281 4.1372            4

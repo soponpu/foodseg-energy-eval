@@ -1,0 +1,10 @@
+This repository is released under the MIT License (LICENSE), with the following exception.
+
+Notebook 18 (notebooks/18_released_models_inference_A100.ipynb) writes, at run time, a pure-PyTorch port of the
+criss-cross attention operator of MMCV. That port is derived from MMCV:
+
+  MMCV, Copyright (c) OpenMMLab. All rights reserved.
+  Licensed under the Apache License, Version 2.0 (https://www.apache.org/licenses/LICENSE-2.0).
+
+The port keeps this attribution in the cell that writes it and is distributed under the Apache License 2.0,
+not the MIT License; the full text of that license is in LICENSE-APACHE-2.0. Data terms are in LICENSE-DATA.

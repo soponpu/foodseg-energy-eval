@@ -1,0 +1,208 @@
+==============================================================================================================
+REPORT — 62_additional_controls_c_CPU
+==============================================================================================================
+generated : 2026-11-05T20:10:31
+config    : {'table': 'energy_density_table_sr28.csv', 'n_boot': 5000, 'n_big': 10000, 'n_cross_boot': 1000, 'draws': 30, 'n_joint': 300, 'seed': 42, 'budget': 0.1}
+
+STATUS
+  FA: OK
+  FB: OK
+  FC: OK
+  FD: OK
+  FE: OK
+
+KEY
+  FE SR28 row: inv: p+ 0.0028 (MC SE 0.0007), Holm 0.059; cov: p+ 0.8555 (MC SE 0.0099), Holm 1.000
+  FE post hoc verdicts changed by the +1 rule: none
+
+FA_model_selection
+--------------------------------------------------------------------------------------------------------------
+                                                set                                        measure  excess_all  correct_all  excess_best_excl  correct_best_excl  kendall_tau_full  best_model_share_of_energy_gap
+                        Nutrition5k, W (8 networks)                              mIoU, leaderboard      0.8857        18.55            0.5823              34.85            0.7857                             NaN
+                        Nutrition5k, W (8 networks)                                          fwIoU      0.8896        18.30            0.5823              34.85            0.6429                             NaN
+                        Nutrition5k, W (8 networks)                          EWAE k=5, composition      1.0317        15.55            0.7877              22.95            0.6429                             NaN
+                        Nutrition5k, W (8 networks)                                 EWAE k=5, SR28      1.1515        11.80            0.8476              20.25            0.7143                             NaN
+                        Nutrition5k, W (8 networks)                     EWAE unbanded, composition      0.8982        18.05            0.5924              34.20            0.5714                             NaN
+                        Nutrition5k, W (8 networks)                          unweighted area error      0.8886        18.40            0.5820              34.90            0.7143                             NaN
+                        Nutrition5k, W (8 networks) (gap between best and second model, % of best)      0.0740          NaN               NaN                NaN               NaN                             NaN
+                NutritionVerse-Real, W (8 networks)                              mIoU, leaderboard      3.1106         0.00            2.1800               2.55            0.6429                             NaN
+                NutritionVerse-Real, W (8 networks)                                          fwIoU      3.1112         0.00            2.1805               2.55            0.6429                             NaN
+                NutritionVerse-Real, W (8 networks)                          EWAE k=5, composition      2.9560         4.35            2.1588               3.75            0.7857                             NaN
+                NutritionVerse-Real, W (8 networks)                                 EWAE k=5, SR28      1.4936        47.25            2.0570               7.70            0.8571                             NaN
+                NutritionVerse-Real, W (8 networks)                     EWAE unbanded, composition      2.7604         9.35            2.0800              10.20            0.7857                             NaN
+                NutritionVerse-Real, W (8 networks)                          unweighted area error      3.1112         0.00            2.1805               2.55            0.6429                             NaN
+                NutritionVerse-Real, W (8 networks) (gap between best and second model, % of best)      1.1446          NaN               NaN                NaN               NaN                             NaN
+  FoodSeg103 models on Nutrition5k, W (8 baselines)                              mIoU, leaderboard      2.9269        27.00            2.1008              44.20            0.0000                             NaN
+  FoodSeg103 models on Nutrition5k, W (8 baselines)                                          fwIoU      1.9122        33.25            1.0922              53.65           -0.0714                             NaN
+  FoodSeg103 models on Nutrition5k, W (8 baselines)                EWAE k=5, FoodSeg103 vocabulary      7.9622         0.60            7.1000               0.95           -0.0714                             NaN
+  FoodSeg103 models on Nutrition5k, W (8 baselines)                          unweighted area error      2.4499        30.10            1.6265              48.75            0.2857                             NaN
+  FoodSeg103 models on Nutrition5k, W (8 baselines) (gap between best and second model, % of best)      0.5279          NaN               NaN                NaN               NaN                             NaN
+                            released models (11), T                              mIoU, leaderboard      1.5451        68.75            0.3074              79.70            0.8182                             NaN
+                            released models (11), T                                          fwIoU      0.0245        97.10            0.3041              79.95            0.8909                             NaN
+                            released models (11), T                                       EWAE k=3      0.1610        95.55            1.0948              69.55            0.8545                             NaN
+                            released models (11), T                                       EWAE k=5      1.6753        81.60            3.7335              21.30            0.8545                             NaN
+                            released models (11), T                                      EWAE k=10      0.4286        93.55            2.4660              51.40            0.9636                             NaN
+                            released models (11), T                                  EWAE unbanded      0.3121        94.55            2.0313              60.10            1.0000                             NaN
+                            released models (11), T (gap between best and second model, % of best)      4.6346          NaN               NaN                NaN               NaN                             NaN
+                                       our eight, T                              mIoU, leaderboard      0.0000       100.00            1.8981              26.40            1.0000                             NaN
+                                       our eight, T                                          fwIoU      0.0000       100.00            2.1982              16.45            0.8571                             NaN
+                                       our eight, T                                       EWAE k=3      0.0000       100.00            1.2825              51.05            1.0000                             NaN
+                                       our eight, T                                       EWAE k=5      0.0000       100.00            1.9710              32.40            1.0000                             NaN
+                                       our eight, T                                      EWAE k=10      0.0000       100.00            2.2376              35.65            0.9286                             NaN
+                                       our eight, T                                  EWAE unbanded      0.0000       100.00            1.8340              46.35            1.0000                             NaN
+                                       our eight, T (gap between best and second model, % of best)     10.6107          NaN               NaN                NaN               NaN                             NaN
+
+FB_bias
+--------------------------------------------------------------------------------------------------------------
+                       set                       network  mean_signed_kcal  median_signed_kcal  mean_signed_pct  mean_abs_kcal   mean_E  seg_mean_signed_kcal  seg_mean_abs_kcal
+               Nutrition5k                 perfect masks           -9.3869              0.5663          -4.6130        45.9396 203.4900                   NaN                NaN
+               Nutrition5k                 Unet_resnet18          -18.0005             -2.5502          -8.8459        50.9791 203.4900               -8.6136            20.5862
+               Nutrition5k                 Unet_resnet50          -13.1258             -0.5876          -6.4503        49.8256 203.4900               -3.7389            18.3865
+               Nutrition5k                  FPN_resnet34          -10.5928             -0.2792          -5.2055        47.8318 203.4900               -1.2059             9.9772
+               Nutrition5k        DeepLabV3Plus_resnet50           -8.7757              0.8028          -4.3126        47.5565 203.4900                0.6112             9.8661
+               Nutrition5k               PSPNet_resnet34          -12.8822             -0.3216          -6.3306        48.7809 203.4900               -3.4953            17.6128
+               Nutrition5k              Linknet_resnet34          -17.8166             -1.8152          -8.7555        71.1245 203.4900               -8.4297            53.5845
+               Nutrition5k              FPN_mobilenet_v2          -10.8018             -0.2736          -5.3083        47.4064 203.4900               -1.4149            10.3981
+               Nutrition5k DeepLabV3Plus_efficientnet-b3           -8.5828              1.0160          -4.2178        47.3714 203.4900                0.8041            10.9615
+       NutritionVerse-Real                 perfect masks          146.2900             41.5718          17.2110       411.7203 849.9812                   NaN                NaN
+       NutritionVerse-Real                 Unet_resnet18          169.3857             46.2316          19.9282       432.5512 849.9812               23.0956            71.3718
+       NutritionVerse-Real                 Unet_resnet50           21.6538            -22.3522           2.5476       438.9373 849.9812             -124.6362           214.4314
+       NutritionVerse-Real                  FPN_resnet34          150.7638             40.2922          17.7373       414.9873 849.9812                4.4737            38.3900
+       NutritionVerse-Real        DeepLabV3Plus_resnet50          165.6499             39.9360          19.4887       426.5262 849.9812               19.3598            37.2849
+       NutritionVerse-Real               PSPNet_resnet34          151.4481             42.4837          17.8178       432.0642 849.9812                5.1580            87.1683
+       NutritionVerse-Real              Linknet_resnet34          -16.3208              2.1306          -1.9201       583.1951 849.9812             -162.6108           559.4329
+       NutritionVerse-Real              FPN_mobilenet_v2          155.3863             31.7990          18.2811       419.7371 849.9812                9.0962            41.3707
+       NutritionVerse-Real DeepLabV3Plus_efficientnet-b3          169.0514             47.8393          19.8888       425.4753 849.9812               22.7613            36.1689
+  FoodSeg103 models on N5k                 perfect masks           -9.3869              0.5663          -4.6130        45.9396 203.4900                   NaN                NaN
+  FoodSeg103 models on N5k                    baseline 0          -29.4928            -12.6326         -14.4935        85.4050 203.4900              -20.1059            67.4316
+  FoodSeg103 models on N5k                    baseline 1          -38.3544            -19.6149         -18.8483        93.9933 203.4900              -28.9675            76.8727
+  FoodSeg103 models on N5k                    baseline 2          -15.9149             -6.7442          -7.8210        88.7960 203.4900               -6.5280            73.7861
+  FoodSeg103 models on N5k                    baseline 3          -22.8550            -10.0521         -11.2315        89.3762 203.4900              -13.4681            72.9206
+  FoodSeg103 models on N5k                    baseline 4          -45.6248            -17.1627         -22.4211        81.0474 203.4900              -36.2379            64.4597
+  FoodSeg103 models on N5k                    baseline 5          -46.0388            -16.5986         -22.6246        80.2074 203.4900              -36.6519            66.0399
+  FoodSeg103 models on N5k                    baseline 6          -50.2729            -19.4200         -24.7053        82.7289 203.4900              -40.8860            67.8760
+  FoodSeg103 models on N5k                    baseline 7          -24.6072             -8.1484         -12.0926        80.6308 203.4900              -15.2203            65.6881
+
+FC_threshold_curve
+--------------------------------------------------------------------------------------------------------------
+                  set       threshold  pairs  share_of_pairs    EWAE   fwIoU    lead      lo     hi  p_plus
+          Nutrition5k       >= 0 kcal  27147        100.0000 41.2937 44.2652  2.9715  1.5131 4.4295  0.0010
+          Nutrition5k       >= 5 kcal  13048         48.0642 36.5880 38.4580  1.8700  0.1197 3.6499  0.0390
+          Nutrition5k      >= 10 kcal   9729         35.8382 34.0117 35.8516  1.8399 -0.1069 3.9016  0.0690
+          Nutrition5k      >= 15 kcal   7961         29.3255 32.0940 34.2294  2.1354  0.0489 4.3386  0.0490
+          Nutrition5k      >= 25 kcal   5755         21.1994 28.6186 30.7211  2.1025 -0.3028 4.6083  0.0820
+          Nutrition5k      >= 50 kcal   3238         11.9277 22.3595 25.8184  3.4589  0.7461 6.4688  0.0160
+          Nutrition5k  >= 2 % of dish  16971         62.5152 36.6390 41.0559  4.4169  2.8955 5.9406  0.0010
+          Nutrition5k  >= 5 % of dish  11221         41.3342 33.1165 37.5100  4.3935  2.6448 6.1796  0.0010
+          Nutrition5k >= 10 % of dish   7511         27.6679 28.8510 33.2712  4.4202  2.3770 6.6459  0.0010
+          Nutrition5k >= 20 % of dish   4588         16.9006 23.6922 27.9207  4.2284  1.7504 6.7335  0.0020
+          Nutrition5k >= 30 % of dish   3105         11.4377 19.2593 24.0902  4.8309  1.6536 7.9638  0.0020
+  NutritionVerse-Real       >= 0 kcal  22623        100.0000 44.0393 44.9410  0.9017 -0.5124 2.2704  0.2159
+  NutritionVerse-Real       >= 5 kcal  18430         81.4658 42.9083 43.5377  0.6294 -0.8572 2.0579  0.4118
+  NutritionVerse-Real      >= 10 kcal  16070         71.0339 42.3958 42.7194  0.3236 -1.1926 1.8594  0.6757
+  NutritionVerse-Real      >= 15 kcal  14437         63.8156 41.6638 42.2179  0.5541 -1.0504 2.1389  0.5177
+  NutritionVerse-Real      >= 25 kcal  12320         54.4579 40.9984 41.3231  0.3247 -1.4018 1.9964  0.7056
+  NutritionVerse-Real      >= 50 kcal   9469         41.8556 40.0570 39.3072 -0.7498 -2.5636 1.0127  0.4058
+  NutritionVerse-Real  >= 2 % of dish  15936         70.4416 41.8110 43.1037  1.2927 -0.3664 2.8533  0.1459
+  NutritionVerse-Real  >= 5 % of dish  11334         50.0995 41.0535 41.6975  0.6441 -1.2387 2.4756  0.4898
+  NutritionVerse-Real >= 10 % of dish   8526         37.6873 39.2798 39.1039 -0.1759 -2.1791 1.7446  0.8386
+  NutritionVerse-Real >= 20 % of dish   6107         26.9947 37.5143 35.7786 -1.7357 -3.7790 0.2246  0.0870
+  NutritionVerse-Real >= 30 % of dish   4724         20.8814 35.7748 33.6579 -2.1169 -4.4451 0.1257  0.0660
+
+FD_attainable_gap
+--------------------------------------------------------------------------------------------------------------
+                  set                                  measure  inversion  lead_over_fwIoU  share_of_attainable_gap
+          Nutrition5k                                    fwIoU    44.2652           0.0000                   0.0000
+          Nutrition5k                    unweighted area error    44.0491           0.2161                   5.4575
+          Nutrition5k                    EWAE k=5, composition    41.2937           2.9715                  75.0340
+          Nutrition5k                           EWAE k=5, SR28    41.9568           2.3084                  58.2910
+          Nutrition5k estimator's own change |Ehat - Ehat(GT)|    40.3050           3.9602                 100.0000
+  NutritionVerse-Real                                    fwIoU    44.9410           0.0000                   0.0000
+  NutritionVerse-Real                    unweighted area error    44.0578           0.8832                  28.5424
+  NutritionVerse-Real                    EWAE k=5, composition    44.0393           0.9017                  29.1429
+  NutritionVerse-Real                           EWAE k=5, SR28    44.3742           0.5668                  18.3179
+  NutritionVerse-Real estimator's own change |Ehat - Ehat(GT)|    41.8468           3.0942                 100.0000
+
+FE_posthoc_family_plus_rule
+--------------------------------------------------------------------------------------------------------------
+                                 comparison statistic  estimate       lo      hi  p_boot  resamples      source  p_floor   holm survives survives_nb60  p_plus  holm_plus  survives_plus  mc_se_p
+                 N5k W composition unbanded       inv    3.1262   1.6894  4.5731  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+                  N5k W calibrated unbanded       inv    3.9587   2.2564  5.6944  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+                             N5k W SR28 k=5       inv    2.3084   0.8015  3.8176  0.0026      10000 notebook 61   0.0026 0.0546    False          True  0.0028     0.0588          False   0.0007
+                      N5k S composition k=5       inv   14.8772  13.6415 16.1406  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+                             N5k S SR28 k=5       inv   16.0117  14.7798 17.2249  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+                 N5k W composition unbanded       cov   -0.5076  -3.0424  1.8076  0.6252      10000 notebook 61   0.6252 1.0000    False         False  0.6253     1.0000          False   0.0093
+                  N5k W calibrated unbanded       cov    1.0927  -1.0962  3.1564  0.3222      10000 notebook 61   0.3222 1.0000    False         False  0.3224     1.0000          False   0.0074
+                             N5k W SR28 k=5       cov   -0.2238  -2.2615  1.7583  0.8554      10000 notebook 61   0.8554 1.0000    False         False  0.8555     1.0000          False   0.0099
+                      N5k S composition k=5       cov    7.6538   4.7414 11.1834  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+                             N5k S SR28 k=5       cov    9.0777   6.4027 12.4302  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+                             N5k dish total       inv    0.0761  -1.4375  1.5872  0.9308      10000 notebook 61   0.9308 1.0000    False         False  0.9309     1.0000          False   0.0100
+            N5k dish total, >5% unannotated       inv   -2.8316  -5.0850 -0.5527  0.0144      10000 notebook 61   0.0144 0.2304    False         False  0.0146     0.2336          False   0.0017
+                             N5k dish total       cov   -2.4147  -5.0494  0.0241  0.0534      10000 notebook 61   0.0534 0.6942    False         False  0.0536     0.6967          False   0.0032
+            N5k dish total, >5% unannotated       cov   -6.1303  -9.5059 -2.5068  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+                  NV W composition unbanded       inv    1.6620   0.3042  3.0255  0.0166      10000 notebook 61   0.0166 0.2490    False         False  0.0168     0.2520          False   0.0018
+                   NV W calibrated unbanded       inv    3.0942   1.3890  4.8021  0.0002      10000 notebook 61   0.0002 0.0050     True          True  0.0004     0.0096           True   0.0003
+                              NV W SR28 k=5       inv    0.5668  -0.9335  2.0274  0.4438      10000 notebook 61   0.4438 1.0000    False         False  0.4440     1.0000          False   0.0083
+                       NV S composition k=5       inv    3.9075   2.4567  5.3163  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+                              NV S SR28 k=5       inv    1.0921  -0.5425  2.6808  0.1890      10000 notebook 61   0.1890 1.0000    False         False  0.1892     1.0000          False   0.0059
+                  NV W composition unbanded       cov    0.7299  -2.1435  4.1636  0.6262      10000 notebook 61   0.6262 1.0000    False         False  0.6263     1.0000          False   0.0093
+                   NV W calibrated unbanded       cov    5.6942   2.9439  9.0734  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+                              NV W SR28 k=5       cov   -1.0641  -3.6951  1.5018  0.3978      10000 notebook 61   0.3978 1.0000    False         False  0.3980     1.0000          False   0.0080
+                       NV S composition k=5       cov   -0.2877  -2.7045  2.5554  0.9322      10000 notebook 61   0.9322 1.0000    False         False  0.9323     1.0000          False   0.0100
+                              NV S SR28 k=5       cov   -9.0633 -15.5117 -3.5475  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+               FoodSeg103 models W unbanded       inv    5.9636   4.3904  7.5369  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+               FoodSeg103 models dish total       inv    5.5437   4.0001  7.0916  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+      FoodSeg103 models W common categories       inv    8.6157   7.1139 10.1224  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+               FoodSeg103 models W unbanded       cov    5.9453   3.2047  8.5571  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+               FoodSeg103 models dish total       cov    0.7031  -1.5408  2.9425  0.5216      10000 notebook 61   0.5216 1.0000    False         False  0.5217     1.0000          False   0.0088
+      FoodSeg103 models W common categories       cov    2.5800  -0.0465  5.3854  0.0546      10000 notebook 61   0.0546 0.6942    False         False  0.0548     0.6967          False   0.0033
+                     N5k W weighted by |dW|       inv    3.0060   0.8478  5.2635  0.0068      10000 notebook 61   0.0068 0.1224    False         False  0.0070     0.1330          False   0.0012
+                     N5k W pairs >= 25 kcal       inv    2.1025  -0.3402  4.5675  0.0922      10000 notebook 61   0.0922 1.0000    False         False  0.0924     1.0000          False   0.0042
+     FoodSeg103 models W vs food-only fwIoU       inv    3.9083   2.3360  5.4879  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+     N5k W power-law estimator, linear EWAE       inv    1.7338   0.3850  3.0607  0.0106      10000 notebook 61   0.0106 0.1802    False         False  0.0108     0.1836          False   0.0015
+      N5k W power-law estimator and measure       inv    3.2376   1.6869  4.7916  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+  N5k W power-law estimator, its own change       inv    4.3462   2.5601  6.1872  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+      NV W power-law estimator, linear EWAE       inv   -4.4468  -5.8898 -2.9941  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+       NV W power-law estimator and measure       inv    6.8382   5.1284  8.5484  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+   NV W power-law estimator, its own change       inv   11.2806   9.2963 13.2973  0.0000      10000 notebook 61   0.0001 0.0045     True          True  0.0002     0.0090           True   0.0002
+                     N5k fat, per gram, k=5       inv    2.7984   1.2993  4.2894  0.0006      10000 notebook 62      NaN    NaN      NaN           NaN  0.0008     0.0176           True   0.0004
+            N5k carbohydrate, per gram, k=5       inv    3.7086   2.3045  5.1315  0.0000      10000 notebook 62      NaN    NaN      NaN           NaN  0.0002     0.0090           True   0.0002
+                 N5k protein, per gram, k=5       inv    1.6712   0.1736  3.1313  0.0302      10000 notebook 62      NaN    NaN      NaN           NaN  0.0304     0.4256          False   0.0024
+                      NV fat, per gram, k=5       inv    1.9759   0.5845  3.3766  0.0078      10000 notebook 62      NaN    NaN      NaN           NaN  0.0080     0.1440          False   0.0013
+             NV carbohydrate, per gram, k=5       inv    2.6280   1.3055  3.9627  0.0002      10000 notebook 62      NaN    NaN      NaN           NaN  0.0004     0.0096           True   0.0003
+                  NV protein, per gram, k=5       inv    1.8388   0.5879  3.1137  0.0046      10000 notebook 62      NaN    NaN      NaN           NaN  0.0048     0.0960          False   0.0010
+
+FE_criteria_families_plus_rule
+--------------------------------------------------------------------------------------------------------------
+                                       family                                      criterion  estimate      lo     hi  p_boot  p_floor  resamples   holm  p_plus  holm_plus
+  (a) fixed before any result on that dataset                       30 Nutrition5k inversion    2.9715  1.4795 4.4695  0.0004   0.0004    10000.0 0.0016  0.0006     0.0024
+  (a) fixed before any result on that dataset                        30 Nutrition5k coverage   -0.5019 -2.6357 1.6667  0.6812   0.6812    10000.0 1.0000  0.6813     1.0000
+  (a) fixed before any result on that dataset               37 NutritionVerse-Real inversion    0.9017 -0.5077 2.2828  0.2084   0.2084    10000.0 0.6252  0.2086     0.6257
+  (a) fixed before any result on that dataset                37 NutritionVerse-Real coverage    0.1969 -2.6330 2.6902  0.9544   0.9544    10000.0 1.0000  0.9545     1.0000
+     (b) fixed after results on a related set                 49 FoodSeg103 models inversion    5.6837  4.1860 7.2067  0.0000   0.0001    10000.0 0.0005  0.0002     0.0010
+     (b) fixed after results on a related set                  49 FoodSeg103 models coverage    2.6180 -0.0685 5.4092  0.0574   0.0574    10000.0 0.1148  0.0576     0.1152
+     (b) fixed after results on a related set                    57 D1 second seed inversion    2.4404  0.9875 3.8588  0.0008   0.0008    10000.0 0.0024  0.0010     0.0030
+     (b) fixed after results on a related set                  57 D2 volume target inversion    2.8512  1.4556 4.2430  0.0000   0.0001    10000.0 0.0005  0.0002     0.0010
+     (b) fixed after results on a related set                   57 D3 volume target coverage   -1.5379 -3.8456 0.6413  0.1718   0.1718    10000.0 0.1718  0.1720     0.1720
+              (c) all interval-based criteria                   19 released coverage vs mIoU    9.5000     NaN    NaN     NaN   0.0010        NaN 0.0180  0.0020     0.0360
+              (c) all interval-based criteria              23-24 MyFoodRepo coverage vs mIoU   20.8000     NaN    NaN     NaN   0.0010        NaN 0.0180  0.0020     0.0360
+              (c) all interval-based criteria                       30 Nutrition5k inversion    2.9715     NaN    NaN     NaN   0.0004        NaN 0.0080  0.0006     0.0120
+              (c) all interval-based criteria                        30 Nutrition5k coverage   -0.5019     NaN    NaN     NaN   0.6812        NaN 1.0000  0.6813     1.0000
+              (c) all interval-based criteria             32 current architectures inversion   10.5000     NaN    NaN     NaN   0.0010        NaN 0.0180  0.0020     0.0360
+              (c) all interval-based criteria           32 SegFormer-B5 coverage vs its mIoU    8.8000     NaN    NaN     NaN   0.0010        NaN 0.0180  0.0020     0.0360
+              (c) all interval-based criteria            32 Mask2Former coverage vs its mIoU    8.2000     NaN    NaN     NaN   0.0010        NaN 0.0180  0.0020     0.0360
+              (c) all interval-based criteria 32 label-free ranking vs entropy, SegFormer-B5   -2.6500     NaN    NaN     NaN   0.1322        NaN 0.9254  0.1322     0.9254
+              (c) all interval-based criteria  32 label-free ranking vs entropy, Mask2Former    0.7000     NaN    NaN     NaN   0.6474        NaN 1.0000  0.6474     1.0000
+              (c) all interval-based criteria                   34 53-mIoU network inversion    9.5000     NaN    NaN     NaN   0.0010        NaN 0.0180  0.0020     0.0360
+              (c) all interval-based criteria                    34 53-mIoU network coverage    2.0000     NaN    NaN     NaN   0.2400        NaN 1.0000  0.2400     1.0000
+              (c) all interval-based criteria            35 MyFoodRepo Mask2Former inversion   14.7000     NaN    NaN     NaN   0.0010        NaN 0.0180  0.0020     0.0360
+              (c) all interval-based criteria             35 MyFoodRepo Mask2Former coverage   17.6000     NaN    NaN     NaN   0.0010        NaN 0.0180  0.0020     0.0360
+              (c) all interval-based criteria               37 NutritionVerse-Real inversion    0.9017     NaN    NaN     NaN   0.2084        NaN 1.0000  0.2086     1.0000
+              (c) all interval-based criteria                37 NutritionVerse-Real coverage    0.1969     NaN    NaN     NaN   0.9544        NaN 1.0000  0.9545     1.0000
+              (c) all interval-based criteria           44 MyFoodRepo SegFormer-B5 inversion   14.7000     NaN    NaN     NaN   0.0010        NaN 0.0180  0.0020     0.0360
+              (c) all interval-based criteria            44 MyFoodRepo SegFormer-B5 coverage   19.1000     NaN    NaN     NaN   0.0010        NaN 0.0180  0.0020     0.0360
+              (c) all interval-based criteria                 49 FoodSeg103 models inversion    5.6837     NaN    NaN     NaN   0.0001        NaN 0.0022  0.0002     0.0044
+              (c) all interval-based criteria                  49 FoodSeg103 models coverage    2.6180     NaN    NaN     NaN   0.0574        NaN 0.4592  0.0576     0.4608
+              (c) all interval-based criteria                                          57 D1    2.4404     NaN    NaN     NaN   0.0008        NaN 0.0152  0.0010     0.0190
+              (c) all interval-based criteria                                          57 D2    2.8512     NaN    NaN     NaN   0.0001        NaN 0.0022  0.0002     0.0044
+              (c) all interval-based criteria                                          57 D3   -1.5379     NaN    NaN     NaN   0.1718        NaN 1.0000  0.1720     1.0000

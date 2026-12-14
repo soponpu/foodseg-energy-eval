@@ -1,0 +1,176 @@
+==============================================================================================================
+REPORT — 50_weighed_dish_controls_a_CPU
+==============================================================================================================
+generated : 2026-11-05T20:02:46
+config    : {'table': 'energy_density_table_sr28.csv', 'n_boot': 5000, 'n_big': 10000, 'n_cross_boot': 1000, 'draws': 30, 'n_joint': 300, 'seed': 42, 'budget': 0.1}
+
+STATUS
+  A: OK
+  B: OK
+  C: OK
+  D: OK
+  E: OK
+  F: OK
+  G: OK
+  H: OK (leaderboard mIoU: classes with a non-empty pooled union)
+  I: OK
+  J: OK (30 comparisons)
+
+KEY
+  nb49: categories with no FoodSeg103 counterpart: none: every category has at least one counterpart
+  nb49: share of GT food pixels in those categories (pooled; dishes with any): 0.0%; 0 of 970 dishes
+  nb49: unmatched-pixel density in the category control: 66 kcal/100 g (median five-band category representative)
+  nb49: median |Ê(P)−Ê(G)|/E (segmentation-caused share of the dish's energy), FoodSeg103 models: 26.6% (per model 23.3, 27.9, 25.5, 25.4, 23.7, 29.3, 28.9, 27.4)
+  nb49: median |Ê(G)−E|/E with perfect masks: 18.7%
+  Nutrition5k screening (dish kcal/g outside 0.1-9 or ingredient kcal/g > 9): dishes removed; primary criterion on the rest: 0 removed; +3.0 [1.5, 4.4]
+  Nutrition5k: perfect-mask log-ratio limits of agreement (estimate/weighed): bias +1%, 95% limits -54% to +123% (970 units)
+  NutritionVerse-Real: perfect-mask log-ratio limits of agreement (estimate/weighed): bias +11%, 95% limits -61% to +219% (808 units)
+
+A_nb49_controls
+--------------------------------------------------------------------------------------------------------------
+                                                     set                                       measure  inversion  coverage inv gain vs fwIoU  cov gain vs fwIoU inv gain vs fwIoU, unmatched ignored cov gain vs fwIoU, unmatched ignored
+              FoodSeg103 models on Nutrition5k · weighed                                          mIoU    43.8301   15.6348 -2.0 [-3.0, -1.1]  -4.4 [-6.8, -1.9]                    -2.0 [-3.0, -1.1]                    -4.4 [-6.8, -1.9]
+              FoodSeg103 models on Nutrition5k · weighed                      fwIoU, unmatched ignored    41.8079   20.0214   +0.0 [0.0, 0.0]    +0.0 [0.0, 0.0]                      +0.0 [0.0, 0.0]                      +0.0 [0.0, 0.0]
+              FoodSeg103 models on Nutrition5k · weighed  unweighted area error (categories, unsigned)    41.0800   20.0196  +0.7 [-0.4, 1.9]   -0.0 [-0.9, 1.2]                     +0.7 [-0.4, 1.9]                     -0.0 [-0.9, 1.2]
+              FoodSeg103 models on Nutrition5k · weighed            net food area (categories, signed)    45.8280   14.7722 -4.0 [-5.3, -2.8]  -5.2 [-7.9, -2.4]                    -4.0 [-5.3, -2.8]                    -5.2 [-7.9, -2.4]
+              FoodSeg103 models on Nutrition5k · weighed EWAE k=5, FoodSeg103 vocabulary (as reported)    36.1242   22.6394   +5.7 [4.2, 7.2]   +2.6 [-0.1, 5.4]                      +5.7 [4.2, 7.2]                     +2.6 [-0.1, 5.4]
+              FoodSeg103 models on Nutrition5k · weighed      EWAE k=5, categories, unmatched = median    33.1921   22.6014  +8.6 [7.2, 10.1]   +2.6 [-0.0, 5.4]                     +8.6 [7.2, 10.1]                     +2.6 [-0.0, 5.4]
+              FoodSeg103 models on Nutrition5k · weighed           EWAE k=5, categories, unmatched = 0    34.7950   22.0245   +7.0 [5.6, 8.5]   +2.0 [-0.6, 4.8]                      +7.0 [5.6, 8.5]                     +2.0 [-0.6, 4.8]
+  FoodSeg103 models on Nutrition5k · segmentation-caused                                          mIoU    41.1264   19.1662 -3.2 [-4.1, -2.2]  -3.6 [-6.0, -0.9]                    -3.2 [-4.1, -2.2]                    -3.6 [-6.0, -0.9]
+  FoodSeg103 models on Nutrition5k · segmentation-caused                      fwIoU, unmatched ignored    37.9254   22.7479   +0.0 [0.0, 0.0]    +0.0 [0.0, 0.0]                      +0.0 [0.0, 0.0]                      +0.0 [0.0, 0.0]
+  FoodSeg103 models on Nutrition5k · segmentation-caused  unweighted area error (categories, unsigned)    36.3502   23.5743   +1.6 [0.4, 2.8]   +0.8 [-0.5, 2.5]                      +1.6 [0.4, 2.8]                     +0.8 [-0.5, 2.5]
+  FoodSeg103 models on Nutrition5k · segmentation-caused            net food area (categories, signed)    41.9451   16.0494 -4.0 [-5.3, -2.8]  -6.7 [-9.6, -3.6]                    -4.0 [-5.3, -2.8]                    -6.7 [-9.6, -3.6]
+  FoodSeg103 models on Nutrition5k · segmentation-caused EWAE k=5, FoodSeg103 vocabulary (as reported)    31.7408   28.6367   +6.2 [4.7, 7.7]    +5.9 [3.1, 8.8]                      +6.2 [4.7, 7.7]                      +5.9 [3.1, 8.8]
+  FoodSeg103 models on Nutrition5k · segmentation-caused      EWAE k=5, categories, unmatched = median    26.8933   28.9654 +11.0 [9.6, 12.5]    +6.2 [3.4, 9.3]                    +11.0 [9.6, 12.5]                      +6.2 [3.4, 9.3]
+  FoodSeg103 models on Nutrition5k · segmentation-caused           EWAE k=5, categories, unmatched = 0    29.2565   28.3057  +8.7 [7.2, 10.1]    +5.6 [2.8, 8.8]                     +8.7 [7.2, 10.1]                      +5.6 [2.8, 8.8]
+           FoodSeg103 models on Nutrition5k · dish total                                          mIoU    44.6331   15.9140 -2.6 [-3.5, -1.7]  -6.2 [-8.5, -3.8]                    -2.6 [-3.5, -1.7]                    -6.2 [-8.5, -3.8]
+           FoodSeg103 models on Nutrition5k · dish total                      fwIoU, unmatched ignored    42.0289   22.1001   +0.0 [0.0, 0.0]    +0.0 [0.0, 0.0]                      +0.0 [0.0, 0.0]                      +0.0 [0.0, 0.0]
+           FoodSeg103 models on Nutrition5k · dish total  unweighted area error (categories, unsigned)    41.7799   21.8543  +0.2 [-0.9, 1.5]   -0.2 [-1.2, 0.7]                     +0.2 [-0.9, 1.5]                     -0.2 [-1.2, 0.7]
+           FoodSeg103 models on Nutrition5k · dish total            net food area (categories, signed)    45.4301   14.1827 -3.4 [-4.7, -2.1] -7.9 [-10.3, -5.4]                    -3.4 [-4.7, -2.1]                   -7.9 [-10.3, -5.4]
+           FoodSeg103 models on Nutrition5k · dish total EWAE k=5, FoodSeg103 vocabulary (as reported)    36.4852   22.8032   +5.5 [4.0, 7.1]   +0.7 [-1.6, 2.9]                      +5.5 [4.0, 7.1]                     +0.7 [-1.6, 2.9]
+           FoodSeg103 models on Nutrition5k · dish total      EWAE k=5, categories, unmatched = median    33.8625   22.9089   +8.2 [6.6, 9.7]   +0.8 [-1.4, 3.0]                      +8.2 [6.6, 9.7]                     +0.8 [-1.4, 3.0]
+           FoodSeg103 models on Nutrition5k · dish total           EWAE k=5, categories, unmatched = 0    35.1647   22.5456   +6.9 [5.4, 8.4]   +0.4 [-1.7, 2.8]                      +6.9 [5.4, 8.4]                     +0.4 [-1.7, 2.8]
+
+A_nb49_kcal
+--------------------------------------------------------------------------------------------------------------
+                               set  mean_energy  mean_error_all     mIoU    fwIoU  EWAE_k5  calibrated   oracle
+  FoodSeg103 models on Nutrition5k       203.49         85.2731 133.9221 171.4127 193.2848    272.9358 340.8704
+
+B_decomposition
+--------------------------------------------------------------------------------------------------------------
+                                                       set   fwIoU  signed_unweighted    EWAE signed form (fwIoU -> signed unweighted) knowledge (signed unweighted -> EWAE) total (fwIoU -> EWAE)
+                                       released · T (SR28) 33.9306            43.0207 24.7026                       -9.1 [-10.0, -8.2]                    +18.3 [17.4, 19.3]      +9.2 [8.3, 10.1]
+                                           ours · T (SR28) 35.5169            43.5902 26.0990                        -8.1 [-9.0, -7.2]                    +17.5 [16.5, 18.5]      +9.4 [8.5, 10.4]
+                             MyFoodRepo · A (frozen table) 28.8182            25.6256 13.7011                          +3.2 [2.4, 3.9]                    +11.9 [11.2, 12.6]    +15.1 [14.3, 15.9]
+                                           Nutrition5k · W 44.2652            46.0756 41.2937                        -1.8 [-3.2, -0.4]                       +4.8 [3.5, 6.1]       +3.0 [1.5, 4.5]
+                                           Nutrition5k · S 29.0371            26.1073 14.1599                          +2.9 [1.5, 4.4]                    +11.9 [10.8, 13.1]    +14.9 [13.7, 16.1]
+                                   NutritionVerse-Real · W 44.9410            45.5941 44.0393                         -0.7 [-2.2, 0.9]                       +1.6 [0.3, 2.9]      +0.9 [-0.5, 2.3]
+                                   NutritionVerse-Real · S 24.2585            28.2137 20.3510                        -4.0 [-5.6, -2.3]                       +7.9 [6.3, 9.4]       +3.9 [2.5, 5.3]
+                      FoodSeg103 models on Nutrition5k · W 41.8079            45.8280 36.1242                        -4.0 [-5.3, -2.8]                      +9.7 [8.1, 11.3]       +5.7 [4.2, 7.2]
+                      FoodSeg103 models on Nutrition5k · S 37.9254            41.9451 31.7408                        -4.0 [-5.3, -2.8]                     +10.2 [8.5, 11.8]       +6.2 [4.7, 7.7]
+  FoodSeg103 models on Nutrition5k · W, EWAE in categories 41.8079            45.8280 33.1921                        -4.0 [-5.3, -2.8]                    +12.6 [11.1, 14.3]      +8.6 [7.2, 10.1]
+
+C_weighed_criteria_5000
+--------------------------------------------------------------------------------------------------------------
+                               set          criterion  estimate      lo     hi  p_boot  resamples
+                       Nutrition5k inversion vs fwIoU    2.9715  1.5236 4.4859  0.0000       5000
+                       Nutrition5k  coverage vs fwIoU   -0.5019 -2.6314 1.6864  0.6828       5000
+               NutritionVerse-Real inversion vs fwIoU    0.9017 -0.4919 2.2678  0.1976       5000
+               NutritionVerse-Real  coverage vs fwIoU    0.1969 -2.6113 2.6794  0.9488       5000
+  FoodSeg103 models on Nutrition5k inversion vs fwIoU    5.6837  4.1825 7.2139  0.0000       5000
+  FoodSeg103 models on Nutrition5k  coverage vs fwIoU    2.6180 -0.1403 5.3608  0.0592       5000
+
+C_floor
+--------------------------------------------------------------------------------------------------------------
+                  set  share_dominated  estimator_ranking_inversion_within  implied_floor   fwIoU    EWAE  estimator_ranking share_of_achievable
+          Nutrition5k           0.7063                              0.5112         0.3532 44.2652 41.2937            40.3065       75% [51, 103]
+  NutritionVerse-Real           0.7460                              0.4872         0.3730 44.9410 44.0393            41.8468       29% [-23, 69]
+
+D_agreement
+--------------------------------------------------------------------------------------------------------------
+                  set  spearman     percentile  bootstrap_bias            BCa  pixel_weighted  energy_weighted  within_category_SD_log_mass_per_pixel  median_mass_per_pixel_spread
+          Nutrition5k    0.9047 [0.870, 0.928]         -0.0041 [0.878, 0.933]          0.9208           0.8976                                 0.6599                       10.6465
+  NutritionVerse-Real    0.6468 [0.584, 0.661]         -0.0211 [0.631, 0.684]          0.6057           0.5897                                 0.5751                       18.5663
+
+E_twoway_weighed
+--------------------------------------------------------------------------------------------------------------
+                               set                                       measure  inv_lo  inv_hi  cov_lo  cov_hi
+                       Nutrition5k                         EWAE k=5, composition  1.1273  4.8685 -3.4586  2.7050
+               NutritionVerse-Real                         EWAE k=5, composition -1.4474  3.7302 -3.8087  3.9122
+  FoodSeg103 models on Nutrition5k EWAE k=5, FoodSeg103 vocabulary (as reported)  2.8823  8.4819 -0.9922  6.0112
+  FoodSeg103 models on Nutrition5k      EWAE k=5, categories, unmatched = median  6.2513 10.9807 -0.9720  6.0063
+
+F_food_only
+--------------------------------------------------------------------------------------------------------------
+                                   set   fwIoU  PixAcc  fwIoU, food only  PixAcc, food only  EWAE k=5   best_mask_only EWAE gain vs best mask-only
+                          released · T 33.9306 34.3582           34.5026            36.4628   24.7026            fwIoU            +9.2 [8.3, 10.1]
+                              ours · T 35.5169 35.9364           35.8329            36.9481   26.0990            fwIoU            +9.4 [8.5, 10.4]
+                        MyFoodRepo · A 28.8182 37.0010           30.4357            35.8492   13.7011            fwIoU          +15.1 [14.3, 15.9]
+                       Nutrition5k · W 44.2652 44.2707           44.4461            44.8281   41.2937            fwIoU             +3.0 [1.5, 4.4]
+               NutritionVerse-Real · W 44.9410 45.0199           44.9772            46.9675   44.0393            fwIoU            +0.9 [-0.5, 2.3]
+  FoodSeg103 models on Nutrition5k · W 41.8079 41.3607           40.0325            41.2740   36.1242 fwIoU, food only             +3.9 [2.3, 5.5]
+
+G_magnitude
+--------------------------------------------------------------------------------------------------------------
+                                   set               subset  comparisons   fwIoU  unweighted area error  EWAE k=5    gain vs fwIoU mean kcal of misordered pairs (EWAE / fwIoU)
+                       Nutrition5k · W                  all        27150 44.2652                44.0491   41.2937  +3.0 [1.5, 4.4]                                  13.0 / 13.4
+                       Nutrition5k · W     weighted by |dW|        27150 31.0053                30.9953   27.9990  +3.0 [0.9, 5.4]                                          NaN
+                       Nutrition5k · W                  10%         7511 33.2712                32.4191   28.8510  +4.4 [2.4, 6.6]                                          NaN
+                       Nutrition5k · W              25 kcal         5755 30.7211                30.6169   28.6186 +2.1 [-0.3, 4.6]                                          NaN
+                       Nutrition5k · W similar (|dmIoU|<=5)         9492 48.3565                47.5603   45.1892  +3.2 [0.8, 5.7]                                          NaN
+               NutritionVerse-Real · W                  all        22623 44.9410                44.0578   44.0393 +0.9 [-0.5, 2.3]                                142.5 / 136.5
+               NutritionVerse-Real · W     weighted by |dW|        22623 35.5045                34.9267   36.3096 -0.8 [-3.8, 2.1]                                          NaN
+               NutritionVerse-Real · W                  10%         8526 39.1039                38.2008   39.2798 -0.2 [-2.2, 1.7]                                          NaN
+               NutritionVerse-Real · W              25 kcal        12320 41.3231                40.3848   40.9984 +0.3 [-1.4, 2.0]                                          NaN
+               NutritionVerse-Real · W similar (|dmIoU|<=5)         5536 51.0296                48.1930   46.8027  +4.2 [1.4, 7.1]                                          NaN
+  FoodSeg103 models on Nutrition5k · W                  all        27148 41.8079                41.0800   36.1242  +5.7 [4.2, 7.3]                                  41.9 / 43.9
+  FoodSeg103 models on Nutrition5k · W     weighted by |dW|        27148 42.3266                33.4099   34.9053 +7.4 [4.7, 10.3]                                          NaN
+  FoodSeg103 models on Nutrition5k · W                  10%        16132 40.2554                37.3791   32.9345  +7.3 [5.3, 9.3]                                          NaN
+  FoodSeg103 models on Nutrition5k · W              25 kcal        11648 39.4402                36.0234   31.4646 +8.0 [5.7, 10.3]                                          NaN
+  FoodSeg103 models on Nutrition5k · W similar (|dmIoU|<=5)        12754 44.9820                43.5113   36.7414 +8.2 [6.4, 10.2]                                          NaN
+
+H_selection_diff
+--------------------------------------------------------------------------------------------------------------
+    family  best_excluded                       comparison  mean_excess_difference      lo      hi
+  released          False             EWAE k=5 minus fwIoU                  1.5770  0.0000 13.5656
+  released          False EWAE k=5 minus mIoU, leaderboard                 -0.0223 -7.6544 12.4807
+  released           True             EWAE k=5 minus fwIoU                  3.4162  0.0000  9.2298
+  released           True EWAE k=5 minus mIoU, leaderboard                  3.4237  0.0000  9.2568
+      ours          False             EWAE k=5 minus fwIoU                  0.0000  0.0000  0.0000
+      ours          False EWAE k=5 minus mIoU, leaderboard                  0.0000  0.0000  0.0000
+      ours           True             EWAE k=5 minus fwIoU                 -0.2800 -4.1581  3.7351
+      ours           True EWAE k=5 minus mIoU, leaderboard                  0.0030 -3.9941  4.4673
+
+J_posthoc_holm
+--------------------------------------------------------------------------------------------------------------
+                             comparison statistic  estimate    lo   hi      p   holm  survives_0.05
+             N5k W composition unbanded       inv       3.1   1.6  4.5 0.0000 0.0006           True
+             N5k W composition unbanded       cov      -0.5  -2.9  1.9 0.6830 1.0000          False
+              N5k W calibrated unbanded       inv       4.0   2.2  5.6 0.0000 0.0001           True
+              N5k W calibrated unbanded       cov       1.1  -1.2  3.2 0.3271 1.0000          False
+                         N5k W SR28 k=5       inv       2.3   0.9  3.8 0.0019 0.0300           True
+                         N5k W SR28 k=5       cov      -0.2  -2.3  1.8 0.8484 1.0000          False
+              NV W composition unbanded       inv       1.7   0.3  3.0 0.0136 0.1901          False
+              NV W composition unbanded       cov       0.7  -2.1  4.0 0.6528 1.0000          False
+               NV W calibrated unbanded       inv       3.1   1.5  4.7 0.0001 0.0028           True
+               NV W calibrated unbanded       cov       5.7   2.9  9.0 0.0002 0.0042           True
+                          NV W SR28 k=5       inv       0.6  -0.9  2.0 0.4173 1.0000          False
+                          NV W SR28 k=5       cov      -1.1  -3.7  1.3 0.3885 1.0000          False
+                  N5k S composition k=5       inv      14.9  13.7 16.1 0.0000 0.0000           True
+                  N5k S composition k=5       cov       7.7   4.7 11.1 0.0000 0.0001           True
+                         N5k S SR28 k=5       inv      16.0  14.7 17.2 0.0000 0.0000           True
+                         N5k S SR28 k=5       cov       9.1   6.6 12.3 0.0000 0.0000           True
+                   NV S composition k=5       inv       3.9   2.5  5.4 0.0000 0.0000           True
+                   NV S composition k=5       cov      -0.3  -2.8  2.4 0.8211 1.0000          False
+                          NV S SR28 k=5       inv       1.1  -0.6  2.7 0.1913 1.0000          False
+                          NV S SR28 k=5       cov      -9.1 -16.5 -3.6 0.0057 0.0853          False
+                         N5k dish total       inv       0.1  -1.4  1.5 0.8925 1.0000          False
+                         N5k dish total       cov      -2.4  -4.9  0.1 0.0599 0.7093          False
+        N5k dish total, >5% unannotated       inv      -2.8  -5.1 -0.5 0.0170 0.2214          False
+        N5k dish total, >5% unannotated       cov      -6.1  -9.3 -2.8 0.0002 0.0042           True
+           FoodSeg103 models W unbanded       inv       6.0   4.4  7.5 0.0000 0.0000           True
+           FoodSeg103 models W unbanded       cov       5.9   3.2  8.6 0.0000 0.0004           True
+           FoodSeg103 models dish total       inv       5.5   4.0  7.2 0.0000 0.0000           True
+           FoodSeg103 models dish total       cov       0.7  -1.6  2.9 0.5420 1.0000          False
+  FoodSeg103 models W common categories       inv       8.6   7.2 10.1 0.0000 0.0000           True
+  FoodSeg103 models W common categories       cov       2.6  -0.0  5.4 0.0591 0.7093          False

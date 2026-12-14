@@ -1,0 +1,90 @@
+====================================================================================================
+REPORT — 24_myfoodrepo_analysis_CPU
+====================================================================================================
+generated : 2026-12-09T19:13:37
+purpose   : per-image agreement with the energy target on MyFoodRepo (second benchmark), criteria fixed in advance
+
+0. STATUS
+----------------------------------------------------------------------------------------------------
+  density  OK · 498 classes · sha256 bcfec6becf0d5aed… · range 0–884 · drinks 46
+  cache    OK · mfr8_crop.npz · 3000 images × 8 models · splits {'train': 2000, 'val': 1000}
+  gate     PASS
+  main     OK · 3000 images · 8 models · oracle@10 46.60 · 3s
+  extra    OK
+
+1. DENSITY BANDS
+----------------------------------------------------------------------------------------------------
+   k            sizes             representatives
+   2          254/244                  60.0 300.0
+   3      166/166/166            39.5 160.0 380.0
+   5 101/102/97/99/99 25.0 80.5 160.0 270.0 450.0
+
+2. MODELS (dataset-level mIoU, evaluation crop)
+----------------------------------------------------------------------------------------------------
+                model  mIoU_dataset  complete
+         fcn_resnet50         11.02      True
+   deeplabv3_resnet50          7.18      True
+         segformer_b0          5.92      True
+        fcn_resnet101         11.88      True
+  deeplabv3_resnet101          7.58      True
+  deeplabv3_mobilenet          6.83      True
+     lraspp_mobilenet          4.35      True
+         segformer_b2         17.25      True
+
+3. MAIN — per-image inversion (lower is better) with 95% bootstrap interval, coverage at review budgets
+----------------------------------------------------------------------------------------------------
+  set    measure  inversion  inv_lo  inv_hi  comparisons  cov@1   cov@5  cov@10  cov@20
+  all       mIoU     0.3866  0.3795  0.3942        78048 3.8885 13.5685 23.2870 41.8550
+  all    mIoU_gt     0.2986  0.2909  0.3059        78048 3.8746 13.0537 23.4464 42.0469
+  all      mDice     0.3887  0.3817  0.3965        78048 3.4950 12.6009 22.2497 40.0352
+  all    NWAE_k2     0.2161  0.2092  0.2239        78040 7.3309 25.6296 40.9048 59.8217
+  all     PixAcc     0.3700  0.3614  0.3790        75471 2.6798 13.6729 25.0320 43.7309
+  all AbsAreaErr     0.4061  0.3946  0.4181        78042 1.9481  9.7203 19.6951 36.8482
+  all RelAreaErr     0.4061  0.3946  0.4181        78042 2.3638  6.0529  9.4977 19.9450
+  all      fwIoU     0.2882  0.2803  0.2958        78048 4.3146 16.1773 28.4446 47.4290
+  all NWAEabs_k5     0.4168  0.4044  0.4288        78047 2.9896 12.7180 24.9177 47.6304
+  all    NWAE_k3     0.1756  0.1685  0.1829        78042 7.8035 25.5655 40.9412 62.2209
+  all    NWAE_k5     0.1370  0.1309  0.1435        78045 8.7718 27.9877 44.1287 65.5682
+  oracle coverage@10: 46.60
+
+4. COVERAGE@10 DIFFERENCE FROM mIoU (paired bootstrap 95%)
+----------------------------------------------------------------------------------------------------
+  set measure  cov10_minus_mIoU     lo     hi
+  all   fwIoU             5.158  3.597  6.664
+  all NWAE_k3            17.654 16.029 19.463
+  all NWAE_k5            20.842 19.342 22.511
+
+5. REPORTED, NOT PASS/FAIL
+----------------------------------------------------------------------------------------------------
+  cancellation_ratio_mean      0.5565
+  cancellation_ratio_median    0.5603
+          set    measure  inversion  inv_lo  inv_hi  cov@10
+    no drinks       mIoU     0.4006  0.3931  0.4084 23.5704
+    no drinks    NWAE_k2     0.2003  0.1927  0.2079 41.8450
+    no drinks AbsAreaErr     0.4225  0.4088  0.4341 19.7689
+    no drinks      fwIoU     0.2910  0.2821  0.2977 28.8251
+    no drinks NWAEabs_k5     0.4335  0.4182  0.4467 25.4165
+    no drinks    NWAE_k3     0.1539  0.1451  0.1613 41.9251
+    no drinks    NWAE_k5     0.1185  0.1127  0.1250 45.2074
+  split=train       mIoU     0.3820  0.3744  0.3904 23.6190
+  split=train    NWAE_k2     0.2046  0.1956  0.2148 41.3560
+  split=train AbsAreaErr     0.3982  0.3861  0.4116 19.6634
+  split=train      fwIoU     0.2843  0.2753  0.2943 28.4187
+  split=train NWAEabs_k5     0.4078  0.3929  0.4247 25.3473
+  split=train    NWAE_k3     0.1656  0.1574  0.1737 41.4337
+  split=train    NWAE_k5     0.1306  0.1222  0.1401 44.7694
+    split=val       mIoU     0.3957  0.3829  0.4072 22.4977
+    split=val    NWAE_k2     0.2390  0.2241  0.2535 39.8005
+    split=val AbsAreaErr     0.4218  0.4060  0.4396 19.7421
+    split=val      fwIoU     0.2959  0.2838  0.3070 28.2306
+    split=val NWAEabs_k5     0.4348  0.4159  0.4554 24.1511
+    split=val    NWAE_k3     0.1954  0.1826  0.2085 39.8910
+    split=val    NWAE_k5     0.1497  0.1390  0.1603 42.9401
+
+6. VERDICT (criteria fixed before the results)
+----------------------------------------------------------------------------------------------------
+  [REPLICATES] inversion NWAE k=5 0.1370 [0.1309, 0.1435] vs mIoU 0.3866 [0.3795, 0.3942] · coverage@10 44.13 vs 23.29, difference +20.84 [+19.34, +22.51]
+  [CONTEXT] fwIoU inversion 0.2882 cov@10 28.44 · k=3 0.1756 · k=2 0.2161 · unsigned k=5 0.4168
+
+7. NOTES
+----------------------------------------------------------------------------------------------------

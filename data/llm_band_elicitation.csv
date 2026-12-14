@@ -1,0 +1,104 @@
+class_id,class_name,kcal_per_100g_guess,band5
+1,candy,390,5
+2,egg tart,300,4
+3,french fries,310,4
+4,chocolate,540,5
+5,biscuit,480,5
+6,popcorn,450,5
+7,pudding,130,3
+8,ice cream,210,4
+9,cheese butter,500,5
+10,cake,350,4
+11,wine,85,2
+12,milkshake,110,3
+13,coffee,5,1
+14,juice,45,2
+15,milk,60,2
+16,tea,2,1
+17,almond,580,5
+18,red beans,130,3
+19,cashew,560,5
+20,dried cranberries,310,4
+21,soy,170,3
+22,walnut,650,5
+23,peanut,570,5
+24,egg,150,3
+25,apple,52,2
+26,date,280,4
+27,apricot,48,2
+28,avocado,160,3
+29,banana,90,2
+30,strawberry,32,1
+31,cherry,60,2
+32,blueberry,57,2
+33,raspberry,52,2
+34,mango,60,2
+35,olives,140,3
+36,peach,40,2
+37,lemon,29,1
+38,pear,57,2
+39,fig,74,2
+40,pineapple,50,2
+41,grape,69,2
+42,kiwi,61,2
+43,melon,34,1
+44,orange,47,2
+45,watermelon,30,1
+46,steak,250,4
+47,pork,260,4
+48,chicken duck,220,4
+49,sausage,300,4
+50,fried meat,300,4
+51,lamb,280,4
+52,sauce,100,2
+53,crab,95,2
+54,fish,150,3
+55,shellfish,90,2
+56,shrimp,100,2
+57,soup,40,2
+58,bread,265,4
+59,corn,96,2
+60,hamburg,260,4
+61,pizza,270,4
+62,hanamaki baozi,230,4
+63,wonton dumplings,200,3
+64,pasta,160,3
+65,noodles,140,3
+66,rice,130,3
+67,pie,260,4
+68,tofu,80,2
+69,eggplant,35,1
+70,potato,90,2
+71,garlic,150,3
+72,cauliflower,25,1
+73,tomato,18,1
+74,kelp,43,2
+75,seaweed,40,2
+76,spring onion,32,1
+77,rape,25,1
+78,ginger,80,2
+79,okra,33,1
+80,lettuce,15,1
+81,pumpkin,26,1
+82,cucumber,15,1
+83,white radish,18,1
+84,carrot,41,2
+85,asparagus,20,1
+86,bamboo shoots,27,1
+87,broccoli,35,1
+88,celery stick,16,1
+89,cilantro mint,30,1
+90,snow peas,42,2
+91,cabbage,25,1
+92,bean sprouts,31,1
+93,onion,40,2
+94,pepper,30,1
+95,green beans,35,1
+96,French beans,35,1
+97,king oyster mushroom,35,1
+98,shiitake,40,2
+99,enoki mushroom,37,1
+100,oyster mushroom,33,1
+101,white button mushroom,22,1
+102,salad,60,2
+103,other ingredients,150,3

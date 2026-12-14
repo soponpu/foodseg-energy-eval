@@ -1,0 +1,219 @@
+==============================================================================================================
+REPORT — 45_foodseg103_results_from_cache_CPU
+==============================================================================================================
+generated : 2026-12-10T14:40:30
+table     : energy_density_table_sr28_cooked.csv
+  A     OK
+  B     OK
+  C     OK
+  D     OK
+  E     OK
+  FGHI  OK
+  J     OK
+
+KEY
+--------------------------------------------------------------------------------------------------------------
+  released: k5 below fwIoU in pairs                              55/55
+  released: k5 below mIoU in pairs                               55/55
+  released: worst pair k5 / best pair mIoU                       0.3007 / 0.3546
+  released: k=5 band sizes                                       21/20/21/20/21
+  released: full resolution mIoU                                 0.4052
+  released: full resolution fwIoU                                0.3411
+  released: full resolution EWAE k=5                             0.2497
+  ours: k5 below fwIoU in pairs                                  28/28
+  ours: k5 below mIoU in pairs                                   28/28
+  ours: worst pair k5 / best pair mIoU                           0.2941 / 0.3578
+  ours: k=5 band sizes                                           21/20/21/20/21
+  released: k5 coverage above mIoU per model                     11/11
+  released: worst tenth share of energy error                    47.0
+  released: oracle coverage / k5 share of oracle                 47.0 / 66%
+  ours: k5 coverage above mIoU per model                         8/8
+  ours: worst tenth share of energy error                        44.8
+  ours: oracle coverage / k5 share of oracle                     44.8 / 67%
+  13 models, both PixAcc > 0.9: k5 / fwIoU                       0.145 / 0.316
+  released: cancellation ratio mean (per model range)            0.302 (0.208-0.341)
+  released: pairs with mIoU > 0.9 and |dmIoU| < 0.005            n 956 · energy-error ratio median 1.83 · 75th 3.85 · 90th 8.64 · share > 2: 46%
+  ours: cancellation ratio mean (per model range)                0.279 (0.221-0.323)
+  ours: pairs with mIoU > 0.9 and |dmIoU| < 0.005                n 117 · energy-error ratio median 1.72 · 75th 3.06 · 90th 7.89 · share > 2: 38%
+  density: max/min, solids max/min, log-SD                       654 (walnut/coffee) · 54 (walnut/rape) · 1.21
+  Spearman with the original table                               0.9855
+
+A_inversion_coverage
+--------------------------------------------------------------------------------------------------------------
+        family                        measure  inversion      lo      hi  comparisons  coverage  coverage_relative
+  0   released                           mIoU     0.4030  0.3966  0.4098     117425.0   21.4184            20.1379
+  1   released                          mDice     0.4033  0.3967  0.4100     117425.0   21.3935            20.2183
+  2   released                mIoU GT classes     0.3532  0.3466  0.3602     117425.0   20.9984            17.7298
+  3   released                         PixAcc     0.3434  0.3364  0.3506     117416.0   27.4210            26.2135
+  4   released                     AbsAreaErr     0.3415  0.3339  0.3490     117409.0   26.3642            25.2039
+  5   released                          fwIoU     0.3391  0.3322  0.3461     117425.0   27.6439            26.2318
+  6   released                Boundary IoU 2%     0.4081  0.4016  0.4150     117425.0   20.8811            18.8038
+  7   released                boundary F1 3px     0.4110  0.4049  0.4178     117425.0   20.7395            18.6565
+  8   released                       wIoU 1px     0.4149  0.4085  0.4217     117425.0   20.5494            19.9334
+  9   released                  net food area     0.4300  0.4227  0.4370     117362.0   19.4329            19.0406
+  10  released                   EWAE_abs k=5     0.3310  0.3225  0.3390     117425.0   27.4422            19.9466
+  11  released                       EWAE k=2     0.3462  0.3379  0.3546     117415.0   26.6383            36.9311
+  12  released                       EWAE k=3     0.2617  0.2542  0.2705     117424.0   34.6829            38.3959
+  13  released                       EWAE k=5     0.2487  0.2406  0.2566     117425.0   30.9582            29.3831
+  14  released                      EWAE k=10     0.1461  0.1394  0.1523     117425.0   44.4951            39.5895
+  15  released                EWAE ranks of d     0.1998  0.1939  0.2061     117425.0   37.6783            42.2805
+  16  released                  EWAE unbanded     0.0000  0.0000  0.0000     117425.0   47.0467            42.3131
+  17  released                   plate energy        NaN     NaN     NaN          NaN   24.8253             7.9802
+  18  released              (1-fwIoU) x plate        NaN     NaN     NaN          NaN   28.9977            11.0305
+  19  released                         oracle        NaN     NaN     NaN          NaN   47.0467            53.5654
+  20  released     fwIoU, fresh-value targets     0.3335  0.3247  0.3404          NaN       NaN                NaN
+  21  released  EWAE k=5, fresh-value targets     0.2384  0.2033  0.2714          NaN       NaN                NaN
+  22      ours                           mIoU     0.4270  0.4197  0.4342      59780.0   21.3238            19.5161
+  23      ours                          mDice     0.4288  0.4215  0.4359      59780.0   21.3101            19.8235
+  24      ours                mIoU GT classes     0.3702  0.3627  0.3775      59780.0   20.7015            18.0442
+  25      ours                         PixAcc     0.3594  0.3517  0.3666      59775.0   25.3513            22.6419
+  26      ours                     AbsAreaErr     0.3587  0.3502  0.3661      59774.0   24.5422            21.7702
+  27      ours                          fwIoU     0.3550  0.3472  0.3622      59780.0   26.2256            23.0627
+  28      ours                Boundary IoU 2%     0.4252  0.4179  0.4324      59780.0   21.0564            18.9693
+  29      ours                boundary F1 3px     0.4242  0.4172  0.4316      59780.0   20.7377            18.7908
+  30      ours                       wIoU 1px     0.4352  0.4282  0.4419      59780.0   20.2120            18.8818
+  31      ours                  net food area     0.4352  0.4280  0.4424      59768.0   18.5129            16.7744
+  32      ours                   EWAE_abs k=5     0.3536  0.3447  0.3619      59780.0   26.2351            15.7441
+  33      ours                       EWAE k=2     0.3534  0.3445  0.3617      59779.0   26.2011            32.6930
+  34      ours                       EWAE k=3     0.2672  0.2588  0.2762      59780.0   32.8297            34.3844
+  35      ours                       EWAE k=5     0.2623  0.2537  0.2703      59780.0   29.8847            25.4779
+  36      ours                      EWAE k=10     0.1535  0.1463  0.1599      59780.0   42.5256            34.6939
+  37      ours                EWAE ranks of d     0.2146  0.2080  0.2218      59780.0   36.1142            37.0868
+  38      ours                  EWAE unbanded     0.0000  0.0000  0.0000      59780.0   44.7588            37.0695
+  39      ours                   plate energy        NaN     NaN     NaN          NaN   25.1048             8.3404
+  40      ours              (1-fwIoU) x plate        NaN     NaN     NaN          NaN   28.1961            10.7092
+  41      ours                         oracle        NaN     NaN     NaN          NaN   44.7588            49.1234
+  42      ours     fwIoU, fresh-value targets     0.3500  0.3403  0.3561          NaN       NaN                NaN
+  43      ours  EWAE k=5, fresh-value targets     0.2506  0.2146  0.2879          NaN       NaN                NaN
+
+A_paired
+--------------------------------------------------------------------------------------------------------------
+        family               what              a         b     diff       lo       hi  p_boot
+  0   released          inversion       EWAE k=5     fwIoU   9.0424   8.1274   9.9085  0.0000
+  1   released          inversion       EWAE k=5      mIoU  15.4294  14.4805  16.3203  0.0000
+  2   released          inversion       EWAE k=5  EWAE k=3   1.3049   0.4972   2.1828  0.0020
+  3   released           coverage       EWAE k=5     fwIoU   3.3142   1.5780   4.9383  0.0000
+  4   released           coverage       EWAE k=5      mIoU   9.5397   7.5954  11.8415  0.0000
+  5   released           coverage       EWAE k=5     plate   6.1329   3.8993   9.4220  0.0000
+  6   released  coverage_relative       EWAE k=5     fwIoU   3.1513   0.3506   6.0435  0.0333
+  7   released  coverage_relative       EWAE k=5      mIoU   9.2452  -1.2779  24.9843  0.1600
+  8   released          inversion  EWAE unbanded     fwIoU  33.9110  33.2212  34.6111  0.0000
+  9   released           coverage       EWAE k=3     fwIoU   7.0390   5.1677   8.8558  0.0000
+  10      ours          inversion       EWAE k=5     fwIoU   9.2673   8.2820  10.2225  0.0000
+  11      ours          inversion       EWAE k=5      mIoU  16.4754  15.4581  17.5027  0.0000
+  12      ours          inversion       EWAE k=5  EWAE k=3   0.4868  -0.4383   1.4136  0.3460
+  13      ours           coverage       EWAE k=5     fwIoU   3.6591   2.1256   5.3465  0.0000
+  14      ours           coverage       EWAE k=5      mIoU   8.5609   6.5509  10.6981  0.0000
+  15      ours           coverage       EWAE k=5     plate   4.7800   2.7387   7.5074  0.0000
+  16      ours  coverage_relative       EWAE k=5     fwIoU   2.4152   0.4859   4.5432  0.0000
+  17      ours  coverage_relative       EWAE k=5      mIoU   5.9618  -2.3955  20.6889  0.4667
+  18      ours          inversion  EWAE unbanded     fwIoU  35.4968  34.7239  36.2248  0.0000
+  19      ours           coverage       EWAE k=3     fwIoU   6.6042   4.5623   8.8719  0.0000
+
+B_robustness
+--------------------------------------------------------------------------------------------------------------
+        family                                       check                        measure      value
+  0   released               weighted by energy difference                           mIoU   0.332445
+  1   released           top quarter of energy differences                           mIoU   0.337058
+  2   released            difference >= 5% of plate energy                           mIoU    0.36117
+  3   released               weighted by energy difference                          fwIoU   0.235998
+  4   released           top quarter of energy differences                          fwIoU   0.228225
+  5   released            difference >= 5% of plate energy                          fwIoU   0.270578
+  6   released               weighted by energy difference                       EWAE k=5   0.166948
+  7   released           top quarter of energy differences                       EWAE k=5   0.165855
+  8   released            difference >= 5% of plate energy                       EWAE k=5   0.185671
+  9   released      pairs within 2 leaderboard points (12)                           mIoU    0.39918
+  10  released      pairs within 2 leaderboard points (12)                          fwIoU   0.337666
+  11  released      pairs within 2 leaderboard points (12)                       EWAE k=5   0.234621
+  12  released                             leave out CCNet  fwIoU minus EWAE k=5 (points)   8.922717
+  13  released                               leave out FPN  fwIoU minus EWAE k=5 (points)  10.094978
+  14  released                          leave out SETR-MLA  fwIoU minus EWAE k=5 (points)   9.125125
+  15  released                        leave out SETR-Naive  fwIoU minus EWAE k=5 (points)    8.76789
+  16  released                              leave out Swin  fwIoU minus EWAE k=5 (points)   8.649493
+  17  released  two-way bootstrap gap fwIoU - k5, 2.5/97.5                         points  7.6, 10.5
+  18      ours               weighted by energy difference                           mIoU    0.38699
+  19      ours           top quarter of energy differences                           mIoU    0.38441
+  20      ours            difference >= 5% of plate energy                           mIoU   0.394998
+  21      ours               weighted by energy difference                          fwIoU   0.268676
+  22      ours           top quarter of energy differences                          fwIoU   0.264905
+  23      ours            difference >= 5% of plate energy                          fwIoU   0.299893
+  24      ours               weighted by energy difference                       EWAE k=5   0.174204
+  25      ours           top quarter of energy differences                       EWAE k=5   0.166745
+  26      ours            difference >= 5% of plate energy                       EWAE k=5   0.192849
+  27      ours  two-way bootstrap gap fwIoU - k5, 2.5/97.5                         points  7.6, 11.4
+
+C_triage
+--------------------------------------------------------------------------------------------------------------
+       family   measure  precision_at_1pct  spearman    cov1     cov5    cov10    cov20
+  0  released      mIoU            14.2857    0.4634  3.9586  13.2785  21.4184  36.7497
+  1  released     fwIoU            19.9134    0.5830  4.9063  16.6393  27.6439  45.1965
+  2  released  EWAE k=3            41.5584    0.6361  7.8536  23.1605  34.6829  50.7085
+  3  released  EWAE k=5            48.9177    0.6193  7.9369  19.8290  30.9582  48.6861
+  4      ours      mIoU            18.4524    0.4319  4.4941  13.4825  21.3238  35.8016
+  5      ours     fwIoU            23.2143    0.5458  5.1005  15.6522  26.2256  43.0859
+  6      ours  EWAE k=3            36.3095    0.6472  6.7799  21.2878  32.8297  49.3897
+  7      ours  EWAE k=5            50.5952    0.6024  7.6695  19.2321  29.8847  47.2506
+
+D_selection
+--------------------------------------------------------------------------------------------------------------
+        family  best_excluded            measure  excess  correct
+  0   released          False  mIoU, leaderboard  1.5960    67.95
+  1   released          False              fwIoU  0.0298    96.65
+  2   released          False          EWAE, k=3  0.2978    93.35
+  3   released          False          EWAE, k=5  1.5029    82.85
+  4   released           True  mIoU, leaderboard  0.2515    81.55
+  5   released           True              fwIoU  0.2580    81.55
+  6   released           True          EWAE, k=3  0.8591    73.75
+  7   released           True          EWAE, k=5  3.7170    23.45
+  8       ours          False  mIoU, leaderboard  0.0000   100.00
+  9       ours          False              fwIoU  0.0000   100.00
+  10      ours          False          EWAE, k=3  0.0000   100.00
+  11      ours          False          EWAE, k=5  0.0000   100.00
+  12      ours           True  mIoU, leaderboard  1.8478    27.95
+  13      ours           True              fwIoU  2.1050    18.60
+  14      ours           True          EWAE, k=3  1.3010    47.10
+  15      ours           True          EWAE, k=5  1.9041    32.10
+
+D_dataset_level
+--------------------------------------------------------------------------------------------------------------
+       family  subsets  subset hit EWAE k=5  subset hit mIoU leaderboard  pair misorders mIoU leaderboard  pair misorders fwIoU pooled  pair misorders EWAE k=5  pair misorders EWAE k=3  pairs
+  0  released     2036              74.8527                      85.7564                                5                            3                        4                        4     55
+  1      ours      247             100.0000                     100.0000                                0                            2                        0                        0     28
+
+E_current
+--------------------------------------------------------------------------------------------------------------
+                                                                 0                1
+  family                                 two current architectures  53-mIoU network
+  comparisons                                                49105            27755
+  inv mIoU                                                0.391997         0.348766
+  inv fwIoU                                               0.333836         0.308305
+  inv EWAE k=5                                            0.230954         0.215673
+  gap                                                    10.288158         9.263196
+  gap_lo                                                  9.308573         8.153216
+  gap_hi                                                 11.282049        10.423617
+  cov k5 mask2former_swin_b                              33.455804              NaN
+  cov fwIoU mask2former_swin_b                           31.181214              NaN
+  cov k5 segformer_b5                                    30.826939              NaN
+  cov fwIoU segformer_b5                                 29.035054              NaN
+  cov k5 mask2former_swin_l_hr                                 NaN        34.162191
+  cov fwIoU mask2former_swin_l_hr                              NaN        31.837531
+  cov diff lo/hi                                               NaN       -1.3 / 5.3
+  accurate pairs (fwIoU>0.9) k5 / fwIoU                        NaN    0.110 / 0.282
+
+G_original_table_target
+--------------------------------------------------------------------------------------------------------------
+       family          target        measure  inversion
+  0  released  original table           mIoU     0.4037
+  1  released  original table          fwIoU     0.3318
+  2  released  original table       EWAE k=5     0.2624
+  3  released  original table  EWAE unbanded     0.1477
+  4      ours  original table           mIoU     0.4233
+  5      ours  original table          fwIoU     0.3474
+  6      ours  original table       EWAE k=5     0.2762
+  7      ours  original table  EWAE unbanded     0.1514
+
+J_coverage_against_hybrid
+--------------------------------------------------------------------------------------------------------------
+       family         a                  b  coverage_diff      lo      hi
+  0  released  EWAE k=5  (1-fwIoU) x plate         1.9605 -0.1218  4.4966
+  1      ours  EWAE k=5  (1-fwIoU) x plate         1.6886 -0.2993  3.8206

@@ -1,0 +1,104 @@
+class_id,class_name,kcal_per_100g,band_k2,band_k3,band_k5,nutrition5k_match
+1,candy,390,2,3,5,none
+2,egg tart,250,2,3,5,none
+3,french fries,312,2,3,5,none
+4,chocolate,546,2,3,5,none
+5,biscuit,460,2,3,5,none
+6,popcorn,387,2,3,5,none
+7,pudding,130,2,3,4,none
+8,ice cream,207,2,3,4,approximate
+9,cheese butter,500,2,3,5,approximate
+10,cake,350,2,3,5,none
+11,wine,83,2,2,3,exact
+12,milkshake,112,2,2,4,none
+13,coffee,2,1,1,1,none
+14,juice,45,1,2,2,none
+15,milk,61,1,2,3,exact
+16,tea,1,1,1,1,none
+17,almond,579,2,3,5,approximate
+18,red beans,127,2,2,4,none
+19,cashew,553,2,3,5,none
+20,dried cranberries,308,2,3,5,approximate
+21,soy,173,2,3,4,none
+22,walnut,654,2,3,5,approximate
+23,peanut,567,2,3,5,none
+24,egg,143,2,3,4,approximate
+25,apple,52,1,2,3,exact
+26,date,282,2,3,5,none
+27,apricot,48,1,2,2,none
+28,avocado,160,2,3,4,exact
+29,banana,89,2,2,3,exact
+30,strawberry,32,1,1,2,none
+31,cherry,63,1,2,3,none
+32,blueberry,57,1,2,3,none
+33,raspberry,52,1,2,3,none
+34,mango,60,1,2,3,none
+35,olives,115,2,2,4,exact
+36,peach,39,1,1,2,none
+37,lemon,29,1,1,1,exact
+38,pear,57,1,2,3,approximate
+39,fig,74,2,2,3,approximate
+40,pineapple,50,1,2,3,exact
+41,grape,69,2,2,3,none
+42,kiwi,61,1,2,3,exact
+43,melon,34,1,1,2,approximate
+44,orange,47,1,2,2,exact
+45,watermelon,30,1,1,1,exact
+46,steak,271,2,3,5,exact
+47,pork,242,2,3,4,exact
+48,chicken duck,200,2,3,4,approximate
+49,sausage,301,2,3,5,exact
+50,fried meat,290,2,3,5,none
+51,lamb,294,2,3,5,none
+52,sauce,100,2,2,4,none
+53,crab,87,2,2,3,none
+54,fish,140,2,3,4,exact
+55,shellfish,85,2,2,3,none
+56,shrimp,99,2,2,3,exact
+57,soup,50,1,2,3,none
+58,bread,265,2,3,5,exact
+59,corn,86,2,2,3,exact
+60,hamburg,250,2,3,5,approximate
+61,pizza,266,2,3,5,exact
+62,hanamaki baozi,230,2,3,4,none
+63,wonton dumplings,220,2,3,4,none
+64,pasta,131,2,3,4,exact
+65,noodles,138,2,3,4,exact
+66,rice,130,2,3,4,approximate
+67,pie,260,2,3,5,none
+68,tofu,76,2,2,3,exact
+69,eggplant,25,1,1,1,exact
+70,potato,87,2,2,3,approximate
+71,garlic,149,2,3,4,exact
+72,cauliflower,25,1,1,1,exact
+73,tomato,18,1,1,1,approximate
+74,kelp,43,1,2,2,none
+75,seaweed,45,1,2,2,none
+76,spring onion,32,1,1,2,none
+77,rape,22,1,1,1,none
+78,ginger,80,2,2,3,exact
+79,okra,33,1,1,2,none
+80,lettuce,15,1,1,1,exact
+81,pumpkin,26,1,1,1,approximate
+82,cucumber,15,1,1,1,approximate
+83,white radish,16,1,1,1,none
+84,carrot,41,1,2,2,exact
+85,asparagus,20,1,1,1,exact
+86,bamboo shoots,27,1,1,1,none
+87,broccoli,34,1,1,2,exact
+88,celery stick,16,1,1,1,approximate
+89,cilantro mint,23,1,1,1,approximate
+90,snow peas,42,1,2,2,exact
+91,cabbage,25,1,1,1,exact
+92,bean sprouts,30,1,1,1,none
+93,onion,40,1,1,2,approximate
+94,pepper,20,1,1,1,exact
+95,green beans,31,1,1,2,exact
+96,French beans,31,1,1,2,none
+97,king oyster mushroom,35,1,1,2,none
+98,shiitake,34,1,1,2,none
+99,enoki mushroom,37,1,1,2,none
+100,oyster mushroom,33,1,1,2,none
+101,white button mushroom,22,1,1,1,none
+102,salad,20,1,1,1,approximate
+103,other ingredients,100,2,2,4,none

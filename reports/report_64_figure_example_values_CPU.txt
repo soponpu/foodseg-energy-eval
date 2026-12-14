@@ -1,0 +1,32 @@
+============================================================================================
+REPORT — 64_figure_example_values_CPU
+============================================================================================
+generated : 2026-11-06T01:47:44
+
+selection with energy_density_table.csv
+   Fig. 1 candidates (|dmIoU| <= 0.02, 2-5 ground-truth classes): 7126
+   rank 1: image 454 · deeplabv3_resnet101 vs segformer_b0 · mIoU 0.9473 / 0.9473 · score 13205.5
+   rank 2: image 235 · deeplabv3_mobilenet vs lraspp_mobilenet · mIoU 0.2556 / 0.2556 · score 13053.5
+   rank 3: image 792 · fcn_resnet50 vs segformer_b0 · mIoU 0.1739 / 0.1739 · score 11801.9
+   Fig. S3 (mIoU < 0.6, fewest classes among the 8 best): image 1959 · deeplabv3_mobilenet vs lraspp_mobilenet · 2 classes
+   Fig. 2 (cancellation ratio closest to the mean 0.2877, 13204 candidates): image 1696 · fcn_resnet50 · ratio 0.2878
+selection with energy_density_table_sr28.csv
+   Fig. 1 candidates (|dmIoU| <= 0.02, 2-5 ground-truth classes): 7126
+   rank 1: image 1013 · deeplabv3_resnet50 vs fcn_resnet101 · mIoU 0.5194 / 0.5194 · score 17728.1
+   rank 2: image 633 · deeplabv3_mobilenet vs deeplabv3_resnet50 · mIoU 0.4721 / 0.4721 · score 16805.4
+   rank 3: image 454 · deeplabv3_resnet101 vs segformer_b0 · mIoU 0.9473 / 0.9473 · score 15425.1
+   Fig. S3 (mIoU < 0.6, fewest classes among the 8 best): image 235 · deeplabv3_mobilenet vs lraspp_mobilenet · 3 classes
+   Fig. 2 (cancellation ratio closest to the mean 0.2804, 13209 candidates): image 1315 · fcn_resnet50 · ratio 0.2804
+Fig. 1 · mIoU 0.9473 / 0.9473 · energy error 8,613 / 150,565 (article 0.9473 / 0.9473 · 8,613 / 150,565) · MATCH
+   DeepLabV3-ResNet101: over +103,918 under -95,305 net +8,613
+   SegFormer-B0: over +0 under -150,565 net -150,565
+Fig. 2 · net -15,348,084 · magnitudes 54,737,504 · ratio 0.2804 · other classes +426,335 (article -15,348,084 · 54,737,504 · 0.280 · +426 thousand) · MATCH
+   largest terms: [('biscuit', -24034622), ('chicken duck', -11008172), ('cake', 722177), ('fried meat', 1323994), ('french fries', 1953120), ('fish', 2092342), ('bread', 2124010), ('pie', 11052732)]
+   classes in the masks: 16; other classes with nonzero error: 8
+Fig. S3 · mIoU 0.1188 / 0.1189 · energy error 4,258,518 / 124,308 (article 0.119 / 0.119 · 4,258,518 / 124,308) · MATCH
+   deeplabv3_mobilenet: classes predicted but absent from the ground truth: 6
+   lraspp_mobilenet: classes predicted but absent from the ground truth: 8
+Fig. S2 · 13,588 pixels changed · IoU 0.922 (article 13,588 · 0.922) · MATCH
+Fig. S2 choice: 1619 perturbed regions with BF@3 = 1.0 and IoU < 0.97 (BF@3 = 1.0 in 37.5% of 4653); most mislabeled pixels: test_00483.png · class 24 · shift · 13,588 px · IoU 0.922
+
+STATUS: {"selection": "OK", "fig1": "MATCH", "fig2": "MATCH", "figS3": "MATCH", "figS2": "MATCH", "figS2_choice": "MATCH"}

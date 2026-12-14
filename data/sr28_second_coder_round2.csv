@@ -1,0 +1,104 @@
+class_id,class_name,coder2_sr28_ndb_number,coder2_note,coder2_unsure,coder2_no_match,coder2_description,coder2_kcal
+1,candy,19075,,,,"Candies, CARAMELLO Candy Bar",462
+2,egg tart,18027,,,,"Bread, egg",287
+3,french fries,21238,,,,"McDONALD'S, french fries",323
+4,chocolate,19903,,,,"Chocolate, dark, 60-69% cacao solids",579
+5,biscuit,18009,,,,"Biscuits, plain or buttermilk, frozen, baked",338
+6,popcorn,25026,,,,"Popcorn, microwave, regular (butter) flavor, made with palm oil",535
+7,pudding,19201,,,,"Puddings, vanilla, ready-to-eat",130
+8,ice cream,19270,,,,"Ice creams, chocolate",216
+9,cheese butter,28265,,,,"KEEBLER, Cheese & Peanut Butter Sandwich Crackers",492
+10,cake,18134,,,,"Cake, sponge, prepared from recipe",297
+11,wine,43154,,,,"Alcoholic beverage, wine, cooking",50
+12,milkshake,43078,,,,"Beverage, milkshake mix, dry, not chocolate",329
+13,coffee,14183,,,,"Beverages, coffee, ready to drink, iced, mocha, milk based",60
+14,juice,9206,,,,"Orange juice, raw",45
+15,milk,1109,,,,"Milk, sheep, fluid",108
+16,tea,14545,,,,"Beverages, tea, herb, brewed, chamomile",1
+17,almond,12061,,,,"Nuts, almonds",579
+18,red beans,16333,,,,"Beans, kidney, red, mature seeds, cooked, boiled, with salt",127
+19,cashew,12588,,,,"Nuts, cashew butter, plain, with salt added",609
+20,dried cranberries,9079,,,,"Cranberries, dried, sweetened",308
+21,soy,16166,,,,"Soymilk, chocolate, unfortified",63
+22,walnut,12156,,,,"Nuts, walnuts, glazed",500
+23,peanut,16092,,,,"Peanuts, spanish, oil-roasted, with salt",579
+24,egg,1130,,,,"Egg, whole, cooked, omelet",154
+25,apple,9003,,,,"Apples, raw, with skin",52
+26,date,9421,,,,"Dates, medjool",277
+27,apricot,9034,,,,"Apricots, dried, sulfured, stewed, with added sugar",113
+28,avocado,9038,,,,"Avocados, raw, California",167
+29,banana,9040,,,,"Bananas, raw",89
+30,strawberry,9316,,,,"Strawberries, raw",32
+31,cherry,9070,,,,"Cherries, sweet, raw",63
+32,blueberry,9050,,,,"Blueberries, raw",57
+33,raspberry,9302,,,,"Raspberries, raw",52
+34,mango,9176,,,,"Mangos, raw",60
+35,olives,9193,,,,"Olives, ripe, canned (small-extra large)",115
+36,peach,9236,,,,"Peaches, yellow, raw",39
+37,lemon,9152,,,,"Lemon juice, raw",22
+38,pear,9252,,,,"Pears, raw",57
+39,fig,9095,,,,"Figs, dried, stewed",107
+40,pineapple,9266,,,,"Pineapple, raw, all varieties",50
+41,grape,11974,,,,"Grape leaves, raw",93
+42,kiwi,9148,,,,"Kiwifruit, green, raw",61
+43,melon,9183,,,,"Melons, casaba, raw",28
+44,orange,9216,,,,"Orange peel, raw",97
+45,watermelon,9326,,,,"Watermelon, raw",30
+46,steak,36607,,,,"CRACKER BARREL, steak fries",255
+47,pork,10220,,,,"Pork, fresh, ground, cooked",297
+48,chicken duck,5009,,,,"Chicken, broilers or fryers, meat and skin, cooked, roasted",239
+49,sausage,7978,,,,"Pork sausage, reduced sodium, cooked",271
+50,fried meat,21472,,,,"Fast Foods, Fried Chicken, Wing, meat and skin and breading",310
+51,lamb,17225,,,,"Lamb, ground, cooked, broiled",283
+52,sauce,6150,,,,"Sauce, barbecue",172
+53,crab,15226,,,,"Crustaceans, crab, dungeness, cooked, moist heat",110
+54,fish,15188,,,,"Fish, bass, striped, cooked, dry heat",124
+55,shellfish,15165,,,,"Mollusks, mussel, blue, cooked, moist heat",172
+56,shrimp,21059,,,,"Fast foods, shrimp, breaded and fried",308
+57,soup,27002,,,,"Soup, wonton, Chinese restaurant",32
+58,bread,18064,,,,"Bread, wheat",267
+59,corn,11182,,,,"Corn, yellow, whole kernel, frozen, microwaved",131
+60,hamburg,21228,,,,"McDONALD'S, Hamburger",264
+61,pizza,21505,,,,"Pizza, cheese topping, thin crust, frozen, cooked",263
+62,hanamaki baozi,18134,,,,"Cake, sponge, prepared from recipe",297
+63,wonton dumplings,22952,,,,"SWANSON, Chicken and Dumplings",93
+64,pasta,20125,,,,"Pasta, whole-wheat, cooked",149
+65,noodles,20113,,,,"Noodles, chinese, chow mein",475
+66,rice,20058,,,,"Rice, white, steamed, Chinese restaurant",151
+67,pie,18319,,,,"Pie, fried pies, fruit",316
+68,tofu,16129,,,,"Tofu, fried",270
+69,eggplant,11783,,,,"Eggplant, cooked, boiled, drained, with salt",33
+70,potato,31036,,,,"Potatoes, mashed, ready-to-eat",106
+71,garlic,11215,,,,"Garlic, raw",149
+72,cauliflower,11761,,,,"Cauliflower, cooked, boiled, drained, with salt",23
+73,tomato,11530,,,,"Tomatoes, red, ripe, cooked",18
+74,kelp,11445,,,,"Seaweed, kelp, raw",43
+75,seaweed,11446,,,,"Seaweed, laver, raw",35
+76,spring onion,11291,,,,"Onions, spring or scallions (includes tops and bulb), raw",32
+77,rape,11970,,,,"Cabbage, napa, cooked",12
+78,ginger,11216,,,,"Ginger root, raw",80
+79,okra,11803,,,,"Okra, cooked, boiled, drained, with salt",22
+80,lettuce,11257,,,,"Lettuce, red leaf, raw",16
+81,pumpkin,11845,,,,"Pumpkin, cooked, boiled, drained, with salt",18
+82,cucumber,11206,,,,"Cucumber, peeled, raw",12
+83,white radish,11850,,,,"Radishes, oriental, cooked, boiled, drained, with salt",17
+84,carrot,11124,,,,"Carrots, raw",41
+85,asparagus,11705,,,,"Asparagus, cooked, boiled, drained, with salt",22
+86,bamboo shoots,11712,,,,"Bamboo shoots, cooked, boiled, drained, with salt",11
+87,broccoli,11742,,,,"Broccoli, cooked, boiled, drained, with salt",35
+88,celery stick,11143,,,,"Celery, raw",16
+89,cilantro mint,11165,,,,"Coriander (cilantro) leaves, raw",23
+90,snow peas,11305,,,,"Peas, green, cooked, boiled, drained, without salt",84
+91,cabbage,11755,,,,"Cabbage, chinese (pe-tsai), cooked, boiled, drained, with salt",14
+92,bean sprouts,11713,,,,"Beans, kidney, mature seeds, sprouted, cooked, boiled, drained, with salt",33
+93,onion,11282,,,,"Onions, raw",40
+94,pepper,11977,,,,"Peppers, serrano, raw",32
+95,green beans,11723,,,,"Beans, snap, green, cooked, boiled, drained, with salt",35
+96,French beans,16323,,,,"Beans, french, mature seeds, cooked, boiled, with salt",129
+97,king oyster mushroom,11798,,,,"Mushrooms, shiitake, cooked, with salt",56
+98,shiitake,11798,,,,"Mushrooms, shiitake, cooked, with salt",56
+99,enoki mushroom,11243,,,,"Mushrooms, portabella, grilled",29
+100,oyster mushroom,11987,,,,"Mushrooms, oyster, raw",33
+101,white button mushroom,11261,,,,"Mushrooms, white, cooked, boiled, drained, without salt",28
+102,salad,21083,,,,"Fast foods, taco salad",141
+103,other ingredients,,,,,,

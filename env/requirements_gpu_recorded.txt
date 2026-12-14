@@ -1,0 +1,16 @@
+# pip install -r env/requirements_gpu_recorded.txt --extra-index-url https://download.pytorch.org/whl/cu130
+# To repeat notebooks 30 and 37 exactly, install segmentation-models-pytorch==0.5.0 instead.
+torch==2.11.0
+torchvision
+segmentation-models-pytorch==0.6.0
+transformers==5.21.0
+numpy
+pandas
+scipy
+scikit-learn
+opencv-python-headless
+Pillow
+datasets
+pycocotools
+kaggle
+kagglehub

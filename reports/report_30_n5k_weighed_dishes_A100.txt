@@ -1,0 +1,84 @@
+==============================================================================================================
+REPORT — 30_n5k_weighed_dishes_A100
+==============================================================================================================
+generated : 2026-10-18T23:03:06
+torch     : 2.11.0+cu130
+smp       : 0.5.0
+gpu       : NVIDIA A100-SXM4-80GB
+hand_commit: 0997586b5c177fa8f2c0a61eb7f958ab18605362
+config    : folds=5 epochs=30 batch=8 lr=0.0002 smoke=False
+models    : Unet_resnet18, Unet_resnet50, FPN_resnet34, DeepLabV3Plus_resnet50, PSPNet_resnet34, Linknet_resnet34, FPN_mobilenet_v2, DeepLabV3Plus_efficientnet-b3
+
+0. STATUS
+--------------------------------------------------------------------------------------------------------------
+  setup     OK · 1056 dishes with images · 40 categories · GPU NVIDIA A100-SXM4-80GB
+  data      OK · 5 fold(s) · test sizes [212, 211, 211, 211, 211] · unmapped pixels 0
+  train     OK · 40 trained this run · 40 fold files on disk
+  assemble  OK · 1056 dishes × 8 models · 970 dishes with complete nutrition
+  analysis  OK · P1 PASS · P2 FAIL
+  posthoc   OK
+  [ORACLE] perfect masks: median |Ê(G) − E| / E = 18.7% over 970 dishes
+
+1. PRE-SPECIFIED VERDICTS
+--------------------------------------------------------------------------------------------------------------
+  {'P1': 'PASS', 'P2': 'FAIL'}
+
+results
+--------------------------------------------------------------------------------------------------------------
+                       target                           measure  inversion  comparisons  coverage10
+  physical |Ê(P) − E_weighed|                              mIoU     0.4524      27150.0     16.9586
+  physical |Ê(P) − E_weighed|                 mIoU (GT classes)     0.4413      27150.0     16.9109
+  physical |Ê(P) − E_weighed|                             fwIoU     0.4427      27150.0     22.6996
+  physical |Ê(P) − E_weighed|             unweighted area error     0.4405      27147.0     20.8511
+  physical |Ê(P) − E_weighed|        signed, composition ρ, k=3     0.4221      27147.0     22.0295
+  physical |Ê(P) − E_weighed|        signed, composition ρ, k=5     0.4129      27147.0     22.1977
+  physical |Ê(P) − E_weighed| signed, composition ρ, full table     0.4114      27147.0     22.1920
+  physical |Ê(P) − E_weighed|         signed, calibrated q, k=3     0.4231      27147.0     21.1205
+  physical |Ê(P) − E_weighed|         signed, calibrated q, k=5     0.4146      27147.0     22.6510
+  physical |Ê(P) − E_weighed|  signed, calibrated q, full table     0.4031      27147.0     23.7923
+  physical |Ê(P) − E_weighed|      unsigned, composition ρ, k=5     0.4431      27147.0     21.9401
+  physical |Ê(P) − E_weighed|                            oracle     0.0000          NaN     44.2492
+   table-based |Σ(|P|−|G|) q|                              mIoU     0.3330      27147.0     32.7263
+   table-based |Σ(|P|−|G|) q|                 mIoU (GT classes)     0.2908      27147.0     30.5000
+   table-based |Σ(|P|−|G|) q|                             fwIoU     0.2903      27147.0     36.8687
+   table-based |Σ(|P|−|G|) q|             unweighted area error     0.1957      27147.0     39.1711
+   table-based |Σ(|P|−|G|) q|        signed, composition ρ, k=3     0.1570      27147.0     42.4541
+   table-based |Σ(|P|−|G|) q|        signed, composition ρ, k=5     0.1416      27147.0     44.5225
+   table-based |Σ(|P|−|G|) q| signed, composition ρ, full table     0.1299      27147.0     45.7317
+   table-based |Σ(|P|−|G|) q|         signed, calibrated q, k=3     0.1399      27147.0     47.2966
+   table-based |Σ(|P|−|G|) q|         signed, calibrated q, k=5     0.0922      27147.0     50.9832
+   table-based |Σ(|P|−|G|) q|  signed, calibrated q, full table     0.0000      27147.0     54.5096
+   table-based |Σ(|P|−|G|) q|      unsigned, composition ρ, k=5     0.1843      27147.0     40.6333
+   table-based |Σ(|P|−|G|) q|                            oracle     0.0000          NaN     54.5096
+
+prespecified
+--------------------------------------------------------------------------------------------------------------
+          reference  inversion_gain  inv_lo95  inv_hi95  coverage_gain  cov_lo95  cov_hi95
+              fwIoU          0.0300    0.0151    0.0440        -0.4786   -2.7189    1.8046
+               mIoU          0.0400    0.0227    0.0563         5.2680    3.0726    7.3548
+  mIoU (GT classes)          0.0287    0.0138    0.0428         5.4344    2.7427    8.0879
+
+per_model_mIoU
+--------------------------------------------------------------------------------------------------------------
+                          model  leaderboard mIoU  mean physical error (kcal)
+                  Unet_resnet18           38.4492                     50.9791
+                  Unet_resnet50           44.1103                     49.8256
+                   FPN_resnet34           65.9547                     47.8318
+         DeepLabV3Plus_resnet50           68.6938                     47.5565
+                PSPNet_resnet34           54.9463                     48.7809
+               Linknet_resnet34           16.7093                     71.1245
+               FPN_mobilenet_v2           65.5859                     47.4064
+  DeepLabV3Plus_efficientnet-b3           65.6270                     47.3714
+
+posthoc_leave_one_out
+--------------------------------------------------------------------------------------------------------------
+                       left_out  inv_k5  inv_fwIoU  inv_gain  inv_lo95  inv_hi95  cov_k5  cov_fwIoU  cov_gain  cov_lo95  cov_hi95
+                         (none)  0.4129     0.4427    0.0300    0.0151    0.0440 22.1977    22.6996   -0.4786   -2.7189    1.8046
+                  Unet_resnet18  0.4145     0.4454    0.0312    0.0161    0.0450 22.2416    22.9244   -0.6730   -2.9274    1.6186
+                  Unet_resnet50  0.4100     0.4399    0.0302    0.0149    0.0447 22.3630    22.6786   -0.2403   -2.4344    2.0334
+                   FPN_resnet34  0.4063     0.4370    0.0310    0.0164    0.0454 22.1647    22.5988   -0.4031   -2.7283    1.8687
+         DeepLabV3Plus_resnet50  0.4081     0.4373    0.0295    0.0152    0.0435 22.3320    22.5033   -0.2150   -2.4073    2.0167
+                PSPNet_resnet34  0.4121     0.4409    0.0291    0.0133    0.0443 22.1402    22.5333   -0.3292   -2.4601    1.8732
+               Linknet_resnet34  0.4378     0.4673    0.0298    0.0131    0.0458 21.7564    23.2617   -1.4750   -3.8364    0.9046
+               FPN_mobilenet_v2  0.4068     0.4360    0.0295    0.0149    0.0440 22.3346    22.5383   -0.1637   -2.3172    2.0670
+  DeepLabV3Plus_efficientnet-b3  0.4080     0.4374    0.0298    0.0147    0.0443 22.2492    22.5586   -0.3296   -2.6387    2.0326

@@ -1,0 +1,96 @@
+==============================================================================================================
+REPORT — 60_posthoc_bootstrap_CPU
+==============================================================================================================
+generated : 2026-11-05T20:03:49
+config    : {'table': 'energy_density_table_sr28.csv', 'n_boot': 5000, 'n_big': 10000, 'n_cross_boot': 1000, 'draws': 30, 'n_joint': 300, 'seed': 42, 'budget': 0.1}
+
+STATUS
+  DA: OK (30 rows)
+  DB: OK
+
+KEY
+  DB verdicts that change relative to notebook 59: NV S SR28 k=5 cov: False -> True
+  DB largest |estimate - notebook 50 value| over the 30 rows: 0.05
+
+DA_bootstrap_30
+--------------------------------------------------------------------------------------------------------------
+                             comparison statistic  estimate       lo      hi  p_boot  resamples
+             N5k W composition unbanded       inv    3.1262   1.7280  4.6145  0.0000       5000
+              N5k W calibrated unbanded       inv    3.9587   2.2733  5.7486  0.0000       5000
+                         N5k W SR28 k=5       inv    2.3084   0.8533  3.8366  0.0016       5000
+                  N5k S composition k=5       inv   14.8772  13.6642 16.0967  0.0000       5000
+                         N5k S SR28 k=5       inv   16.0117  14.7724 17.2131  0.0000       5000
+             N5k W composition unbanded       cov   -0.5076  -3.0139  1.8550  0.6260       2000
+              N5k W calibrated unbanded       cov    1.0927  -1.1734  3.1554  0.3290       2000
+                         N5k W SR28 k=5       cov   -0.2238  -2.2909  1.7700  0.8530       2000
+                  N5k S composition k=5       cov    7.6538   4.6148 11.1183  0.0000       2000
+                         N5k S SR28 k=5       cov    9.0777   6.3075 12.5438  0.0000       2000
+                         N5k dish total       inv    0.0761  -1.4008  1.6043  0.9068       5000
+        N5k dish total, >5% unannotated       inv   -2.8316  -5.0680 -0.5612  0.0144       5000
+                         N5k dish total       cov   -2.4147  -4.9598  0.1179  0.0600       2000
+        N5k dish total, >5% unannotated       cov   -6.1303  -9.3426 -2.5789  0.0000       2000
+              NV W composition unbanded       inv    1.6620   0.3165  3.0309  0.0168       5000
+               NV W calibrated unbanded       inv    3.0942   1.3889  4.8121  0.0004       5000
+                          NV W SR28 k=5       inv    0.5668  -0.8806  2.0026  0.4396       5000
+                   NV S composition k=5       inv    3.9075   2.4973  5.3160  0.0000       5000
+                          NV S SR28 k=5       inv    1.0921  -0.5144  2.6793  0.1856       5000
+              NV W composition unbanded       cov    0.7299  -2.0866  3.9796  0.6190       2000
+               NV W calibrated unbanded       cov    5.6942   2.9190  9.0331  0.0000       2000
+                          NV W SR28 k=5       cov   -1.0641  -3.6274  1.4395  0.3950       2000
+                   NV S composition k=5       cov   -0.2877  -2.6961  2.5813  0.9700       2000
+                          NV S SR28 k=5       cov   -9.0633 -15.4073 -3.5446  0.0000       2000
+           FoodSeg103 models W unbanded       inv    5.9636   4.3800  7.5505  0.0000       5000
+           FoodSeg103 models dish total       inv    5.5437   3.9889  7.1308  0.0000       5000
+  FoodSeg103 models W common categories       inv    8.6157   7.1505 10.1257  0.0000       5000
+           FoodSeg103 models W unbanded       cov    5.9453   3.2113  8.5974  0.0000       2000
+           FoodSeg103 models dish total       cov    0.7031  -1.5725  2.8708  0.5360       2000
+  FoodSeg103 models W common categories       cov    2.5800  -0.0379  5.3515  0.0550       2000
+
+DB_posthoc_family_bootstrap
+--------------------------------------------------------------------------------------------------------------
+                                 comparison statistic  estimate  p_boot      source  estimate_nb50  p_normal_nb50  p_floor   holm  survives  survives_before
+                 N5k W composition unbanded       inv    3.1262  0.0000 notebook 60            3.1         0.0000   0.0002 0.0090      True             True
+                  N5k W calibrated unbanded       inv    3.9587  0.0000 notebook 60            4.0         0.0000   0.0002 0.0090      True             True
+                             N5k W SR28 k=5       inv    2.3084  0.0016 notebook 60            2.3         0.0019   0.0016 0.0352      True             True
+                      N5k S composition k=5       inv   14.8772  0.0000 notebook 60           14.9         0.0000   0.0002 0.0090      True             True
+                             N5k S SR28 k=5       inv   16.0117  0.0000 notebook 60           16.0         0.0000   0.0002 0.0090      True             True
+                 N5k W composition unbanded       cov   -0.5076  0.6260 notebook 60           -0.5         0.6830   0.6260 1.0000     False            False
+                  N5k W calibrated unbanded       cov    1.0927  0.3290 notebook 60            1.1         0.3271   0.3290 1.0000     False            False
+                             N5k W SR28 k=5       cov   -0.2238  0.8530 notebook 60           -0.2         0.8484   0.8530 1.0000     False            False
+                      N5k S composition k=5       cov    7.6538  0.0000 notebook 60            7.7         0.0000   0.0002 0.0090      True             True
+                             N5k S SR28 k=5       cov    9.0777  0.0000 notebook 60            9.1         0.0000   0.0002 0.0090      True             True
+                             N5k dish total       inv    0.0761  0.9068 notebook 60            0.1         0.8925   0.9068 1.0000     False            False
+            N5k dish total, >5% unannotated       inv   -2.8316  0.0144 notebook 60           -2.8         0.0170   0.0144 0.2304     False            False
+                             N5k dish total       cov   -2.4147  0.0600 notebook 60           -2.4         0.0599   0.0600 0.7200     False            False
+            N5k dish total, >5% unannotated       cov   -6.1303  0.0000 notebook 60           -6.1         0.0002   0.0002 0.0090      True             True
+                  NV W composition unbanded       inv    1.6620  0.0168 notebook 60            1.7         0.0136   0.0168 0.2520     False            False
+                   NV W calibrated unbanded       inv    3.0942  0.0004 notebook 60            3.1         0.0001   0.0004 0.0100      True             True
+                              NV W SR28 k=5       inv    0.5668  0.4396 notebook 60            0.6         0.4173   0.4396 1.0000     False            False
+                       NV S composition k=5       inv    3.9075  0.0000 notebook 60            3.9         0.0000   0.0002 0.0090      True             True
+                              NV S SR28 k=5       inv    1.0921  0.1856 notebook 60            1.1         0.1913   0.1856 1.0000     False            False
+                  NV W composition unbanded       cov    0.7299  0.6190 notebook 60            0.7         0.6528   0.6190 1.0000     False            False
+                   NV W calibrated unbanded       cov    5.6942  0.0000 notebook 60            5.7         0.0002   0.0002 0.0090      True             True
+                              NV W SR28 k=5       cov   -1.0641  0.3950 notebook 60           -1.1         0.3885   0.3950 1.0000     False            False
+                       NV S composition k=5       cov   -0.2877  0.9700 notebook 60           -0.3         0.8211   0.9700 1.0000     False            False
+                              NV S SR28 k=5       cov   -9.0633  0.0000 notebook 60           -9.1         0.0057   0.0002 0.0090      True            False
+               FoodSeg103 models W unbanded       inv    5.9636  0.0000 notebook 60            6.0         0.0000   0.0002 0.0090      True             True
+               FoodSeg103 models dish total       inv    5.5437  0.0000 notebook 60            5.5         0.0000   0.0002 0.0090      True             True
+      FoodSeg103 models W common categories       inv    8.6157  0.0000 notebook 60            8.6         0.0000   0.0002 0.0090      True             True
+               FoodSeg103 models W unbanded       cov    5.9453  0.0000 notebook 60            5.9         0.0000   0.0002 0.0090      True             True
+               FoodSeg103 models dish total       cov    0.7031  0.5360 notebook 60            0.7         0.5420   0.5360 1.0000     False            False
+      FoodSeg103 models W common categories       cov    2.5800  0.0550 notebook 60            2.6         0.0591   0.0550 0.7150     False            False
+                     N5k W weighted by |dW|       inv    3.0060  0.0068 notebook 59            NaN            NaN   0.0068 0.1224     False            False
+                     N5k W pairs >= 25 kcal       inv    2.1025  0.0912 notebook 59            NaN            NaN   0.0912 1.0000     False            False
+     FoodSeg103 models W vs food-only fwIoU       inv    3.9083  0.0000 notebook 59            NaN            NaN   0.0002 0.0090      True             True
+     N5k W power-law estimator, linear EWAE       inv    1.7338  0.0084 notebook 59            NaN            NaN   0.0084 0.1428     False            False
+      N5k W power-law estimator and measure       inv    3.2376  0.0000 notebook 59            NaN            NaN   0.0002 0.0090      True             True
+  N5k W power-law estimator, its own change       inv    4.3462  0.0000 notebook 59            NaN            NaN   0.0002 0.0090      True             True
+      NV W power-law estimator, linear EWAE       inv   -4.4468  0.0000 notebook 59            NaN            NaN   0.0002 0.0090      True             True
+       NV W power-law estimator and measure       inv    6.8382  0.0000 notebook 59            NaN            NaN   0.0002 0.0090      True             True
+   NV W power-law estimator, its own change       inv   11.2806  0.0000 notebook 59            NaN            NaN   0.0002 0.0090      True             True
+                     N5k fat, per gram, k=5       inv    2.8000  0.0020 notebook 41            NaN            NaN   0.0020 0.0420      True             True
+            N5k carbohydrate, per gram, k=5       inv    3.7000  0.0010 notebook 41            NaN            NaN   0.0010 0.0240      True             True
+                 N5k protein, per gram, k=5       inv    1.7000  0.0200 notebook 41            NaN            NaN   0.0200 0.2800     False            False
+                      NV fat, per gram, k=5       inv    2.0000  0.0040 notebook 41            NaN            NaN   0.0040 0.0800     False            False
+             NV carbohydrate, per gram, k=5       inv    2.6000  0.0010 notebook 41            NaN            NaN   0.0010 0.0240      True             True
+                  NV protein, per gram, k=5       inv    1.8000  0.0040 notebook 41            NaN            NaN   0.0040 0.0800     False            False

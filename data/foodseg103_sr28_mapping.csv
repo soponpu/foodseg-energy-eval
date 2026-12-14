@@ -1,0 +1,104 @@
+class_id,class_name,table_kcal,sr28_ndb_number,sr28_description,sr28_kcal,ratio,match_note,source,match_quality
+1,candy,390.0,19107,"Candies, hard",394.0,0.99,hard candies (representative of generic candy),"USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+2,egg tart,250.0,18317,"Pie, egg custard, commercially prepared",210.0,1.19,closest SR28 analogue: commercially prepared egg custard pie (no egg tart entry in SR28),"USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",weak
+3,french fries,312.0,21138,"Fast foods, potato, french fried in vegetable oil",312.0,1.0,"fast-food french fries, fried in vegetable oil, as served","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+4,chocolate,546.0,19120,"Candies, milk chocolate",535.0,1.021,milk chocolate bar (representative; dark chocolate 45-59% = 19902 would be 546),"USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+5,biscuit,460.0,18155,"Cookies, butter, commercially prepared, enriched",467.0,0.985,"butter cookies, commercially prepared (biscuit = sweet cookie/biscuit)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+6,popcorn,387.0,19034,"Snacks, popcorn, air-popped",387.0,1.0,"air-popped popcorn, plain","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+7,pudding,130.0,19201,"Puddings, vanilla, ready-to-eat",130.0,1.0,"vanilla pudding, ready-to-eat","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+8,ice cream,207.0,19095,"Ice creams, vanilla",207.0,1.0,vanilla ice cream (regular),"USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+9,cheese butter,500.0,01009,"Cheese, cheddar",404.0,1.238,"MIXTURE class: cheddar cheese used as representative (butter, 01001, would be 717 kcal)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",weak
+10,cake,350.0,18141,"Cake, yellow, commercially prepared, with vanilla frosting",391.0,0.895,"yellow cake with vanilla frosting, commercially prepared","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+11,wine,83.0,14096,"Alcoholic beverage, wine, table, red",85.0,0.976,"red table wine, as drunk","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+12,milkshake,112.0,01111,"Milk shakes, thick vanilla",112.0,1.0,thick vanilla milk shake,"USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+13,coffee,2.0,14209,"Beverages, coffee, brewed, prepared with tap water",1.0,2.0,"brewed coffee, tap water, as drunk","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+14,juice,45.0,09206,"Orange juice, raw",45.0,1.0,"orange juice, raw (representative of generic juice)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+15,milk,61.0,01077,"Milk, whole, 3.25% milkfat, with added vitamin D",61.0,1.0,"whole milk 3.25% fat, as drunk","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+16,tea,1.0,14355,"Beverages, tea, black, brewed, prepared with tap water",1.0,1.0,"black tea brewed, tap water, as drunk","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+17,almond,579.0,12061,"Nuts, almonds",579.0,1.0,"almonds, raw (nuts, almonds)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+18,red beans,127.0,16002,"Beans, adzuki, mature seeds, cooked, boiled, without salt",128.0,0.992,"adzuki beans, mature seeds, cooked boiled, no salt","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+19,cashew,553.0,12087,"Nuts, cashew nuts, raw",553.0,1.0,"cashew nuts, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+20,dried cranberries,308.0,09079,"Cranberries, dried, sweetened",308.0,1.0,"cranberries, dried, sweetened","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+21,soy,173.0,16109,"Soybeans, mature cooked, boiled, without salt",172.0,1.006,"soybeans, mature, cooked boiled, no salt (cooked soy beans; soy milk 16120 would be 54)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+22,walnut,654.0,12155,"Nuts, walnuts, english",654.0,1.0,"English walnuts, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+23,peanut,567.0,16087,"Peanuts, all types, raw",567.0,1.0,"peanuts all types, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+24,egg,143.0,01129,"Egg, whole, cooked, hard-boiled",155.0,0.923,"whole egg, hard-boiled (cooked as typically served; raw 01123 = 143)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+25,apple,52.0,09003,"Apples, raw, with skin",52.0,1.0,"apple, raw, with skin","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+26,date,282.0,09421,"Dates, medjool",277.0,1.018,"dates, medjool (deglet noor 09087 = 282)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+27,apricot,48.0,09021,"Apricots, raw",48.0,1.0,"apricot, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+28,avocado,160.0,09037,"Avocados, raw, all commercial varieties",160.0,1.0,"avocado, raw, all commercial varieties","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+29,banana,89.0,09040,"Bananas, raw",89.0,1.0,"banana, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+30,strawberry,32.0,09316,"Strawberries, raw",32.0,1.0,"strawberries, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+31,cherry,63.0,09070,"Cherries, sweet, raw",63.0,1.0,"sweet cherries, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+32,blueberry,57.0,09050,"Blueberries, raw",57.0,1.0,"blueberries, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+33,raspberry,52.0,09302,"Raspberries, raw",52.0,1.0,"raspberries, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+34,mango,60.0,09176,"Mangos, raw",60.0,1.0,"mango, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+35,olives,115.0,09193,"Olives, ripe, canned (small-extra large)",115.0,1.0,"ripe olives, canned (small-extra large)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+36,peach,39.0,09236,"Peaches, yellow, raw",39.0,1.0,"peach, yellow, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+37,lemon,29.0,09150,"Lemons, raw, without peel",29.0,1.0,"lemon, raw, without peel","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+38,pear,57.0,09252,"Pears, raw",57.0,1.0,"pear, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+39,fig,74.0,09089,"Figs, raw",74.0,1.0,"fig, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+40,pineapple,50.0,09266,"Pineapple, raw, all varieties",50.0,1.0,"pineapple, raw, all varieties","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+41,grape,69.0,09132,"Grapes, red or green (European type, such as Thompson seedless), raw",69.0,1.0,"grapes, red or green European type, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+42,kiwi,61.0,09148,"Kiwifruit, green, raw",61.0,1.0,"kiwifruit, green, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+43,melon,34.0,09181,"Melons, cantaloupe, raw",34.0,1.0,"cantaloupe, raw (representative melon)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+44,orange,47.0,09200,"Oranges, raw, all commercial varieties",47.0,1.0,"orange, raw, all commercial varieties","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+45,watermelon,30.0,09326,"Watermelon, raw",30.0,1.0,"watermelon, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+46,steak,271.0,13362,"Beef, composite of trimmed retail cuts, separable lean and fat, trimmed to 0"" fat, choice, cooked",233.0,1.163,"beef composite of trimmed retail cuts, lean and fat, 0 in. trim, choice, cooked (generic steak; no specific cut)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+47,pork,242.0,10188,"Pork, fresh, composite of trimmed retail cuts (leg, loin, shoulder, and spareribs), separable lean and fat, cooked",238.0,1.017,"pork composite of retail cuts (leg, loin, shoulder, spareribs), lean and fat, cooked","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+48,chicken duck,200.0,05112,"Chicken, roasting, meat and skin, cooked, roasted",223.0,0.897,"MIXTURE class: chicken (roasting, meat and skin, roasted) used as representative; duck meat+skin roasted 05140 = 337","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",weak
+49,sausage,301.0,07064,"Pork sausage, link/patty, cooked, pan-fried",325.0,0.926,"pork sausage link/patty, cooked, pan-fried","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+50,fried meat,290.0,10179,"Pork, fresh, loin, center loin (chops), bone-in, separable lean and fat, cooked, pan-fried",238.0,1.218,"MIXTURE class (fried meat): pork center loin chop, lean and fat, pan-fried used as representative","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+51,lamb,294.0,17002,"Lamb, domestic, composite of trimmed retail cuts, separable lean and fat, trimmed to 1/4"" fat, choice, cooked",294.0,1.0,"lamb domestic composite of retail cuts, lean and fat, 1/4 in. trim, choice, cooked","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+52,sauce,100.0,11935,Catsup,101.0,0.99,MIXTURE class (sauce): tomato catsup used as representative (soy sauce 16123 = 53; teriyaki 06112 = 89),"USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",weak
+53,crab,87.0,15140,"Crustaceans, crab, blue, cooked, moist heat",83.0,1.048,"blue crab, cooked, moist heat","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+54,fish,140.0,15237,"Fish, salmon, Atlantic, farmed, cooked, dry heat",206.0,0.68,"MIXTURE class (fish): Atlantic farmed salmon, cooked dry heat used as representative (Atlantic cod cooked 15016 = 105)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",weak
+55,shellfish,85.0,15159,"Mollusks, clam, mixed species, cooked, moist heat",148.0,0.574,"MIXTURE class (shellfish): mixed-species clam, cooked moist heat used as representative; no shrimp/crab (separate classes)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",weak
+56,shrimp,99.0,15151,"Crustaceans, shrimp, mixed species, cooked, moist heat (may have been previously frozen)",119.0,0.832,"shrimp, mixed species, cooked moist heat","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+57,soup,50.0,06024,"Soup, chicken and vegetable, canned, ready-to-serve",33.0,1.515,"MIXTURE class (soup): chicken and vegetable soup, canned, ready-to-serve used as representative","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",weak
+58,bread,265.0,18069,"Bread, white, commercially prepared (includes soft bread crumbs)",266.0,0.996,"white bread, commercially prepared","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+59,corn,86.0,11168,"Corn, sweet, yellow, cooked, boiled, drained, without salt",96.0,0.896,"sweet yellow corn, cooked boiled drained, no salt","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+60,hamburg,250.0,21108,"Fast foods, hamburger; single, regular patty; with condiments",263.0,0.951,"fast-food hamburger, single regular patty, with condiments (plain 21107 = 297)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+61,pizza,266.0,21299,"Fast Food, Pizza Chain, 14"" pizza, cheese topping, regular crust",266.0,1.0,"pizza chain 14 in. cheese topping, regular crust","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+62,hanamaki baozi,230.0,18342,"Rolls, dinner, plain, commercially prepared (includes brown-and-serve)",310.0,0.742,WEAK match: no steamed filled bun in SR28; plain dinner roll used as proxy for bread dough,"USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",weak
+63,wonton dumplings,220.0,32013,"Potsticker or wonton, pork and vegetable, frozen, unprepared",136.0,1.618,"pork and vegetable potsticker/wonton, frozen, unprepared (no cooked wonton entry in SR28; unprepared)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",weak
+64,pasta,131.0,20121,"Pasta, cooked, enriched, without added salt",158.0,0.829,"pasta, cooked, enriched, no salt","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+65,noodles,138.0,20110,"Noodles, egg, enriched, cooked",138.0,1.0,"egg noodles, enriched, cooked","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+66,rice,130.0,20045,"Rice, white, long-grain, regular, enriched, cooked",130.0,1.0,"white long-grain regular rice, enriched, cooked","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+67,pie,260.0,18301,"Pie, apple, commercially prepared, enriched flour",237.0,1.097,"apple pie, commercially prepared (representative)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+68,tofu,76.0,16126,"Tofu, firm, prepared with calcium sulfate and magnesium chloride (nigari)",78.0,0.974,"tofu, firm, prepared with calcium sulfate and magnesium chloride, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+69,eggplant,25.0,11210,"Eggplant, cooked, boiled, drained, without salt",35.0,0.714,"eggplant, cooked boiled drained, no salt","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+70,potato,87.0,11367,"Potatoes, boiled, cooked without skin, flesh, without salt",86.0,1.012,"potato, boiled, cooked without skin, flesh, no salt","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+71,garlic,149.0,11215,"Garlic, raw",149.0,1.0,"garlic, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+72,cauliflower,25.0,11136,"Cauliflower, cooked, boiled, drained, without salt",23.0,1.087,"cauliflower, cooked boiled drained, no salt","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+73,tomato,18.0,11529,"Tomatoes, red, ripe, raw, year round average",18.0,1.0,"tomatoes, red, ripe, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+74,kelp,43.0,11445,"Seaweed, kelp, raw",43.0,1.0,"kelp, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+75,seaweed,45.0,11446,"Seaweed, laver, raw",35.0,1.286,"laver (nori) seaweed, raw (representative of seaweed)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+76,spring onion,32.0,11291,"Onions, spring or scallions (includes tops and bulb), raw",32.0,1.0,"spring onions/scallions incl. tops, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+77,rape,22.0,11117,"Cabbage, chinese (pak-choi), cooked, boiled, drained, without salt",12.0,1.833,"WEAK match: Chinese pak-choi, cooked boiled (rape/youcai greens not in SR28)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",weak
+78,ginger,80.0,11216,"Ginger root, raw",80.0,1.0,"ginger root, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+79,okra,33.0,11279,"Okra, cooked, boiled, drained, without salt",22.0,1.5,"okra, cooked boiled drained, no salt","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+80,lettuce,15.0,11252,"Lettuce, iceberg (includes crisphead types), raw",14.0,1.071,"iceberg lettuce, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+81,pumpkin,26.0,11423,"Pumpkin, cooked, boiled, drained, without salt",20.0,1.3,"pumpkin, cooked boiled drained, no salt","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+82,cucumber,15.0,11205,"Cucumber, with peel, raw",15.0,1.0,"cucumber with peel, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+83,white radish,16.0,11637,"Radishes, white icicle, raw",14.0,1.143,"white icicle radish, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+84,carrot,41.0,11125,"Carrots, cooked, boiled, drained, without salt",35.0,1.171,"carrots, cooked boiled drained, no salt","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+85,asparagus,20.0,11012,"Asparagus, cooked, boiled, drained",22.0,0.909,"asparagus, cooked boiled drained","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+86,bamboo shoots,27.0,11027,"Bamboo shoots, cooked, boiled, drained, without salt",12.0,2.25,"bamboo shoots, cooked boiled drained, no salt","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+87,broccoli,34.0,11091,"Broccoli, cooked, boiled, drained, without salt",35.0,0.971,"broccoli, cooked boiled drained, no salt","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+88,celery stick,16.0,11143,"Celery, raw",16.0,1.0,"celery, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+89,cilantro mint,23.0,11165,"Coriander (cilantro) leaves, raw",23.0,1.0,"MIXTURE class (cilantro mint): coriander (cilantro) leaves, raw used as representative; spearmint fresh 02065 = 44","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+90,snow peas,42.0,11300,"Peas, edible-podded, raw",42.0,1.0,"edible-podded peas (snow peas), raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+91,cabbage,25.0,11110,"Cabbage, cooked, boiled, drained, without salt",23.0,1.087,"cabbage, cooked boiled drained, no salt","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+92,bean sprouts,30.0,11043,"Mung beans, mature seeds, sprouted, raw",30.0,1.0,"mung bean sprouts, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+93,onion,40.0,11282,"Onions, raw",40.0,1.0,"onions, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+94,pepper,20.0,11333,"Peppers, sweet, green, raw",20.0,1.0,"sweet green pepper, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+95,green beans,31.0,11053,"Beans, snap, green, cooked, boiled, drained, without salt",35.0,0.886,"green snap beans, cooked boiled drained, no salt","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+96,French beans,31.0,11053,"Beans, snap, green, cooked, boiled, drained, without salt",35.0,0.886,"French beans = green snap beans, cooked boiled drained, no salt (same entry as class 95)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",exact
+97,king oyster mushroom,35.0,11987,"Mushrooms, oyster, raw",33.0,1.061,"PROXY: oyster mushroom, raw (king oyster not in SR28)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+98,shiitake,34.0,11238,"Mushrooms, shiitake, raw",34.0,1.0,"shiitake mushrooms, raw (cooked 11269 = 56)","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+99,enoki mushroom,37.0,11950,"Mushrooms, enoki, raw",37.0,1.0,"enoki mushrooms, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+100,oyster mushroom,33.0,11987,"Mushrooms, oyster, raw",33.0,1.0,"oyster mushrooms, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+101,white button mushroom,22.0,11260,"Mushrooms, white, raw",22.0,1.0,"white mushrooms, raw","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",close
+102,salad,20.0,11252,"Lettuce, iceberg (includes crisphead types), raw",14.0,1.429,WEAK match / MIXTURE: no mixed-salad entry in SR28; iceberg lettuce raw used as proxy for undressed green salad,"USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",weak
+103,other ingredients,100.0,,,,,"catch-all, no single food","USDA SR28 (Sept 2015), ABBREV.txt Energ_Kcal",weak

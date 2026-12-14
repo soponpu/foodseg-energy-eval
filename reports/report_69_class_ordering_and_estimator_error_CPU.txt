@@ -1,0 +1,51 @@
+==============================================================================================================
+REPORT — 69_class_ordering_and_estimator_error_CPU
+==============================================================================================================
+generated : 2026-11-05T20:13:06
+config    : {'table': 'energy_density_table_sr28.csv', 'n_boot': 5000, 'n_big': 10000, 'n_cross_boot': 1000, 'draws': 30, 'n_joint': 300, 'seed': 42, 'budget': 0.1}
+
+STATUS
+  A: OK
+  B: OK
+  C: OK
+  D: OK
+
+KEY
+  C share of dishes with |b| above the median |s| over networks, Nutrition5k: 85.2%
+  C share of dishes with |b| above the median |s| over networks, NutritionVerse-Real: 95.2%
+  D slope within categories: 0.744 [0.697, 0.793] (units resampled, 2,000)
+  D residual SD of log grams per pixel (about category means): 0.655; residual SD about the fitted slope 0.616; units 2349; categories 39
+
+A_permutation_null
+--------------------------------------------------------------------------------------------------------------
+            set target         table   fwIoU  AbsAreaErr  net_food_area  EWAE_k5  lead_fwIoU  lead_AbsAreaErr  perm_mean  perm_lo  perm_hi  lead_over_perm_mean  p_perm
+      N5k run 2      W          SR28 44.2652     44.0491        46.0756  41.9568      2.3084           2.0923    44.6412  43.5148  45.6186               2.6844  0.0010
+      N5k run 2      W dish per-gram 44.2652     44.0491        46.0756  41.2937      2.9715           2.7554    44.6219  43.5544  45.6865               3.3282  0.0050
+      N5k run 2      S          SR28 29.0371     19.5749        26.1073  13.0254     16.0117           6.5495    23.0250  20.1858  24.9936               9.9996  0.0010
+      N5k run 2      S dish per-gram 29.0371     19.5749        26.1073  14.1599     14.8772           5.4150    22.9626  19.8276  25.0302               8.8027  0.0050
+  N5k new folds      W          SR28 44.3180     44.3290        46.2777  42.4199      1.8981           1.9091    44.5018  43.4673  45.4125               2.0820  0.0010
+  N5k new folds      W dish per-gram 44.3180     44.3290        46.2777  41.9721      2.3459           2.3569    44.5193  43.4550  45.6117               2.5472  0.0050
+             NV      W          SR28 44.9410     44.0578        45.5941  44.3742      0.5668          -0.3164    44.5021  43.5440  45.4249               0.1279  0.3896
+             NV      W dish per-gram 44.9410     44.0578        45.5941  44.0393      0.9017           0.0186    44.4308  43.4260  45.2660               0.3916  0.1940
+             NV      S          SR28 24.2585     20.2759        28.2137  23.1664      1.0921          -2.8905    23.7765  21.4242  25.8321               0.6101  0.2847
+             NV      S dish per-gram 24.2585     20.2759        28.2137  20.3510      3.9075          -0.0751    23.3660  20.9518  25.5131               3.0150  0.0100
+
+B_S_target
+--------------------------------------------------------------------------------------------------------------
+        set                 measure             reference    lead  dish_lo  dish_hi  nets_lo  nets_hi
+  N5k run 2          EWAE k=5, SR28                 fwIoU 16.0117  14.7246  17.2248   9.5752  23.0938
+  N5k run 2          EWAE k=5, SR28 unweighted area error  6.5495   5.4677   7.6019   4.4760   8.8335
+  N5k run 2 EWAE k=5, dish per-gram                 fwIoU 14.8772  13.5589  16.1012   7.6874  22.1408
+  N5k run 2 EWAE k=5, dish per-gram unweighted area error  5.4150   4.3358   6.4444   2.5688   7.9999
+         NV          EWAE k=5, SR28                 fwIoU  1.0921  -0.4862   2.6805  -5.1725   8.0026
+         NV          EWAE k=5, SR28 unweighted area error -2.8905  -4.2897  -1.4874  -6.7138   0.9630
+         NV EWAE k=5, dish per-gram                 fwIoU  3.9075   2.4840   5.3467  -2.3955  10.9323
+         NV EWAE k=5, dish per-gram unweighted area error -0.0751  -1.3364   1.1370  -3.8737   3.8291
+
+C_b_vs_s
+--------------------------------------------------------------------------------------------------------------
+                  set          estimator  median_b  median_s   ratio  share_b_gt_s
+          Nutrition5k         area-based   18.6518    3.0480  6.1194       79.8067
+          Nutrition5k power-law (fitted)   19.1365    2.7806  6.8821       77.2552
+  NutritionVerse-Real         area-based   35.4753    3.2518 10.9096       85.2877
+  NutritionVerse-Real power-law (fitted)   13.0052    4.2839  3.0359       57.5340
